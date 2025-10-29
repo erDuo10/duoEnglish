@@ -1,0 +1,41 @@
+<html>
+<head>
+<style>
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #dddddd;
+  }
+</style>
+</head>
+<body>
+  <div style="
+    width: 1024px;
+    height: 1024px;
+    background: #f0f0f0; /* 浅灰色背景 */
+    border-radius: 205px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.1); /* 通用浅阴影 */
+  ">
+    <!-- 积木堆叠 (内容同上，省略) -->
+    <div style="position: relative; width: 725px; height: 725px;"> <!-- ... 内部积木代码不变 ... -->
+      <!-- 底层积木 --> <div style="position: absolute; bottom: 0; left: 0; width: 324px; height: 239px; background: linear-gradient(145deg, #ff6b6b 0%, #e55555 100%); border-radius: 51px; display: flex; align-items: center; justify-content: center; font-size: 154px; font-weight: bold; color: white; box-shadow: 0 34px 68px rgba(0,0,0,0.2), inset 0 9px 0 rgba(255,255,255,0.3); border-top: 9px solid rgba(255,255,255,0.2);">W</div> <div style="position: absolute; bottom: 0; right: 0; width: 324px; height: 239px; background: linear-gradient(145deg, #4ecdc4 0%, #3bb5ae 100%); border-radius: 51px; display: flex; align-items: center; justify-content: center; font-size: 154px; font-weight: bold; color: white; box-shadow: 0 34px 68px rgba(0,0,0,0.2), inset 0 9px 0 rgba(255,255,255,0.3); border-top: 9px solid rgba(255,255,255,0.2);">D</div> <!-- 中层积木 --> <div style="position: absolute; bottom: 213px; left: 102px; width: 324px; height: 239px; background: linear-gradient(145deg, #45b7d1 0%, #3a9bc1 100%); border-radius: 51px; display: flex; align-items: center; justify-content: center; font-size: 137px; font-weight: bold; color: white; box-shadow: 0 34px 68px rgba(0,0,0,0.2), inset 0 9px 0 rgba(255,255,255,0.3); border-top: 9px solid rgba(255,255,255,0.2);">OR</div> <!-- 顶层积木 --> <div style="position: absolute; bottom: 427px; left: 137px; width: 461px; height: 239px; background: linear-gradient(145deg, #f7b731 0%, #e6a429 100%); border-radius: 51px; display: flex; align-items: center; justify-content: center; font-size: 119px; font-weight: bold; color: white; box-shadow: 0 34px 68px rgba(0,0,0,0.2), inset 0 9px 0 rgba(255,255,255,0.3); border-top: 9px solid rgba(255,255,255,0.2); letter-spacing: 6.8px;">WORD</div>
+    </div>
+    <!-- 装饰星星 (与原版一致，白色星星在浅灰背景上可见) -->
+    <div style="
+      position: absolute; top: 102px; right: 128px; color: rgba(255,255,255,0.9);
+      font-size: 137px; text-shadow: 0 9px 17px rgba(0,0,0,0.1);
+    ">⭐</div>
+    <div style="
+      position: absolute; top: 171px; left: 102px; color: rgba(255,255,255,0.7);
+      font-size: 119px; text-shadow: 0 9px 17px rgba(0,0,0,0.1);
+    ">✨</div>
+  </div>
+</body>
+</html>

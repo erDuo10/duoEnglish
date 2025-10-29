@@ -1,0 +1,153 @@
+/* components/audio-player/index.wxss */
+.audio-player {
+  width: 100%;
+  background-color: #FFFFFF;
+  border-radius: 12rpx;
+  padding: 12rpx 20rpx;
+  box-sizing: border-box;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.05);
+}
+
+.audio-controls {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.play-button {
+  width: 60rpx;
+  height: 60rpx;
+  border-radius: 50%;
+  background-color: #07C160;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 20rpx;
+  flex-shrink: 0;
+  transition: all 0.3s;
+}
+
+.play-button:active {
+  opacity: 0.8;
+  transform: scale(0.95);
+}
+
+.play-icon {
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 12rpx 0 12rpx 20rpx;
+  border-color: transparent transparent transparent #FFFFFF;
+  margin-left: 4rpx;
+}
+
+.pause-icon {
+  width: 20rpx;
+  height: 24rpx;
+  position: relative;
+}
+
+.pause-icon:before, .pause-icon:after {
+  content: "";
+  position: absolute;
+  width: 6rpx;
+  height: 24rpx;
+  background-color: #FFFFFF;
+}
+
+.pause-icon:before {
+  left: 4rpx;
+}
+
+.pause-icon:after {
+  right: 4rpx;
+}
+
+.progress-container {
+  flex: 1;
+  margin-right: 20rpx;
+}
+
+.progress-bar {
+  height: 8rpx;
+  background-color: #E0E0E0;
+  border-radius: 4rpx;
+  overflow: hidden;
+  margin-bottom: 8rpx;
+}
+
+.progress-fill {
+  height: 100%;
+  background-color: #07C160;
+  border-radius: 4rpx;
+  transition: width 0.1s linear;
+}
+
+.time-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 22rpx;
+  color: #999999;
+  margin-top: 4rpx;
+}
+
+.volume-control {
+  width: 40rpx;
+  height: 40rpx;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.volume-icon {
+  width: 30rpx;
+  height: 30rpx;
+  position: relative;
+}
+
+.volume-icon:before {
+  content: "🔊";
+  font-size: 30rpx;
+}
+
+.volume-icon.muted:before {
+  content: "🔇";
+  font-size: 30rpx;
+}
+
+.audio-info {
+  margin-top: 16rpx;
+}
+
+.audio-title {
+  font-size: 28rpx;
+  color: #333333;
+  font-weight: 500;
+}
+
+.audio-subtitle {
+  font-size: 24rpx;
+  color: #666666;
+  margin-top: 4rpx;
+}
+
+.play-button.loading {
+  background-color: #999;
+  cursor: not-allowed;
+}
+
+.loading-icon {
+  width: 24rpx;
+  height: 24rpx;
+  border: 3rpx solid #fff;
+  border-radius: 50%;
+  border-top-color: transparent;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}

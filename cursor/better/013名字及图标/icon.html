@@ -1,0 +1,132 @@
+<html>
+<head>
+<style>
+  body { /* 添加这个是为了方便在浏览器中预览，让图标居中 */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f0f0f0; /* 浅灰色背景，方便看清图标边缘 */
+  }
+</style>
+</head>
+<body>
+  <div style="
+    width: 1024px; /* 120px * 8.5333 */
+    height: 1024px; /* 120px * 8.5333 */
+    background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+    border-radius: 205px; /* 24px * 8.5333 */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    box-shadow: 0 68px 205px rgba(168, 237, 234, 0.3); /* (0 8px 24px) * 8.5333 */
+  ">
+    <!-- 积木堆叠 - 放大版本 -->
+    <div style="
+      position: relative;
+      width: 725px; /* 85px * 8.5333 */
+      height: 725px; /* 85px * 8.5333 */
+    ">
+      <!-- 底层积木 -->
+      <div style="
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 324px; /* 38px * 8.5333 */
+        height: 239px; /* 28px * 8.5333 */
+        background: linear-gradient(145deg, #ff6b6b 0%, #e55555 100%);
+        border-radius: 51px; /* 6px * 8.5333 */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 154px; /* 18px * 8.5333 */
+        font-weight: bold;
+        color: white;
+        box-shadow: 0 34px 68px rgba(0,0,0,0.2), inset 0 9px 0 rgba(255,255,255,0.3); /* (0 4px 8px), (0 1px 0) * 8.5333 */
+        border-top: 9px solid rgba(255,255,255,0.2); /* 1px * 8.5333 */
+      ">
+        W
+      </div>
+      <div style="
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        width: 324px; /* 38px * 8.5333 */
+        height: 239px; /* 28px * 8.5333 */
+        background: linear-gradient(145deg, #4ecdc4 0%, #3bb5ae 100%);
+        border-radius: 51px; /* 6px * 8.5333 */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 154px; /* 18px * 8.5333 */
+        font-weight: bold;
+        color: white;
+        box-shadow: 0 34px 68px rgba(0,0,0,0.2), inset 0 9px 0 rgba(255,255,255,0.3);
+        border-top: 9px solid rgba(255,255,255,0.2);
+      ">
+        D
+      </div>
+      <!-- 中层积木 -->
+      <div style="
+        position: absolute;
+        bottom: 213px; /* 25px * 8.5333 */
+        left: 102px; /* 12px * 8.5333 */
+        width: 324px; /* 38px * 8.5333 */
+        height: 239px; /* 28px * 8.5333 */
+        background: linear-gradient(145deg, #45b7d1 0%, #3a9bc1 100%);
+        border-radius: 51px; /* 6px * 8.5333 */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 137px; /* 16px * 8.5333 */
+        font-weight: bold;
+        color: white;
+        box-shadow: 0 34px 68px rgba(0,0,0,0.2), inset 0 9px 0 rgba(255,255,255,0.3);
+        border-top: 9px solid rgba(255,255,255,0.2);
+      ">
+        OR
+      </div>
+      <!-- 顶层积木 -->
+      <div style="
+        position: absolute;
+        bottom: 427px; /* 50px * 8.5333 */
+        left: 137px; /* 16px * 8.5333 */
+        width: 461px; /* 54px * 8.5333 */
+        height: 239px; /* 28px * 8.5333 */
+        background: linear-gradient(145deg, #f7b731 0%, #e6a429 100%);
+        border-radius: 51px; /* 6px * 8.5333 */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 119px; /* 14px * 8.5333 */
+        font-weight: bold;
+        color: white;
+        box-shadow: 0 34px 68px rgba(0,0,0,0.2), inset 0 9px 0 rgba(255,255,255,0.3);
+        border-top: 9px solid rgba(255,255,255,0.2);
+        letter-spacing: 6.8px; /* 0.8px * 8.5333 */
+      ">
+        WORD
+      </div>
+    </div>
+    <!-- 装饰星星 -->
+    <div style="
+      position: absolute;
+      top: 102px; /* 12px * 8.5333 */
+      right: 128px; /* 15px * 8.5333 */
+      color: rgba(255,255,255,0.9);
+      font-size: 137px; /* 16px * 8.5333 */
+      text-shadow: 0 9px 17px rgba(0,0,0,0.1); /* (0 1px 2px) * 8.5333 */
+    ">⭐</div>
+    <div style="
+      position: absolute;
+      top: 171px; /* 20px * 8.5333 */
+      left: 102px; /* 12px * 8.5333 */
+      color: rgba(255,255,255,0.7);
+      font-size: 119px; /* 14px * 8.5333 */
+      text-shadow: 0 9px 17px rgba(0,0,0,0.1);
+    ">✨</div>
+  </div>
+</body>
+</html>

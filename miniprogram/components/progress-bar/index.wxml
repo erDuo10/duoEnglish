@@ -1,0 +1,21 @@
+<!-- components/progress-bar/index.wxml -->
+<view class="progress-bar-component">
+  <view class="progress-info" wx:if="{{showInfo}}">
+    <text class="progress-label">{{label}}</text>
+    <text class="progress-value">{{value}}/{{max}}</text>
+  </view>
+  
+  <view class="progress-track">
+    <view class="progress-fill" style="width: {{percentage}}%; background-color: {{color}}"></view>
+  </view>
+  
+  <view class="progress-milestones" wx:if="{{showMilestones && milestones.length > 0}}">
+    <view 
+      class="milestone {{milestone.reached ? 'reached' : ''}}" 
+      wx:for="{{milestones}}" 
+      wx:for-item="milestone" 
+      wx:key="index"
+      style="left: {{milestone.position}}%"
+    ></view>
+  </view>
+</view>

@@ -1,0 +1,198 @@
+<!--components/quiz-review/index.wxml-->
+<view class="quiz-review">
+  <!-- 测验模式 - 卡片式问题展示 -->
+  <block wx:if="{{isQuizMode}}">
+    <!-- 测验结果展示 -->
+    <block wx:if="{{isShowingResult}}">
+      <view class="quiz-result-card">
+        <view class="result-header">
+          <view class="result-title">测验结果</view>
+          <view class="result-score">{{quizResult.score}}分</view>
+        </view>
+        
+        <view class="result-summary">
+          <view class="result-stat">正确率: {{quizResult.correctCount}}/{{quizResult.totalCount}}</view>
+          <view class="result-date">{{quizResult.date}}</view>
+        </view>
+        
+        <view class="result-details">
+          <view class="result-detail-item" wx:for="{{quizResult.answerDetails}}" wx:key="questionId">
+            <view class="result-question">{{index + 1}}. {{item.question}}</view>
+            <view class="result-answer {{item.isCorrect ? 'correct' : 'incorrect'}}">
+              {{item.isCorrect ? '✓' : '✗'}} 你的答案: {{item.userAnswer}}
+              <text wx:if="{{!item.isCorrect}}" class="result-correct-answer">
+                正确答案: {{item.correctAnswer}}
+              </text>
+            </view>
+          </view>
+        </view>
+        
+        <view class="result-actions">
+          <button class="btn-retake" bindtap="retakeQuiz">重新测验</button>
+          <!-- <button class="btn-back" bindtap="backToList">返回列表</button> -->
+          <!-- 返回列表按钮，现在统一由 "结束测验" 或直接退回到父页面控制 -->
+           <button class="btn-change-task general-button" bindtap="onChangeTask">更换回顾内容</button>
+        </view>
+      </view>
+    </block>
+    
+    <!-- 测验问题卡片 -->
+    <block wx:else>
+      <view class="quiz-header">
+        <!-- 使用父组件传递的 quizTitle -->
+        <view class="quiz-title">{{quizTitle || '测验进行中'}}</view>
+        <view class="quiz-progress">{{currentQuestionIndex + 1}}/{{questions.length}}</view>
+      </view>
+      
+      <view class="quiz-card">
+        <view class="quiz-question-card">
+          <block wx:if="{{questions[currentQuestionIndex].question_type === 'fill_blank'}}">
+            <view class="question-text-fill-blank">
+              {{questions[currentQuestionIndex].question_word_template}}
+            </view>
+            <view class="question-hint-fill-blank">
+              提示: {{questions[currentQuestionIndex].question_stem}}
+            </view>
+          </block>
+          <block wx:else>
+            <view class="question-text">
+              {{questions[currentQuestionIndex].question_stem}}
+            </view>
+          </block>
+          
+          <view class="question-options">
+            <view 
+              class="option {{answers[questions[currentQuestionIndex]._id] === option.value ? 'selected' : ''}}" 
+              wx:for="{{questions[currentQuestionIndex].options}}" 
+              wx:for-item="option" 
+              wx:key="value"
+              bindtap="selectAnswer"
+              data-question-id="{{questions[currentQuestionIndex]._id}}"
+              data-value="{{option.value}}"
+            >
+              <view class="option-radio">
+                <view class="option-radio-inner" wx:if="{{answers[questions[currentQuestionIndex]._id] === option.value}}"></view>
+              </view>
+              <view class="option-text">{{option.text}}</view>
+            </view>
+          </view>
+        </view>
+        
+        <view class="question-navigation">
+          <button class="btn-prev" bindtap="prevQuestion" disabled="{{currentQuestionIndex === 0}}">上一题</button>
+          <button class="btn-next" bindtap="submitAnswer">
+            {{currentQuestionIndex === questions.length - 1 ? '提交并查看结果' : '下一题'}}
+          </button>
+        </view>
+      </view>
+      
+      <!-- 进度条 -->
+      <view class="progress-bar-container">
+        <progress 
+          percent="{{(currentQuestionIndex + 1) / questions.length * 100}}" 
+          stroke-width="4" 
+          activeColor="#4080ff"
+          backgroundColor="#e9e9e9" 
+          border-radius="2"
+        />
+      </view>
+
+      <!-- 新增：更换任务按钮容器 -->
+      <view class="active-quiz-actions">
+        <button class="btn-change-task-footer" bindtap="onChangeTask">更换任务</button>
+      </view>
+    </block>
+  </block>
+  
+  <!-- 历史测验详情模式 -->
+  <block wx:elif="{{isDetailMode}}">
+    <view class="quiz-result-card"> <!-- 复用结果卡片样式 -->
+      <view class="result-header">
+        <view class="back-button" bindtap="backToList">
+          <text class="icon">←</text> 返回
+        </view>
+        <view class="result-title">测验历史详情</view>
+      </view>
+      
+      <view class="result-summary">
+        <view class="result-quiz-title">{{quizResult.quizTitle || '加载中...'}}</view>
+        <view class="result-score">{{quizResult.score !== undefined ? quizResult.score + '分' : '加载中...'}}</view>
+        <view class="result-stat">正确率: {{quizResult.correctCount}}/{{quizResult.totalCount}}</view>
+        <view class="result-date">{{quizResult.date}}</view>
+      </view>
+      
+      <view class="result-details">
+        <view class="result-detail-item" wx:for="{{quizResult.answerDetails}}" wx:for-item="item" wx:key="questionId"> <!-- 假设 answerDetails 中的 questionId 是唯一的 -->
+          <view class="result-question">{{index + 1}}. {{item.question}}</view>
+          <view class="result-answer {{item.is_correct ? 'correct' : 'incorrect'}}">
+            {{item.is_correct ? '✓' : '✗'}} 你的答案: {{item.user_answer_value === null || item.user_answer_value === undefined ? '未作答' : item.user_answer_value}}
+            <text wx:if="{{!item.is_correct}}" class="result-correct-answer">
+              正确答案: {{item.correct_answer_value}}
+            </text>
+          </view>
+          <view class="result-explanation" wx:if="{{item.explanation}}">
+            解释: {{item.explanation}}
+          </view>
+        </view>
+        <view wx:if="{{!quizResult.answerDetails || quizResult.answerDetails.length === 0}}" class="empty-list">
+          暂无答案详情
+        </view>
+      </view>
+      <view class="result-actions">
+        <button class="btn-change-task general-button" bindtap="onChangeTask">更换回顾内容</button>
+      </view>
+    </view>
+  </block>
+  
+  <!-- 默认列表模式 (显示历史记录和操作按钮) -->
+  <block wx:else>
+    <view class="quiz-default-view">
+      <!-- ++ 新增：加载中提示 ++ -->
+      <view wx:if="{{isParentLoading}}" class="loading-placeholder">
+        <view class="loading-spinner"></view>
+        <view class="loading-text">测验内容加载中...</view>
+      </view>
+
+      <!-- ++ 修改：空状态提示，仅在非加载状态下显示 ++ -->
+      <block wx:if="{{!isParentLoading}}">
+        <view wx:if="{{(!questions || questions.length === 0) && (!historyQuizzes || historyQuizzes.length === 0)}}" class="empty-list-placeholder">
+          <image src="/images/icons/empty-box.png" class="empty-icon" mode="aspectFit"></image>
+          <view class="empty-text">当前没有活动的测验任务，也没有历史测验记录。</view>
+          <view class="empty-text">您可以尝试选择其他回顾内容。</view>
+        </view>
+        <view wx:elif="{{!questions || questions.length === 0}}" class="empty-list-placeholder">
+          <image src="/images/icons/empty-task.png" class="empty-icon" mode="aspectFit"></image>
+          <view class="empty-text">当前没有选择测验任务。</view>
+          <view class="empty-text">请点击下方按钮选择回顾内容，或查看历史记录。</view>
+        </view>
+      </block>
+
+      <!-- "更换任务" 按钮，现在更突出 -->
+      <view class="actions-container">
+        <button class="btn-change-task main-action-button" bindtap="onChangeTask">
+          <image src="/images/icons/switch-task.png" class="btn-icon" mode="aspectFit"></image>
+          选择回顾内容
+        </button>
+      </view>
+
+      <!-- 历史测验记录 (仅在非加载状态下显示) -->
+      <block wx:if="{{!isParentLoading}}">
+        <view class="history-quiz-card" wx:if="{{historyQuizzes && historyQuizzes.length > 0}}">
+        <view class="section-title">历史测验</view>
+        <view class="history-quiz-item" wx:for="{{historyQuizzes}}" wx:key="id">
+          <view class="history-quiz-info">
+            <view class="history-quiz-title">{{item.title || '测验记录'}}</view>
+            <view class="history-quiz-score">得分: {{item.score !== undefined && item.score !== null ? item.score : '-'}}/100</view>
+            <view class="history-quiz-date">{{item.date || '未知日期'}}</view>
+          </view>
+          <button class="btn-view" bindtap="viewQuizResult" data-id="{{item.id}}">查看</button>
+          </view>
+        </view>
+        <view wx:else class="empty-history-standalone" >
+          <!-- 此条件仅当有当前任务但无历史记录时显示，通常上面 "选择回顾内容" 已足够 -->
+          <!-- <view class="empty-text">暂无历史测验记录。</view> -->
+        </view>
+      </block>
+    </view>
+  </block>
+</view>

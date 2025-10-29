@@ -1,0 +1,475 @@
+/* pages/review/index/index.wxss */
+
+.container {
+  padding: 0;
+  background-color: #f5f7fa;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Tab Navigation */
+.tab-nav {
+  display: flex;
+  background-color: #fff;
+  padding: 20rpx 0;
+  margin-bottom: 20rpx;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.05);
+  width: 96%;
+  border-radius: 0 0 16rpx 16rpx;
+}
+
+.tab-item {
+  flex: 1;
+  text-align: center;
+  font-size: 28rpx;
+  color: #666;
+  padding: 16rpx 0;
+  position: relative;
+}
+
+.tab-item.active {
+  color: #4080ff;
+  font-weight: 500;
+}
+
+.tab-item.active::after {
+  content: '';
+  position: absolute;
+  bottom: -10rpx;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 40rpx;
+  height: 4rpx;
+  background-color: #4080ff;
+  border-radius: 2rpx;
+}
+
+/* Common Styles */
+.tab-content {
+  padding: 20rpx 0;
+  width: 96%;
+}
+
+.section-title {
+  font-size: 36rpx;
+  font-weight: bold;
+  margin-bottom: 20rpx;
+  color: #333;
+}
+
+/* Word Card Styles */
+.word-card {
+  background-color: #fff;
+  border-radius: 16rpx;
+  padding: 40rpx;
+  margin-bottom: 30rpx;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.08);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.word-english {
+  font-size: 48rpx;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 10rpx;
+  color: #333;
+}
+
+.word-chinese {
+  font-size: 32rpx;
+  text-align: center;
+  color: #666;
+  margin-bottom: 30rpx;
+}
+
+.example-sentence {
+  background-color: #f5f7fa;
+  padding: 20rpx;
+  border-radius: 8rpx;
+  font-size: 28rpx;
+  color: #666;
+  margin-bottom: 30rpx;
+  text-align: center;
+}
+
+.card-actions {
+  display: flex;
+  justify-content: center;
+  gap: 30rpx;
+}
+
+.btn-unknown, .btn-known {
+  width: 45%;
+  border-radius: 8rpx;
+  padding: 20rpx 0;
+  font-size: 28rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-unknown {
+  background-color: #fff;
+  color: #666;
+  border: 2rpx solid #ddd;
+}
+
+.btn-known {
+  background-color: #4080ff;
+  color: #fff;
+}
+
+.icon {
+  margin-right: 8rpx;
+  font-weight: bold;
+}
+
+/* 新增进度指示器样式 
+.progress-indicator {
+  text-align: right;
+  padding: 0 30rpx 20rpx;
+  font-size: 28rpx;
+  color: #666666;
+}
+
+.progress-dots {
+  display: flex;
+  margin-top: 15rpx;
+}
+
+.dot {
+  width: 16rpx;
+  height: 16rpx;
+  border-radius: 50%;
+  background-color: #ddd;
+  margin: 0 8rpx;
+}
+
+.dot.active {
+  background-color: #4285f4;
+  width: 30rpx;
+  border-radius: 8rpx;
+}
+
+.dot.completed {
+  background-color: #a0c4ff;
+}
+
+/* Review Content Styles */
+.review-content {
+  margin-top: 40rpx;
+  width: 100%;
+}
+
+.review-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fff;
+  padding: 30rpx;
+  border-radius: 8rpx;
+  margin-bottom: 20rpx;
+}
+
+.review-item-info {
+  flex: 1;
+}
+
+.review-item-title {
+  font-size: 30rpx;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 8rpx;
+}
+
+.review-item-date {
+  font-size: 24rpx;
+  color: #999;
+}
+
+.btn-review {
+  width: 160rpx;
+  background-color: #fff;
+  color: #4080ff;
+  border: 2rpx solid #4080ff;
+  border-radius: 8rpx;
+  padding: 10rpx 0;
+  font-size: 26rpx;
+}
+
+/* 复习状态提示样式 */
+.review-status {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60rpx 40rpx;
+  margin: 40rpx 0;
+  border-radius: 16rpx;
+  text-align: center;
+}
+
+.review-status.completed {
+  background-color: #f6ffed;
+  border: 2rpx solid #b7eb8f;
+}
+
+.review-status.submitting {
+  background-color: #fff7e6;
+  border: 2rpx solid #ffd666;
+}
+
+.review-status .status-icon {
+  font-size: 60rpx;
+  margin-bottom: 20rpx;
+}
+
+.review-status.completed .status-icon {
+  color: #52c41a;
+}
+
+.review-status.submitting .status-icon {
+  color: #fa8c16;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+.review-status .status-text {
+  font-size: 32rpx;
+  font-weight: 500;
+  margin-bottom: 10rpx;
+}
+
+.review-status.completed .status-text {
+  color: #52c41a;
+}
+
+.review-status.submitting .status-text {
+  color: #fa8c16;
+}
+
+.review-status .status-tip {
+  font-size: 26rpx;
+  color: #666;
+}
+
+/* 状态提示中的操作按钮 */
+.review-status .status-actions {
+  margin-top: 30rpx;
+}
+
+.review-status .btn-change-task {
+  background-color: #4080ff;
+  color: #fff;
+  border: none;
+  border-radius: 8rpx;
+  padding: 20rpx 40rpx;
+  font-size: 28rpx;
+  font-weight: 500;
+}
+
+.review-status .btn-change-task:active {
+  background-color: #3366cc;
+}
+
+/* 脉冲动画 */
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Pronunciation Practice Styles */
+.pronunciation-card {
+  background-color: #fff;
+  border-radius: 16rpx;
+  padding: 40rpx;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.08);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.pronunciation-image {
+  width: 100%;
+  height: 300rpx;
+  background-color: #f5f7fa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8rpx;
+  margin-bottom: 30rpx;
+}
+
+.pronunciation-image image {
+  width: 100rpx;
+  height: 100rpx;
+  opacity: 0.3;
+}
+
+.word-info {
+  margin-bottom: 20rpx;
+}
+
+.pronunciation-actions {
+  margin: 30rpx 0;
+}
+
+.btn-listen {
+  width: 100%;
+  background-color: #fff;
+  color: #4080ff;
+  border: 2rpx solid #4080ff;
+  border-radius: 8rpx;
+  padding: 16rpx 0;
+  font-size: 28rpx;
+}
+
+.record-actions {
+  display: flex;
+  justify-content: center;
+  gap: 30rpx;
+  margin-bottom: 30rpx;
+}
+
+.btn-record {
+  width: 60%;
+  background-color: #4080ff;
+  color: #fff;
+  border-radius: 8rpx;
+  padding: 16rpx 0;
+  font-size: 28rpx;
+}
+
+.btn-next {
+  width: 30%;
+  background-color: #fff;
+  color: #333;
+  border: 2rpx solid #ddd;
+  border-radius: 8rpx;
+  padding: 16rpx 0;
+  font-size: 28rpx;
+}
+
+/* Quiz Styles - 更新为两个独立卡片 */
+.quiz-card, .history-quiz-card {
+  background-color: #fff;
+  border-radius: 16rpx;
+  padding: 30rpx;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.08);
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 30rpx;
+}
+
+.quiz-description {
+  font-size: 28rpx;
+  color: #666;
+  margin-bottom: 30rpx;
+}
+
+.quiz-questions {
+  margin-bottom: 30rpx;
+}
+
+.quiz-question {
+  margin-bottom: 40rpx;
+}
+
+.question-text {
+  font-size: 30rpx;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 20rpx;
+}
+
+.question-options {
+  padding-left: 20rpx;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20rpx;
+  font-size: 28rpx;
+  color: #333;
+}
+
+.btn-submit {
+  width: 100%;
+  background-color: #4080ff;
+  color: #fff;
+  border-radius: 8rpx;
+  padding: 20rpx 0;
+  font-size: 30rpx;
+}
+
+.history-quiz-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20rpx 0;
+  border-bottom: 2rpx solid #f0f0f0;
+}
+
+.history-quiz-item:last-child {
+  border-bottom: none;
+}
+
+.history-quiz-info {
+  flex: 1;
+}
+
+.history-quiz-title {
+  font-size: 28rpx;
+  color: #333;
+  margin-bottom: 8rpx;
+}
+
+.history-quiz-score {
+  font-size: 24rpx;
+  color: #999;
+}
+
+.btn-view {
+  width: 160rpx;
+  background-color: #fff;
+  color: #666;
+  border: 2rpx solid #ddd;
+  border-radius: 8rpx;
+  padding: 10rpx 0;
+  font-size: 26rpx;
+  margin-right: 40rpx;
+}
+
+
+/* 添加进度条容器样式 */
+.progress-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 20rpx 0 40rpx;
+  width: 100%;
+}
+
+.progress-text {
+  font-size: 28rpx;
+  color: #666666;
+  margin-bottom: 10rpx;
+}
+
+/* 优化自定义卡片样式 */
+.custom-word-card {
+  width: 100%;
+  margin: 0 auto 30rpx;
+}

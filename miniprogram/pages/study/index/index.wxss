@@ -1,0 +1,929 @@
+/* 全局容器 */
+.container {
+  padding: 30rpx;
+  background-color: #f8f9fa;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* 用户信息区域 */
+.user-info-section {
+  display: flex;
+  align-items: center;
+  margin-bottom: 40rpx;
+  padding: 20rpx;
+  background-color: #ffffff;
+  border-radius: 16rpx;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.05);
+}
+
+.avatar-container {
+  margin-right: 20rpx;
+}
+
+.avatar {
+  width: 100rpx;
+  height: 100rpx;
+  border-radius: 50%;
+  border: 2rpx solid #4CAF50;
+}
+
+.user-details {
+  flex: 1;
+}
+
+.username {
+  font-size: 34rpx;
+  font-weight: 600;
+  color: #333333;
+  margin-bottom: 6rpx;
+  display: block;
+}
+
+.streak-container {
+  display: flex;
+  align-items: center;
+}
+
+.streak-icon {
+  width: 32rpx;
+  height: 32rpx;
+  margin-right: 8rpx;
+}
+
+.streak-text {
+  font-size: 26rpx;
+  color: #FF9800;
+}
+
+.login-btn {
+  padding: 10rpx 30rpx;
+  background-color: #4CAF50;
+  color: white;
+  border-radius: 30rpx;
+  font-size: 28rpx;
+  line-height: 1.5;
+}
+
+/* 每日进度区域 */
+.daily-progress-section {
+  background-color: #ffffff;
+  padding: 30rpx;
+  border-radius: 16rpx;
+  margin-bottom: 40rpx;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.05);
+}
+
+.progress-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20rpx;
+}
+
+.progress-title {
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #333333;
+}
+
+.progress-detail {
+  font-size: 28rpx;
+  color: #4CAF50;
+}
+
+.progress-bar {
+  margin-bottom: 20rpx;
+}
+
+.daily-task-btn {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20rpx;
+  background-color: #f1f8e9;
+  border-radius: 12rpx;
+  color: #4CAF50;
+  font-size: 28rpx;
+  font-weight: 500;
+}
+
+.arrow-icon {
+  width: 32rpx;
+  height: 32rpx;
+}
+
+/* 学习分类区域 */
+.categories-section {
+  background-color: #ffffff;
+  padding: 30rpx;
+  border-radius: 16rpx;
+  margin-bottom: 40rpx;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.05);
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15rpx;
+}
+
+.section-title {
+  font-size: 36rpx;
+  font-weight: 600;
+  color: #333333;
+}
+
+.view-all-container {
+  display: flex;
+  align-items: center;
+}
+
+.view-all-text {
+  font-size: 28rpx;
+  color: #4080FF;
+}
+
+.arrow-icon {
+  width: 28rpx;
+  height: 28rpx;
+  margin-left: 6rpx;
+}
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30rpx;
+}
+
+.category-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 20rpx;
+  background-color: #f5f5f5;
+  border-radius: 12rpx;
+  position: relative;
+}
+
+.category-icon-container {
+  width: 100rpx;
+  height: 100rpx;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 16rpx;
+  position: relative;
+  border-radius: 50%;
+  background-color: #ffffff;
+  box-shadow: 0 4rpx 8rpx rgba(0, 0, 0, 0.1);
+}
+
+.category-icon {
+  width: 60rpx;
+  height: 60rpx;
+}
+
+.category-progress-indicator {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 6rpx;
+  background-color: #4CAF50;
+  border-radius: 3rpx;
+}
+
+.category-name {
+  font-size: 28rpx;
+  font-weight: 500;
+  color: #333333;
+  margin-bottom: 8rpx;
+}
+
+.category-progress {
+  font-size: 24rpx;
+  color: #757575;
+}
+
+/* 单词学习区域 */
+.vocabulary-section {
+  background-color: #ffffff;
+  padding: 30rpx;
+  border-radius: 16rpx;
+  margin-bottom: 40rpx;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.05);
+}
+
+.view-all {
+  display: flex;
+  align-items: center;
+  font-size: 26rpx;
+  color: #4CAF50;
+}
+
+.word-list {
+  margin-top: 20rpx;
+}
+
+.word-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24rpx 0;
+  border-bottom: 1rpx solid #f0f0f0;
+}
+
+.word-item:last-child {
+  border-bottom: none;
+}
+
+.word-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.word-text {
+  font-size: 30rpx;
+  font-weight: 500;
+  color: #333333;
+  margin-bottom: 6rpx;
+}
+
+.word-translation {
+  font-size: 26rpx;
+  color: #757575;
+}
+
+.word-status {
+  width: 40rpx;
+  height: 40rpx;
+}
+
+/* 通用卡片样式 */
+.study-plan-section,
+.today-study-section,
+.preview-study-section {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 30rpx;
+  border-radius: 16rpx;
+  margin-bottom: 30rpx;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.05);
+  box-sizing: border-box;
+}
+
+/* 预览学习部分样式 */
+.preview-study-section {
+  border-left: 8rpx solid #FF9800;
+}
+
+.preview-tag {
+  padding: 4rpx 16rpx;
+  background-color: #FF9800;
+  color: white;
+  border-radius: 20rpx;
+  font-size: 24rpx;
+}
+
+/* 当前学习日标签 */
+.current-day-tag {
+  padding: 4rpx 16rpx;
+  background-color: #4080FF;
+  color: white;
+  border-radius: 20rpx;
+  font-size: 24rpx;
+}
+
+/* 学习计划部分 */
+.plan-progress {
+  font-size: 28rpx;
+  color: #666666;
+  margin-bottom: 10rpx;
+}
+
+.plan-progress-bar {
+  margin-bottom: 20rpx;
+  border-radius: 15rpx;
+  overflow: hidden;
+}
+
+.week-selector {
+  display: flex;
+  justify-content: space-between;
+  margin: 20rpx 0 10rpx;
+}
+
+.week-item {
+  padding: 16rpx 30rpx;
+  background-color: #f5f5f5;
+  border-radius: 30rpx;
+  font-size: 28rpx;
+  color: #666666;
+  text-align: center;
+}
+
+.week-item.active {
+  background-color: #ffffff;
+  color: #333333;
+  font-weight: 500;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.1);
+}
+
+.day-selector {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20rpx;
+  position: relative;
+  padding: 10rpx 5rpx;
+  border-radius: 40rpx;
+  overflow: hidden;
+}
+
+.day-item {
+  width: 80rpx;
+  height: 80rpx;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #FFFFFF;
+  border-radius: 50%;
+  font-size: 32rpx;
+  color: #666666;
+  position: relative;
+  z-index: 2;
+  margin: 10rpx 0;
+  box-shadow: 0 2rpx 5rpx rgba(0, 0, 0, 0.1);
+}
+
+.day-item.active {
+  background-color: #4080FF;
+  color: #ffffff;
+  font-weight: 500;
+  box-shadow: 0 2rpx 8rpx rgba(0, 0, 0, 0.2);
+  z-index: 3;
+}
+
+/* 当前学习天特殊标记 */
+.day-item.current-day {
+  position: relative;
+}
+
+.day-item.current-day:after {
+  content: '';
+  position: absolute;
+  bottom: -8rpx;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 12rpx;
+  height: 12rpx;
+  background-color: #FF5722;
+  border-radius: 50%;
+}
+
+/* 连续学习天数背景 */
+.streak-background {
+  position: absolute;
+  height: 90rpx;
+  border-radius: 45rpx;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1;
+  opacity: 0.8;
+  box-sizing: border-box;
+  /* 添加过渡效果 */
+  transition: all 0.3s ease;
+}
+
+.plan-description {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  margin-top: 10rpx;
+}
+
+.plan-content {
+  font-size: 28rpx;
+  color: #333333;
+}
+
+/* 今日学习部分 */
+.day-tag {
+  display: flex;
+  align-items: center;
+  padding: 8rpx 20rpx;
+  background-color: #f5f5f5;
+  border-radius: 20rpx;
+  font-size: 24rpx;
+  color: #666666;
+}
+
+.calendar-icon {
+  width: 24rpx;
+  height: 24rpx;
+  margin-right: 6rpx;
+}
+
+.lesson-list {
+  margin-bottom: 30rpx;
+}
+
+.lesson-item {
+  display: flex;
+  align-items: center;
+  padding: 30rpx 0;
+  border-bottom: 1rpx solid #f0f0f0;
+  position: relative;
+}
+
+.lesson-item:last-child {
+  border-bottom: none;
+}
+
+.lesson-left-border {
+  position: absolute;
+  left: 0;
+  top: 20rpx;
+  bottom: 20rpx;
+  width: 8rpx;
+  border-radius: 4rpx;
+}
+
+.lesson-number {
+  width: 60rpx;
+  height: 60rpx;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #E8F0FE;
+  border-radius: 50%;
+  font-size: 32rpx;
+  color: #4080FF;
+  margin: 0 30rpx 0 20rpx;
+}
+
+.lesson-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.lesson-title {
+  font-size: 30rpx;
+  font-weight: 500;
+  color: #333333;
+  margin-bottom: 8rpx;
+}
+
+.lesson-subtitle {
+  font-size: 26rpx;
+  color: #999999;
+}
+
+.lesson-type {
+  padding: 8rpx 20rpx;
+  background-color: #f5f5f5;
+  border-radius: 20rpx;
+  font-size: 24rpx;
+  color: #666666;
+}
+
+.start-study-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 90rpx;
+  background-color: #4080FF;
+  color: #ffffff;
+  border-radius: 45rpx;
+  font-size: 32rpx;
+  font-weight: 500;
+}
+
+.play-icon {
+  width: 32rpx;
+  height: 32rpx;
+  margin-right: 10rpx;
+}
+
+/* 底部空间 */
+.bottom-space {
+  height: 100rpx;
+}
+
+/* 日历图标 */
+.day-icon {
+  width: 60rpx;
+  height: 60rpx;
+  border-radius: 8rpx;
+}
+
+/* 加载与错误状态样式 */
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60rpx 0;
+  background-color: #ffffff;
+  border-radius: 12rpx;
+  margin: 30rpx;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.05);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.loading-icon {
+  width: 80rpx;
+  height: 80rpx;
+  border: 6rpx solid #f3f3f3;
+  border-top: 6rpx solid #4080FF;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 20rpx;
+}
+
+/* 预览内容加载图标 */
+.mini-loading-icon {
+  width: 40rpx;
+  height: 40rpx;
+  border: 4rpx solid #f3f3f3;
+  border-top: 4rpx solid #FF9800;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 10rpx;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.loading-text {
+  font-size: 30rpx;
+  color: #666666;
+}
+
+.error-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60rpx 0;
+  background-color: #ffffff;
+  border-radius: 12rpx;
+  margin: 30rpx;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.05);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.error-icon {
+  font-size: 60rpx;
+  margin-bottom: 20rpx;
+}
+
+.error-text {
+  font-size: 30rpx;
+  color: #ff4d4f;
+  margin-bottom: 30rpx;
+  text-align: center;
+  padding: 0 40rpx;
+}
+
+.retry-button {
+  background-color: #4080FF;
+  color: white;
+  font-size: 28rpx;
+  padding: 10rpx 40rpx;
+  border-radius: 30rpx;
+}
+
+/* 无任务提示样式 */
+.no-lesson-tip {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60rpx 0;
+  margin: 20rpx 0;
+}
+
+.no-lesson-icon {
+  font-size: 60rpx;
+  margin-bottom: 20rpx;
+  color: #bbb;
+}
+
+.no-lesson-text {
+  font-size: 30rpx;
+  color: #999;
+}
+
+/* 预览加载样式 */
+.preview-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40rpx 0;
+  color: #999;
+  font-size: 28rpx;
+}
+
+/* 分类卡片样式 - 优化布局 */
+.category-list {
+  margin: 20rpx 0 30rpx;
+}
+
+.category-item {
+  display: flex;
+  align-items: stretch;
+  background-color: #FFFFFF;
+  border-radius: 16rpx;
+  margin-bottom: 20rpx;
+  box-shadow: 0 2rpx 8rpx rgba(0, 0, 0, 0.08);
+  position: relative;
+  overflow: hidden;
+}
+
+.category-left-border {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 8rpx;
+  border-radius: 4rpx 0 0 4rpx;
+}
+
+/* 新增主体容器，用于水平布局内容和徽章 */
+.category-main {
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30rpx 20rpx 30rpx 28rpx; /* 左侧padding增加，为左侧边框留出空间 */
+}
+
+.category-content {
+  flex: 1;
+  min-width: 0; /* 确保flex项可以正确收缩 */
+}
+
+.category-title {
+  font-size: 32rpx;
+  font-weight: 500;
+  color: #333333;
+  margin-bottom: 12rpx;
+  line-height: 1.3;
+}
+
+.category-subtitle {
+  font-size: 26rpx;
+  color: #666666;
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 480rpx; /* 控制最大宽度防止挤压徽章 */
+}
+
+.category-badge {
+  padding: 8rpx 20rpx;
+  border-radius: 20rpx;
+  font-size: 24rpx;
+  color: #FFFFFF;
+  margin-left: 20rpx;
+  white-space: nowrap; /* 防止徽章文字换行 */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: fit-content;
+  min-width: 120rpx; /* 设置最小宽度使徽章看起来更统一 */
+  text-align: center;
+}
+
+/* 适配不同的任务类型卡片样式 */
+.category-item[data-task-type="phonics"] .category-badge {
+  background-color: #4080FF !important;
+}
+
+.category-item[data-task-type="words"] .category-badge {
+  background-color: #00C292 !important;
+}
+
+.category-item[data-task-type="story"] .category-badge {
+  background-color: #9C27B0 !important;
+}
+
+.category-item[data-task-type="dialogue"] .category-badge {
+  background-color: #FF5722 !important;
+}
+
+.category-item[data-task-type="test"] .category-badge {
+  background-color: #FF9800 !important;
+}
+
+/* 新增：今日完成后的 "明日学习" 标签样式 */
+.completed-today-tag {
+  padding: 4rpx 16rpx;
+  background-color: #28a745; /* 示例颜色：成功绿 */
+  color: white;
+  border-radius: 20rpx;
+  font-size: 24rpx;
+}
+
+/* 新增：预览区 "已完成" 标签样式 */
+.view-completed-tag {
+  padding: 4rpx 16rpx;
+  background-color: #28a745; /* 与 "明日学习" 标签颜色一致或按需修改 */
+  color: white;
+  border-radius: 20rpx;
+  font-size: 24rpx;
+}
+
+/* 新增：今日完成后底部操作按钮容器样式 */
+.action-buttons-container {
+  display: flex;
+  justify-content: space-around; /* 或 space-between */
+  margin-top: 30rpx; /* 与原 "开始学习" 按钮保持一定间距 */
+  width: 100%;
+}
+
+/* 新增：通用操作按钮样式 */
+.action-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45%; /* 两个按钮各占约一半宽度，可根据实际调整 */
+  height: 80rpx;
+  border-radius: 40rpx; /* 圆角 */
+  font-size: 28rpx;
+  font-weight: 500;
+  color: white;
+  padding: 0 20rpx; /* 按钮内边距 */
+  box-sizing: border-box;
+}
+
+/* 新增：按钮内图标样式 */
+.action-btn .btn-icon {
+  width: 32rpx;
+  height: 32rpx;
+  margin-right: 10rpx;
+}
+
+/* 新增："去练习"按钮特定样式 */
+.practice-btn {
+  background-color: #52c41a; /* 示例颜色：亮绿色 */
+}
+
+/* 新增："去复习"按钮特定样式 */
+.review-btn {
+  background-color: #faad14; /* 示例颜色：橙黄色 */
+}
+
+/* 新增：预览区 "查看内容" 按钮样式 (也可用于今日完成后的查看内容) */
+.view-content-btn {
+  margin-top: 30rpx; /* 与上方内容间距 */
+  background-color: #007bff; /* 示例颜色：主蓝色 */
+  color: white;
+  border-radius: 30rpx; /* 圆角 */
+  font-size: 28rpx;
+  height: 70rpx;
+  /* line-height: 70rpx; */ /* 移除 line-height */
+  width: 100%; /* 宽度占满 */
+  
+  /* 新增：使用 Flexbox 实现内容垂直居中 */
+  display: flex;
+  align-items: center; /* 垂直居中 */
+  justify-content: center; /* 水平居中 (如果需要的话，对于单行文本可能不明显，但良好实践) */
+  padding: 0; /* 确保没有额外的 padding 影响居中 */
+  box-sizing: border-box; /* 确保 padding 和 border 不会增加总尺寸 */
+}
+
+/* 为今日已完成板块的 "查看内容" 按钮添加特定间距 */
+.today-completed-view-btn {
+  margin-top: 20rpx; /* 调整与上方按钮组的间距 */
+}
+
+/* 骨架屏样式 */
+.skeleton-container {
+  width: 100%;
+  padding: 0; /* 骨架屏自身不设padding，由内部卡片控制 */
+  box-sizing: border-box;
+}
+
+.skeleton-card {
+  background-color: #ffffff;
+  border-radius: 16rpx;
+  padding: 30rpx;
+  margin-bottom: 30rpx;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.05); /* 与实际卡片阴影一致 */
+}
+
+.skeleton-line {
+  background-color: #e9ecef; /* 骨架屏线条颜色 */
+  border-radius: 8rpx; /* 线条圆角 */
+  margin-bottom: 20rpx; /* 线条间默认下间距 */
+  animation: skeleton-pulse 1.5s infinite ease-in-out; /* 脉冲动画 */
+}
+
+.skeleton-line.title {
+  width: 40%;
+  height: 36rpx; /* 模拟标题高度 */
+}
+
+.skeleton-line.text {
+  width: 80%;
+  height: 28rpx; /* 模拟普通文本高度 */
+}
+
+.skeleton-line.short-text {
+  width: 60%;
+  height: 28rpx; /* 模拟短文本高度 */
+}
+.skeleton-line.progress-bar {
+  width: 100%;
+  height: 12rpx; /* 模拟进度条高度 */
+  margin-top: 10rpx; /* 与实际进度条间距一致 */
+  margin-bottom: 30rpx;
+}
+.skeleton-line.button {
+  width: 100%;
+  height: 90rpx; /* 模拟按钮高度 */
+  border-radius: 45rpx; /* 按钮圆角 */
+  margin-top: 30rpx; /* 与实际按钮间距一致 */
+}
+
+
+.skeleton-week-selector {
+  display: flex;
+  justify-content: space-between;
+  margin: 30rpx 0; /* 与实际周选择器间距一致 */
+}
+
+.skeleton-week-item {
+  width: 22%; /* 约等于 (100% - 3*gap) / 4 */
+  height: 68rpx; 
+  background-color: #e9ecef;
+  border-radius: 30rpx;
+  animation: skeleton-pulse 1.5s infinite ease-in-out;
+}
+
+.skeleton-day-selector {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30rpx; /* 与实际天数选择器间距一致 */
+}
+
+.skeleton-day-item {
+  width: 80rpx; /* 模拟天数圆点大小 */
+  height: 80rpx;
+  background-color: #e9ecef;
+  border-radius: 50%; /* 圆形 */
+  animation: skeleton-pulse 1.5s infinite ease-in-out;
+}
+
+/* 骨架屏中的任务项 */
+.skeleton-task-item {
+  display: flex;
+  align-items: center;
+  padding: 20rpx 0; /* 模拟任务项上下padding */
+  margin-bottom: 15rpx; /* 模拟任务项间距 */
+}
+
+.skeleton-task-left {
+  width: 8rpx; 
+  height: 80rpx; 
+  background-color: #e0e0e0; 
+  border-radius: 4rpx;
+  margin-right: 20rpx; /* 与实际布局一致 */
+  animation: skeleton-pulse 1.5s infinite ease-in-out;
+}
+
+.skeleton-task-right {
+  flex: 1;
+}
+/* 确保最后一个骨架线条没有下间距，如果它是卡片的最后一个元素 */
+.skeleton-task-right .skeleton-line:last-child {
+  margin-bottom: 0;
+}
+.skeleton-card .skeleton-line:last-child {
+    margin-bottom: 0;
+}
+
+
+@keyframes skeleton-pulse {
+  0% {
+    opacity: 0.6;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.6;
+  }
+}

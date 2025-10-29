@@ -1,0 +1,139 @@
+<wxs src="../../../utils/utils.wxs" module="utils"/>
+<view class="container">
+    <!-- 顶部导航栏 -->
+    <view class="tab-bar">
+        <view
+                wx:for="{{tabs}}"
+                wx:key="index"
+                class="tab-item {{currentTab === index ? 'active' : ''}}"
+                bindtap="switchTab"
+                data-index="{{index}}"
+        >
+            {{item}}
+        </view>
+    </view>
+
+    <!-- 内容区域 -->
+    <view class="content-box">
+        <!-- 拼读规则模块 -->
+        <view wx:if="{{currentTab === 0}}" class="phonics-container">
+            <view wx:if="{{isLoadingPhonics}}" class="loading-container">
+                <view class="loading-spinner"></view>
+                <view class="loading-text">正在加载拼读规则...</view>
+            </view>
+            <phonics-learning
+                wx:else
+                phonics-rules="{{phonicsRules}}"
+                current-index="{{currentRuleIndex}}"
+                bind:next="handlePhonicsNext"
+                bind:prev="handlePhonicsPrev"
+                bind:audioplay="handlePhonicsAudioPlay"
+            />
+        </view>
+
+        <!-- 单词学习模块 -->
+        <view wx:if="{{currentTab === 1}}" class="word-container">
+            <view wx:if="{{isLoadingWords}}" class="loading-container">
+                <view class="loading-spinner"></view>
+                <view class="loading-text">正在加载单词...</view>
+            </view>
+            <word-learning
+                wx:else
+                vocabulary-words="{{vocabularyWords}}"
+                current-index="{{currentWordIndex}}"
+                bind:next="handleWordNext"
+                bind:prev="handleWordPrev"
+                bind:mark="handleWordMark"
+                bind:audioplay="handlePhonicsAudioPlay"
+            />
+        </view>
+
+        <!-- 故事阅读模块 -->
+        <view wx:if="{{currentTab === 2}}" class="story-container">
+            <view wx:if="{{isLoadingStories}}" class="loading-container">
+                <view class="loading-spinner"></view>
+                <view class="loading-text">正在加载故事...</view>
+            </view>
+            <story-reading
+                wx:else
+                stories="{{stories}}"
+                vocabulary-words="{{vocabularyWords}}"
+                current-index="{{currentStoryIndex}}"
+                bind:next="handleStoryNext"
+                bind:prev="handleStoryPrev"
+                bind:complete="handleStoryComplete"
+                bind:audioplay="handlePhonicsAudioPlay"
+            />
+        </view>
+    </view>
+
+    <!-- 统一的底部导航按钮 -->
+    <view class="fixed-bottom-nav">
+        <view class="progress-container">
+            <!-- 添加音频播放器 -->
+            <view class="audio-player-container">
+                <view class="audio-player-wrapper">
+                    <audio-player
+                        id="audioPlayer"
+                        src="{{currentAudioSrc}}"
+                        showInfo="{{false}}"
+                        bind:play="handleAudioPlay"
+                        bind:pause="handleAudioPause"
+                        bind:ended="handleAudioEnded"
+                        bind:error="handleAudioError"
+                        bind:requestdefaultsrc="handleAudioPlayerRequestDefaultSrc"
+                    />
+                </view>
+            </view>
+
+            <view class="progress-text">
+                <text>{{utils.getProgressText(currentTab)}} ({{utils.getProgressCount(
+                    currentTab === 0 ? currentRuleIndex :
+                    currentTab === 1 ? currentWordIndex : currentStoryIndex,
+                    currentTab === 0 ? phonicsRules.length :
+                    currentTab === 1 ? vocabularyWords.length : stories.length
+                )}}) · 总进度 ({{utils.getCurrentProgressValue(currentTab, currentRuleIndex, currentWordIndex, currentStoryIndex, phonicsRules.length, vocabularyWords.length) + "/" + utils.getTotalProgressValue(phonicsRules.length, vocabularyWords.length, stories.length)}})</text>
+            </view>
+
+            <!-- 使用progress-bar组件 -->
+
+            <segmented-progress-bar
+                current-tab="{{currentTab}}"
+                current-rule-index="{{currentRuleIndex}}"
+                phonics-rules-length="{{phonicsRules.length}}"
+                current-word-index="{{currentWordIndex}}"
+                vocabulary-words-length="{{vocabularyWords.length}}"
+                current-story-index="{{currentStoryIndex}}"
+                stories-length="{{stories.length}}"
+            />
+
+
+        </view>
+
+        <view class="nav-buttons">
+            <button class="prev-btn" bindtap="handlePrev"
+                    disabled="{{utils.isPrevDisabled(currentTab, currentRuleIndex)}}">上一步
+            </button>
+                        <!-- 在故事阅读最后一个故事时显示"完成学习"或"完成"按钮 -->
+            <block wx:if="{{currentTab === 2 && utils.isLastStory(currentStoryIndex, stories.length)}}">
+                <button
+                        wx:if="{{!isViewing}}"
+                        class="complete-btn"
+                        bindtap="handleComplete">完成学习
+                </button>
+                <button
+                        wx:else
+                        class="complete-btn"
+                        bindtap="handleReturnToHome">完成
+                </button>
+            </block>
+            <button
+                    wx:else
+                    class="next-btn"
+                    bindtap="handleNext"
+                    >下一步
+            </button>
+        </view>
+
+    </view>
+</view>

@@ -1,0 +1,235 @@
+<view class="container">
+    <!-- 骨架屏：仅在 loading 为 true 且 firstScreenDataLoaded 为 false 时显示 -->
+    <view class="skeleton-container" wx:if="{{loading && !firstScreenDataLoaded}}">
+        <view class="skeleton-card skeleton-study-plan">
+            <view class="skeleton-line title"></view>
+            <view class="skeleton-line short-text"></view>
+            <view class="skeleton-line progress-bar"></view>
+            <view class="skeleton-week-selector">
+                <view class="skeleton-week-item"></view>
+                <view class="skeleton-week-item"></view>
+                <view class="skeleton-week-item"></view>
+                <view class="skeleton-week-item"></view>
+            </view>
+            <view class="skeleton-day-selector">
+                <view class="skeleton-day-item"></view>
+                <view class="skeleton-day-item"></view>
+                <view class="skeleton-day-item"></view>
+                <view class="skeleton-day-item"></view>
+                <view class="skeleton-day-item"></view>
+                <view class="skeleton-day-item"></view>
+                <view class="skeleton-day-item"></view>
+            </view>
+            <view class="skeleton-line short-text"></view>
+        </view>
+        <view class="skeleton-card skeleton-today-study">
+            <view class="skeleton-line title"></view>
+            <view class="skeleton-task-item">
+                <view class="skeleton-task-left"></view>
+                <view class="skeleton-task-right">
+                    <view class="skeleton-line text"></view>
+                    <view class="skeleton-line short-text"></view>
+                </view>
+            </view>
+            <view class="skeleton-task-item">
+                <view class="skeleton-task-left"></view>
+                <view class="skeleton-task-right">
+                    <view class="skeleton-line text"></view>
+                    <view class="skeleton-line short-text"></view>
+                </view>
+            </view>
+            <view class="skeleton-line button"></view>
+        </view>
+    </view>
+    
+    <!-- 实际内容区域：当首屏数据已加载 (firstScreenDataLoaded为true) 时显示 -->
+    <block wx:if="{{firstScreenDataLoaded}}">
+        <!-- 错误提示：仅在加载彻底失败且没有任何缓存支撑，并且当前不在loading时显示 -->
+        <view class="error-container" wx:if="{{error && !planLoaded && !userInfo && !loading}}">
+            <view class="error-icon">❌</view>
+            <view class="error-text">{{error}}</view>
+            <button class="retry-button" bindtap="retryFetchAllData">重试</button>
+        </view>
+        
+        <!-- 学习计划内容：只要 planData 或 userInfo 有数据（来自缓存或服务器）就尝试渲染，且没有致命错误 -->
+        <block wx:if="{{(planData || userInfo) && !error}}">
+            <!-- 学习计划部分 -->
+            <view class="study-plan-section">
+                <view class="section-header">
+                    <text class="section-title">28天自然拼读入门</text>
+                    <view class="view-all-container" bindtap="viewAllPlan">
+                        <text class="view-all-text">查看全部</text>
+                        <image class="arrow-icon" src="/images/icons/arrow-right.png"></image>
+                    </view>
+                </view>
+
+                <view class="plan-progress">第{{userOverallProgressDay}}天 / 共{{totalDays}}天</view>
+
+                <progress-bar
+                        value="{{userOverallProgressDay}}"
+                        max="{{totalDays}}"
+                        color="#4080FF"
+                        height="12"
+                        showInfo="{{false}}"
+                />
+
+                <!-- 周数选择 -->
+                <view class="week-selector">
+                    <view class="week-item {{currentWeek === item.id ? 'active' : ''}}"
+                          wx:for="{{weeks}}"
+                          wx:key="id"
+                          bindtap="switchWeek"
+                          data-id="{{item.id}}">
+                        {{item.name}}
+                    </view>
+                </view>
+
+                <!-- 天数选择 -->
+                <view class="day-selector">
+                    <!-- 连续学习天数背景 -->
+                    <block wx:for="{{visibleStreakGroups}}" wx:key="index">
+                        <view class="streak-background"
+                              style="left:{{item.position}}%; width:{{item.width}}%; background-color:{{item.color}};">
+                        </view>
+                    </block>
+
+                    <view class="day-item {{selectedDay === item ? 'active' : ''}} {{userOverallProgressDay === item ? 'current-day' : ''}}"
+                          wx:for="{{days}}"
+                          wx:key="index"
+                          bindtap="previewDay"
+                          data-day="{{item}}">
+                        {{item}}
+                    </view>
+                </view>
+
+                <!-- 学习内容描述 -->
+                <view class="plan-description">
+                    <text class="plan-content">{{currentWeekContent}}</text>
+                </view>
+            </view>
+
+            <!-- 预览学习部分 (当选择的日期不是日历目标学习日时显示) -->
+            <view class="preview-study-section" wx:if="{{selectedDay !== calendarTargetPlanDay && (previewLessons.length > 0 || previewLoading)}}">
+                <view class="section-header">
+                    <text class="section-title">第{{selectedDay}}天学习内容</text>
+                    <!-- 根据选中日期是否完成，显示不同标签 -->
+                    <view class="preview-tag" wx:if="{{!selectedDayCompleted}}">预览</view>
+                    <view class="view-completed-tag" wx:if="{{selectedDayCompleted}}">已完成</view>
+                </view>
+
+                <!-- 预览加载中状态 -->
+                <view class="preview-loading" wx:if="{{previewLoading}}">
+                    <view class="mini-loading-icon"></view>
+                    <text>加载预览内容...</text>
+                </view>
+
+                <!-- 预览任务列表 - 分类卡片样式 (优化布局) -->
+                <view class="category-list" wx:elif="{{previewLessons.length > 0}}">
+                    <view class="category-item" wx:for="{{previewLessons}}" wx:key="id">
+                        <view class="category-left-border" style="background-color:{{item.color}};"></view>
+                        <view class="category-main">
+                            <view class="category-content">
+                                <view class="category-title">{{item.title}}</view>
+                                <view class="category-subtitle">{{item.subtitle}}</view>
+                            </view>
+                            <view class="category-badge" style="background-color:{{item.color}};">
+                                {{item.type}}
+                            </view>
+                        </view>
+                    </view>
+                </view>
+                
+                <!-- 预览无内容 -->
+                <view class="no-lesson-tip" wx:else>
+                    <view class="no-lesson-icon">📝</view>
+                    <view class="no-lesson-text">暂无学习任务</view>
+                </view>
+
+                <!-- 查看内容按钮：当预览的日期已完成，且有内容，且不在加载中时显示 -->
+                <button class="view-content-btn" 
+                        wx:if="{{selectedDayCompleted && previewLessons.length > 0 && !previewLoading}}" 
+                        bindtap="viewCompletedDayContent" 
+                        data-day="{{selectedDay}}">
+                    查看内容
+                </button>
+            </view>
+
+            <!-- 今日学习部分 - 修改为分类卡片样式 -->
+            <view class="today-study-section">
+                <view class="section-header">
+                    <!-- 根据日历目标日是否完成，显示不同标题和标签 -->
+                    <text class="section-title">{{isCalendarTargetDayCompleted ? '今日已完成' : '今日学习'}}</text>
+                    <view class="current-day-tag" wx:if="{{!isCalendarTargetDayCompleted}}">第{{calendarTargetPlanDay}}天</view>
+                    <view class="completed-today-tag" wx:if="{{isCalendarTargetDayCompleted}}">明日学习</view>
+                </view>
+
+                <!-- 学习任务列表 - 仅在日历目标日未完成时显示 -->
+                <view class="category-list" wx:if="{{todayLessons.length > 0 && !isCalendarTargetDayCompleted}}">
+                    <view class="category-item" 
+                          wx:for="{{todayLessons}}" 
+                          wx:key="id"
+                          data-task-index="{{index}}"
+                          data-task-type="{{item.task_type}}">
+                        <view class="category-left-border" style="background-color:{{item.color}};"></view>
+                        <view class="category-main">
+                            <view class="category-content">
+                                <view class="category-title">{{item.title}}</view>
+                                <view class="category-subtitle">{{item.subtitle}}</view>
+                            </view>
+                            <view class="category-badge" style="background-color:{{item.color}};">
+                                {{item.type}}
+                            </view>
+                        </view>
+                    </view>
+                </view>
+                
+                <!-- 今日已完成提示信息 -->
+                <view class="no-lesson-tip" wx:if="{{isCalendarTargetDayCompleted}}">
+                    <view class="no-lesson-icon">🎉</view> 
+                    <view class="no-lesson-text">今日任务已全部完成！</view>
+                </view>
+
+                <!-- 无任务提示：仅在日历目标日未完成、非loading状态下，且确实没有任务时显示 -->
+                <view class="no-lesson-tip" wx:elif="{{todayLessons.length === 0 && !isCalendarTargetDayCompleted && !loading}}">
+                    <view class="no-lesson-icon">📝</view>
+                    <view class="no-lesson-text">暂无学习任务</view>
+                </view>
+
+                <!-- 操作按钮区域 -->
+                <!-- 如果日历目标日已完成，显示 "去练习", "去复习" 和 "查看内容" 按钮 -->
+                <block wx:if="{{isCalendarTargetDayCompleted}}">
+                    <view class="action-buttons-container">
+                        <button class="action-btn practice-btn" bindtap="navigateToPractice">
+                            <image class="btn-icon" src="/images/icons/microphone-active.png"></image> 
+                            <text>去练习</text>
+                        </button>
+                        <button class="action-btn review-btn" bindtap="navigateToReview">
+                            <image class="btn-icon" src="/images/icons/refresh-active.png"></image> 
+                            <text>去复习</text>
+                        </button>
+                    </view>
+                    <!-- 新增：查看今日已完成内容的按钮 -->
+                    <button class="view-content-btn today-completed-view-btn" 
+                            bindtap="viewCompletedDayContent" 
+                            data-day="{{calendarTargetPlanDay}}">
+                        查看内容
+                    </button>
+                </block>
+                <!-- 如果日历目标日未完成且有任务，显示"开始今日学习"按钮 -->
+                <button class="start-study-btn" wx:elif="{{todayLessons.length > 0 && !isCalendarTargetDayCompleted}}" bindtap="startTodayStudy">
+                    <image class="play-icon" src="/images/icons/play.png"></image>
+                    <text>开始今日学习</text>
+                </button>
+            </view>
+        </block>
+        <!-- 如果既没有planData也没有userInfo（或其中之一），并且没有错误，可能是在等待初始化或部分数据加载 -->
+        <!-- 此时如果loading为true，显示一个通用loading提示 -->
+        <view class="loading-container" wx:elif="{{loading}}">
+             <view class="loading-icon"></view>
+             <view class="loading-text">正在加载学习数据...</view>
+        </view>
+    </block>
+
+    <!-- 底部导航占位 -->
+    <view class="bottom-space"></view>
+</view>

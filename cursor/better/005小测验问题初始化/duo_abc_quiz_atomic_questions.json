@@ -1,0 +1,92 @@
+{
+    "_id": "atomic_mw_word_bat_001_1",
+    "original_word_id": "word_bat_001",
+    "phonics_rule_ids": [
+        "phonics_consonant_basic_b_001"
+    ],
+    "question_type": "mean_to_word",
+    "question_stem": "蝙蝠",
+    "options": [
+        {
+            "value": "bat",
+            "text": "bat"
+        },
+        {
+            "value": "rip",
+            "text": "rip"
+        },
+        {
+            "value": "look",
+            "text": "look"
+        },
+        {
+            "value": "kind",
+            "text": "kind"
+        }
+    ],
+    "correct_answer_value": "bat",
+    "difficulty": 1,
+    "explanation": ""
+}
+{
+    "_id": "atomic_wm_word_bat_001_2",
+    "original_word_id": "word_bat_001",
+    "phonics_rule_ids": [
+        "phonics_consonant_basic_b_001"
+    ],
+    "question_type": "word_to_mean",
+    "question_stem": "bat",
+    "options": [
+        {
+            "value": "陷阱",
+            "text": "陷阱"
+        },
+        {
+            "value": "蝙蝠",
+            "text": "蝙蝠"
+        },
+        {
+            "value": "妈妈",
+            "text": "妈妈"
+        },
+        {
+            "value": "飞",
+            "text": "飞"
+        }
+    ],
+    "correct_answer_value": "蝙蝠",
+    "difficulty": 1,
+    "explanation": ""
+}
+{
+    "_id": "atomic_fb_word_bat_001_3",
+    "original_word_id": "word_bat_001",
+    "phonics_rule_ids": [
+        "phonics_consonant_basic_b_001"
+    ],
+    "question_type": "fill_blank",
+    "question_stem": "蝙蝠",
+    "question_word_template": "__at",
+    "missing_part": "b",
+    "options": [
+        {
+            "value": "f",
+            "text": "f"
+        },
+        {
+            "value": "y",
+            "text": "y"
+        },
+        {
+            "value": "b",
+            "text": "b"
+        },
+        {
+            "value": "w",
+            "text": "w"
+        }
+    ],
+    "correct_answer_value": "b",
+    "difficulty": 1,
+    "explanation": ""
+}

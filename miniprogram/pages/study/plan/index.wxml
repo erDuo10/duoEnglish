@@ -1,0 +1,84 @@
+<!-- pages/study/plan/index.wxml -->
+<view class="container">
+  <!-- 加载提示 -->
+  <view class="loading-container" wx:if="{{loading}}">
+    <view class="loading-icon"></view>
+    <view class="loading-text">正在加载学习计划...</view>
+  </view>
+  
+  <!-- 错误提示 -->
+  <view class="error-container" wx:if="{{error}}">
+    <view class="error-icon">❌</view>
+    <view class="error-text">{{error}}</view>
+    <button class="retry-button" bindtap="retryGetPlan">重试</button>
+  </view>
+
+  <!-- 计划内容 -->
+  <block wx:if="{{!loading && !error && displayData.length > 0}}">
+    <!-- 周数选择器 -->
+    <view class="week-selector">
+      <view 
+        wx:for="{{weeks}}" 
+        wx:key="index" 
+        class="week-item {{currentWeek === index ? 'active' : ''}}"
+        bindtap="switchWeek"
+        data-index="{{index}}">
+        {{item}}
+      </view>
+    </view>
+
+    <!-- 页面标题与快捷操作 -->
+    <view class="page-header">
+      <view class="page-title">学习计划详情</view>
+      <button class="go-today-btn primary-button" bindtap="goToTodayStudy">今日学习</button>
+    </view>
+
+    <!-- 学习计划内容 -->
+    <view class="plan-content" wx:if="{{displayData[currentWeek]}}">
+      <view class="plan-header">
+        <view class="plan-title">{{displayData[currentWeek].title}}</view>
+        <view class="plan-subtitle">{{displayData[currentWeek].subtitle}}</view>
+      </view>
+
+      <!-- 每日学习项目 -->
+      <view class="day-list">
+        <view 
+          wx:for="{{displayData[currentWeek].days}}" 
+          wx:key="day" 
+          class="day-item {{item.status === '已完成' ? 'completed' : (item.status === '今日任务' ? 'today-task' : 'waiting')}}"
+          bindtap="goToStudy"
+          data-day="{{item.day}}"
+          data-status="{{item.status}}">
+          <view class="day-info">
+            <view class="day-title">{{item.day}}: {{item.taskTitle}}</view>
+            <view class="day-content">{{item.description}}</view>
+          </view>
+          <view class="day-status {{item.status === '已完成' ? 'status-completed' : (item.status === '今日任务' ? 'status-today-task' : 'status-waiting')}}">
+            {{item.status}}
+          </view>
+        </view>
+      </view>
+    </view>
+    <view wx:elif="{{!loading && !error && displayData.length === 0}}" class="empty-week-data">
+      <text>当前周学习内容加载中或无内容。</text>
+    </view>
+
+    <!-- 学习提示 -->
+    <view class="tips-container">
+      <view class="tips-title">学习提示</view>
+      <view class="tips-list">
+        <view wx:for="{{tips}}" wx:key="index" class="tip-item">
+          • {{item}}
+        </view>
+      </view>
+    </view>
+  </block>
+  <view wx:elif="{{!loading && !error && displayData.length === 0}}" class="empty-plan-data">
+    <text>学习计划正在准备中，请稍后再试。</text>
+  </view>
+
+  <!-- 底部添加返回首页按钮 -->
+  <view class="bottom-actions">
+    <button class="back-home-btn secondary-button" bindtap="backToHome">返回学习首页</button>
+  </view>
+</view>

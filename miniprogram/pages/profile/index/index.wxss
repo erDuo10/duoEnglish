@@ -1,0 +1,200 @@
+/* pages/profile/profile.wxss */
+.page-container {
+  background-color: #f7f8fa; /* 页面背景色 */
+  min-height: 100vh;
+  padding: 20rpx;
+  box-sizing: border-box;
+}
+
+.profile-header {
+  text-align: center;
+  margin-bottom: 30rpx;
+}
+
+.plan-title {
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #333;
+}
+
+
+/* 优化后的学习记录模块样式 */
+.study-statistics {
+  background-color: #ffffff;
+  padding: 30rpx;
+  border-radius: 16rpx;
+  box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.05);
+  margin-bottom: 30rpx;
+}
+
+.statistics-title {
+  display: block;
+  font-size: 32rpx;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 25rpx;
+  text-align: center;
+}
+
+.statistics-cards {
+  display: flex;
+  justify-content: space-between;
+  gap: 20rpx;
+}
+
+/* 优化方案一：简洁扁平风格，与下方模块保持一致 */
+.stat-card {
+  flex: 1;
+  background-color: #f8f9fa;
+  border: 2rpx solid #e9ecef;
+  border-radius: 12rpx;
+  padding: 30rpx 20rpx;
+  text-align: center;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+/* 为每个卡片添加不同的强调色，但保持整体简洁 */
+.stat-card:nth-child(1) {
+  border-left: 6rpx solid #2196F3; /* 蓝色强调 - 对应学习 */
+}
+
+.stat-card:nth-child(2) {
+  border-left: 6rpx solid #4CAF50; /* 绿色强调 - 对应练习 */
+}
+
+.stat-card:nth-child(3) {
+  border-left: 6rpx solid #FF9800; /* 橙色强调 - 对应复习 */
+}
+
+.stat-card:hover {
+  transform: translateY(-4rpx);
+  box-shadow: 0 8rpx 20rpx rgba(0, 0, 0, 0.1);
+}
+
+.stat-number {
+  font-size: 48rpx;
+  font-weight: bold;
+  line-height: 1.2;
+  margin-bottom: 8rpx;
+  color: #333;
+}
+
+.stat-card:nth-child(1) .stat-number {
+  color: #2196F3;
+}
+
+.stat-card:nth-child(2) .stat-number {
+  color: #4CAF50;
+}
+
+.stat-card:nth-child(3) .stat-number {
+  color: #FF9800;
+}
+
+.stat-label {
+  font-size: 26rpx;
+  color: #666;
+  margin-bottom: 4rpx;
+  font-weight: 500;
+}
+
+.stat-unit {
+  font-size: 22rpx;
+  color: #999;
+}
+
+
+/* 加载和空状态 */
+.loading-state, .empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 100rpx 40rpx;
+  text-align: center;
+  color: #888;
+  font-size: 28rpx;
+}
+.loading-gif {
+  width: 100rpx;
+  height: 100rpx;
+  margin-bottom: 20rpx;
+}
+.empty-image {
+  width: 200rpx;
+  margin-bottom: 30rpx;
+}
+.start-learning-btn {
+  margin-top: 40rpx;
+  background-color: #07c160; /* 微信绿 */
+  color: white;
+  border-radius: 40rpx;
+  padding: 0 50rpx;
+  font-size: 30rpx;
+}
+
+
+.progress-grid-container {
+  background-color: #ffffff;
+  padding: 20rpx;
+  border-radius: 16rpx;
+  box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.05);
+  margin-bottom: 30rpx;
+}
+
+.grid-title {
+  display: block;
+  font-size: 32rpx;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 25rpx;
+  padding-left: 10rpx;
+}
+
+.progress-grid {
+  display: grid;
+  /* 创建7列，每列平分剩余空间 */
+  grid-template-columns: repeat(7, 1fr); 
+  /* 行间距和列间距 */
+  gap: 10rpx; /* 调整间距 */
+}
+
+.grid-item {
+  display: flex;
+  justify-content: center; /* 水平居中组件 */
+  align-items: center;   /* 垂直居中组件 */
+  width: 100%; /* 确保 grid item 占据分配的空间 */
+  /* 如果组件不是严格正方形，可能需要 aspect-ratio 配合，但这里组件自己有固定宽高 */
+}
+
+
+
+/* 图例样式 */
+.legend-section {
+  background-color: #ffffff;
+  padding: 25rpx 30rpx;
+  border-radius: 16rpx;
+  box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.05);
+}
+.legend-title {
+  font-size: 30rpx;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 20rpx;
+  display: block;
+}
+.legend-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15rpx;
+  font-size: 26rpx;
+  color: #555;
+}
+.color-box {
+  width: 28rpx;
+  height: 28rpx;
+  margin-right: 15rpx;
+  border-radius: 6rpx;
+  border: 1rpx solid #eee; /* 给个细边框，让灰色更明显 */
+}

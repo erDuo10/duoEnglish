@@ -1,0 +1,202 @@
+/* 基本容器样式 */
+.container {
+  padding: 0;
+  background-color: #f5f7fa;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Tab Navigation (复用 review 样式) */
+.tab-nav {
+  display: flex;
+  background-color: #fff;
+  padding: 20rpx 0;
+  margin-bottom: 20rpx;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.05);
+  width: 96%;
+  border-radius: 0 0 16rpx 16rpx;
+  position: sticky; /* 使tab吸顶 */
+  top: 0;
+  z-index: 10;
+}
+
+.tab-item {
+  flex: 1;
+  text-align: center;
+  font-size: 28rpx;
+  color: #666;
+  padding: 16rpx 0;
+  position: relative;
+}
+
+.tab-item.active {
+  color: #4080ff;
+  font-weight: 500;
+}
+
+.tab-item.active::after {
+  content: '';
+  position: absolute;
+  bottom: -10rpx; /* 调整位置，避免被裁切 */
+  left: 50%;
+  transform: translateX(-50%);
+  width: 40rpx;
+  height: 4rpx;
+  background-color: #4080ff;
+  border-radius: 2rpx;
+}
+
+/* 加载指示器 */
+.loading-indicator {
+  padding: 40rpx;
+  text-align: center;
+  color: #999;
+  font-size: 28rpx;
+  width: 100%;
+}
+
+/* 内容区域 - 使用与 review 页面一致的类名和样式 */
+.tab-content {
+  width: 96%;
+  padding: 20rpx 0;
+  /* 移除 flex 相关样式，让组件自己决定宽度 */
+  /* flex: 1; */
+  /* display: flex; */
+  /* flex-direction: column; */
+  /* align-items: center; */
+}
+
+/* 任务选择区域 */
+.task-selection-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding-top: 100rpx; /* 增加一些顶部空间 */
+}
+
+.btn-select-task {
+  background-color: #4080ff;
+  color: #fff;
+  border: none;
+  border-radius: 40rpx;
+  padding: 18rpx 60rpx;
+  font-size: 30rpx;
+  margin-bottom: 20rpx;
+  box-shadow: 0 4rpx 8rpx rgba(64, 128, 255, 0.2);
+}
+
+.btn-select-task[disabled] {
+  background-color: #c0c0c0;
+  box-shadow: none;
+  color: #f0f0f0;
+}
+
+.no-task-tip {
+  color: #999;
+  font-size: 26rpx;
+  margin-top: 20rpx;
+}
+
+/* 练习组件容器 (.practice-components) 的样式不再需要 */
+/* .practice-components { ... } */
+
+/* 更换任务按钮 - 需要调整居中等样式 */
+.btn-change-task {
+    margin-top: 40rpx;
+    margin-bottom: 40rpx;
+    background-color: #fff;
+    color: #666;
+    border: 1rpx solid #ddd;
+    border-radius: 30rpx;
+    padding: 10rpx 40rpx;
+    font-size: 26rpx;
+    width: fit-content; /* 让按钮宽度自适应内容 */
+    display: block; /* 改为块级元素 */
+    margin-left: auto; /* 配合 margin-right 实现居中 */
+    margin-right: auto;
+}
+
+/* 练习状态提示样式 */
+.practice-status {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60rpx 40rpx;
+  margin: 40rpx 0;
+  border-radius: 16rpx;
+  text-align: center;
+}
+
+.practice-status.completed {
+  background-color: #f6ffed;
+  border: 2rpx solid #b7eb8f;
+}
+
+.practice-status.submitting {
+  background-color: #fff7e6;
+  border: 2rpx solid #ffd666;
+}
+
+.practice-status .status-icon {
+  font-size: 60rpx;
+  margin-bottom: 20rpx;
+}
+
+.practice-status.completed .status-icon {
+  color: #52c41a;
+}
+
+.practice-status.submitting .status-icon {
+  color: #fa8c16;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+.practice-status .status-text {
+  font-size: 32rpx;
+  font-weight: 500;
+  margin-bottom: 10rpx;
+}
+
+.practice-status.completed .status-text {
+  color: #52c41a;
+}
+
+.practice-status.submitting .status-text {
+  color: #fa8c16;
+}
+
+.practice-status .status-tip {
+  font-size: 26rpx;
+  color: #666;
+}
+
+/* 脉冲动画 */
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* 无内容提示样式 */
+.no-content-tip {
+  text-align: center;
+  color: #999;
+  font-size: 28rpx;
+  padding: 60rpx 40rpx;
+  background-color: #fff;
+  border-radius: 16rpx;
+  margin: 20rpx 0;
+}

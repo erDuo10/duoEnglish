@@ -1,0 +1,4162 @@
+[
+  {
+    "_id": "word_bat_001",
+    "difficulty": 1,
+    "meaning": "蝙蝠",
+    "phonetic": "/bæt/",
+    "phonics_rule_id": "phonics_consonant_basic_b_001",
+    "word": "bat"
+  },
+  {
+    "_id": "word_ball_001",
+    "difficulty": 1,
+    "meaning": "球",
+    "phonetic": "/bɔːl/",
+    "phonics_rule_id": "phonics_consonant_basic_b_001",
+    "word": "ball"
+  },
+  {
+    "_id": "word_big_001",
+    "difficulty": 1,
+    "meaning": "大的",
+    "phonetic": "/bɪɡ/",
+    "phonics_rule_id": "phonics_consonant_basic_b_001",
+    "word": "big"
+  },
+  {
+    "_id": "word_bed_001",
+    "difficulty": 1,
+    "meaning": "床",
+    "phonetic": "/bed/",
+    "phonics_rule_id": "phonics_consonant_basic_b_001",
+    "word": "bed"
+  },
+  {
+    "_id": "word_bus_001",
+    "difficulty": 1,
+    "meaning": "公共汽车",
+    "phonetic": "/bʌs/",
+    "phonics_rule_id": "phonics_consonant_basic_b_001",
+    "word": "bus"
+  },
+  {
+    "_id": "word_mom_001",
+    "difficulty": 1,
+    "meaning": "妈妈",
+    "phonetic": "/mɒm/",
+    "phonics_rule_id": "phonics_consonant_basic_m_001",
+    "word": "mom"
+  },
+  {
+    "_id": "word_map_001",
+    "difficulty": 1,
+    "meaning": "地图",
+    "phonetic": "/mæp/",
+    "phonics_rule_id": "phonics_consonant_basic_m_001",
+    "word": "map"
+  },
+  {
+    "_id": "word_mud_001",
+    "difficulty": 1,
+    "meaning": "泥巴",
+    "phonetic": "/mʌd/",
+    "phonics_rule_id": "phonics_consonant_basic_m_001",
+    "word": "mud"
+  },
+  {
+    "_id": "word_mug_001",
+    "difficulty": 1,
+    "meaning": "杯子",
+    "phonetic": "/mʌɡ/",
+    "phonics_rule_id": "phonics_consonant_basic_m_001",
+    "word": "mug"
+  },
+  {
+    "_id": "word_mat_001",
+    "difficulty": 1,
+    "meaning": "垫子",
+    "phonetic": "/mæt/",
+    "phonics_rule_id": "phonics_consonant_basic_m_001",
+    "word": "mat"
+  },
+  {
+    "_id": "word_pig_001",
+    "difficulty": 1,
+    "meaning": "猪",
+    "phonetic": "/pɪɡ/",
+    "phonics_rule_id": "phonics_consonant_basic_p_001",
+    "word": "pig"
+  },
+  {
+    "_id": "word_pen_001",
+    "difficulty": 1,
+    "meaning": "钢笔",
+    "phonetic": "/pen/",
+    "phonics_rule_id": "phonics_consonant_basic_p_001",
+    "word": "pen"
+  },
+  {
+    "_id": "word_pat_001",
+    "difficulty": 1,
+    "meaning": "轻拍",
+    "phonetic": "/pæt/",
+    "phonics_rule_id": "phonics_consonant_basic_p_001",
+    "word": "pat"
+  },
+  {
+    "_id": "word_pot_001",
+    "difficulty": 1,
+    "meaning": "锅",
+    "phonetic": "/pɒt/",
+    "phonics_rule_id": "phonics_consonant_basic_p_001",
+    "word": "pot"
+  },
+  {
+    "_id": "word_pan_001",
+    "difficulty": 1,
+    "meaning": "平底锅",
+    "phonetic": "/pæn/",
+    "phonics_rule_id": "phonics_consonant_basic_p_001",
+    "word": "pan"
+  },
+  {
+    "_id": "word_top_001",
+    "difficulty": 1.1,
+    "meaning": "顶部",
+    "phonetic": "/tɒp/",
+    "phonics_rule_id": "phonics_consonant_basic_t_001",
+    "word": "top"
+  },
+  {
+    "_id": "word_ten_001",
+    "difficulty": 1.1,
+    "meaning": "十",
+    "phonetic": "/ten/",
+    "phonics_rule_id": "phonics_consonant_basic_t_001",
+    "word": "ten"
+  },
+  {
+    "_id": "word_tip_001",
+    "difficulty": 1.1,
+    "meaning": "尖端",
+    "phonetic": "/tɪp/",
+    "phonics_rule_id": "phonics_consonant_basic_t_001",
+    "word": "tip"
+  },
+  {
+    "_id": "word_tap_001",
+    "difficulty": 1.1,
+    "meaning": "水龙头",
+    "phonetic": "/tæp/",
+    "phonics_rule_id": "phonics_consonant_basic_t_001",
+    "word": "tap"
+  },
+  {
+    "_id": "word_tin_001",
+    "difficulty": 1.1,
+    "meaning": "锡罐",
+    "phonetic": "/tɪn/",
+    "phonics_rule_id": "phonics_consonant_basic_t_001",
+    "word": "tin"
+  },
+  {
+    "_id": "word_dog_001",
+    "difficulty": 1.1,
+    "meaning": "狗",
+    "phonetic": "/dɒɡ/",
+    "phonics_rule_id": "phonics_consonant_basic_d_001",
+    "word": "dog"
+  },
+  {
+    "_id": "word_dad_001",
+    "difficulty": 1.1,
+    "meaning": "爸爸",
+    "phonetic": "/dæd/",
+    "phonics_rule_id": "phonics_consonant_basic_d_001",
+    "word": "dad"
+  },
+  {
+    "_id": "word_dot_001",
+    "difficulty": 1.1,
+    "meaning": "点",
+    "phonetic": "/dɒt/",
+    "phonics_rule_id": "phonics_consonant_basic_d_001",
+    "word": "dot"
+  },
+  {
+    "_id": "word_dig_001",
+    "difficulty": 1.1,
+    "meaning": "挖",
+    "phonetic": "/dɪɡ/",
+    "phonics_rule_id": "phonics_consonant_basic_d_001",
+    "word": "dig"
+  },
+  {
+    "_id": "word_dip_001",
+    "difficulty": 1.1,
+    "meaning": "浸",
+    "phonetic": "/dɪp/",
+    "phonics_rule_id": "phonics_consonant_basic_d_001",
+    "word": "dip"
+  },
+  {
+    "_id": "word_net_001",
+    "difficulty": 1.1,
+    "meaning": "网",
+    "phonetic": "/net/",
+    "phonics_rule_id": "phonics_consonant_basic_n_001",
+    "word": "net"
+  },
+  {
+    "_id": "word_nut_001",
+    "difficulty": 1.1,
+    "meaning": "坚果",
+    "phonetic": "/nʌt/",
+    "phonics_rule_id": "phonics_consonant_basic_n_001",
+    "word": "nut"
+  },
+  {
+    "_id": "word_nap_001",
+    "difficulty": 1.1,
+    "meaning": "小睡",
+    "phonetic": "/næp/",
+    "phonics_rule_id": "phonics_consonant_basic_n_001",
+    "word": "nap"
+  },
+  {
+    "_id": "word_nod_001",
+    "difficulty": 1.1,
+    "meaning": "点头",
+    "phonetic": "/nɒd/",
+    "phonics_rule_id": "phonics_consonant_basic_n_001",
+    "word": "nod"
+  },
+  {
+    "_id": "word_not_001",
+    "difficulty": 1.1,
+    "meaning": "不",
+    "phonetic": "/nɒt/",
+    "phonics_rule_id": "phonics_consonant_basic_n_001",
+    "word": "not"
+  },
+  {
+    "_id": "word_cat_001",
+    "difficulty": 1.2,
+    "meaning": "猫",
+    "phonetic": "/kæt/",
+    "phonics_rule_id": "phonics_vowel_short_a_001",
+    "word": "cat"
+  },
+  {
+    "_id": "word_hat_001",
+    "difficulty": 1.2,
+    "meaning": "帽子",
+    "phonetic": "/hæt/",
+    "phonics_rule_id": "phonics_vowel_short_a_001",
+    "word": "hat"
+  },
+  {
+    "_id": "word_bag_001",
+    "difficulty": 1.2,
+    "meaning": "包",
+    "phonetic": "/bæɡ/",
+    "phonics_rule_id": "phonics_vowel_short_a_001",
+    "word": "bag"
+  },
+  {
+    "_id": "word_man_001",
+    "difficulty": 1.2,
+    "meaning": "男人",
+    "phonetic": "/mæn/",
+    "phonics_rule_id": "phonics_vowel_short_a_001",
+    "word": "man"
+  },
+  {
+    "_id": "word_nap_002",
+    "difficulty": 1.2,
+    "meaning": "小睡",
+    "phonetic": "/næp/",
+    "phonics_rule_id": "phonics_vowel_short_a_001",
+    "word": "nap"
+  },
+  {
+    "_id": "word_cat_002",
+    "difficulty": 1.2,
+    "meaning": "猫",
+    "phonetic": "/kæt/",
+    "phonics_rule_id": "phonics_consonant_basic_c_001",
+    "word": "cat"
+  },
+  {
+    "_id": "word_cup_001",
+    "difficulty": 1.2,
+    "meaning": "杯子",
+    "phonetic": "/kʌp/",
+    "phonics_rule_id": "phonics_consonant_basic_c_001",
+    "word": "cup"
+  },
+  {
+    "_id": "word_cot_001",
+    "difficulty": 1.2,
+    "meaning": "小床",
+    "phonetic": "/kɒt/",
+    "phonics_rule_id": "phonics_consonant_basic_c_001",
+    "word": "cot"
+  },
+  {
+    "_id": "word_can_001",
+    "difficulty": 1.2,
+    "meaning": "能够/罐子",
+    "phonetic": "/kæn/",
+    "phonics_rule_id": "phonics_consonant_basic_c_001",
+    "word": "can"
+  },
+  {
+    "_id": "word_cap_001",
+    "difficulty": 1.2,
+    "meaning": "帽子",
+    "phonetic": "/kæp/",
+    "phonics_rule_id": "phonics_consonant_basic_c_001",
+    "word": "cap"
+  },
+  {
+    "_id": "word_kid_001",
+    "difficulty": 1.2,
+    "meaning": "孩子",
+    "phonetic": "/kɪd/",
+    "phonics_rule_id": "phonics_consonant_basic_k_001",
+    "word": "kid"
+  },
+  {
+    "_id": "word_kit_001",
+    "difficulty": 1.2,
+    "meaning": "工具箱",
+    "phonetic": "/kɪt/",
+    "phonics_rule_id": "phonics_consonant_basic_k_001",
+    "word": "kit"
+  },
+  {
+    "_id": "word_keep_001",
+    "difficulty": 1.2,
+    "meaning": "保持",
+    "phonetic": "/kiːp/",
+    "phonics_rule_id": "phonics_consonant_basic_k_001",
+    "word": "keep"
+  },
+  {
+    "_id": "word_kiss_001",
+    "difficulty": 1.2,
+    "meaning": "亲吻",
+    "phonetic": "/kɪs/",
+    "phonics_rule_id": "phonics_consonant_basic_k_001",
+    "word": "kiss"
+  },
+  {
+    "_id": "word_kick_001",
+    "difficulty": 1.2,
+    "meaning": "踢",
+    "phonetic": "/kɪk/",
+    "phonics_rule_id": "phonics_consonant_basic_k_001",
+    "word": "kick"
+  },
+  {
+    "_id": "word_sun_001",
+    "difficulty": 1.3,
+    "meaning": "太阳",
+    "phonetic": "/sʌn/",
+    "phonics_rule_id": "phonics_consonant_basic_s_001",
+    "word": "sun"
+  },
+  {
+    "_id": "word_sit_001",
+    "difficulty": 1.3,
+    "meaning": "坐",
+    "phonetic": "/sɪt/",
+    "phonics_rule_id": "phonics_consonant_basic_s_001",
+    "word": "sit"
+  },
+  {
+    "_id": "word_sad_001",
+    "difficulty": 1.3,
+    "meaning": "伤心的",
+    "phonetic": "/sæd/",
+    "phonics_rule_id": "phonics_consonant_basic_s_001",
+    "word": "sad"
+  },
+  {
+    "_id": "word_sip_001",
+    "difficulty": 1.3,
+    "meaning": "啜饮",
+    "phonetic": "/sɪp/",
+    "phonics_rule_id": "phonics_consonant_basic_s_001",
+    "word": "sip"
+  },
+  {
+    "_id": "word_mess_001",
+    "difficulty": 1.3,
+    "meaning": "混乱",
+    "phonetic": "/mes/",
+    "phonics_rule_id": "phonics_consonant_basic_s_001",
+    "word": "mess"
+  },
+  {
+    "_id": "word_fun_001",
+    "difficulty": 1.3,
+    "meaning": "乐趣",
+    "phonetic": "/fʌn/",
+    "phonics_rule_id": "phonics_consonant_basic_f_001",
+    "word": "fun"
+  },
+  {
+    "_id": "word_fan_001",
+    "difficulty": 1.3,
+    "meaning": "风扇",
+    "phonetic": "/fæn/",
+    "phonics_rule_id": "phonics_consonant_basic_f_001",
+    "word": "fan"
+  },
+  {
+    "_id": "word_fit_001",
+    "difficulty": 1.3,
+    "meaning": "适合",
+    "phonetic": "/fɪt/",
+    "phonics_rule_id": "phonics_consonant_basic_f_001",
+    "word": "fit"
+  },
+  {
+    "_id": "word_fog_001",
+    "difficulty": 1.3,
+    "meaning": "雾",
+    "phonetic": "/fɒɡ/",
+    "phonics_rule_id": "phonics_consonant_basic_f_001",
+    "word": "fog"
+  },
+  {
+    "_id": "word_off_001",
+    "difficulty": 1.3,
+    "meaning": "离开",
+    "phonetic": "/ɒf/",
+    "phonics_rule_id": "phonics_consonant_basic_f_001",
+    "word": "off"
+  },
+  {
+    "_id": "word_get_001",
+    "difficulty": 1.3,
+    "meaning": "得到",
+    "phonetic": "/ɡet/",
+    "phonics_rule_id": "phonics_consonant_basic_g_001",
+    "word": "get"
+  },
+  {
+    "_id": "word_gap_001",
+    "difficulty": 1.3,
+    "meaning": "缝隙",
+    "phonetic": "/ɡæp/",
+    "phonics_rule_id": "phonics_consonant_basic_g_001",
+    "word": "gap"
+  },
+  {
+    "_id": "word_gas_001",
+    "difficulty": 1.3,
+    "meaning": "气体",
+    "phonetic": "/ɡæs/",
+    "phonics_rule_id": "phonics_consonant_basic_g_001",
+    "word": "gas"
+  },
+  {
+    "_id": "word_got_001",
+    "difficulty": 1.3,
+    "meaning": "得到，过去式",
+    "phonetic": "/ɡɒt/",
+    "phonics_rule_id": "phonics_consonant_basic_g_001",
+    "word": "got"
+  },
+  {
+    "_id": "word_gum_001",
+    "difficulty": 1.3,
+    "meaning": "口香糖",
+    "phonetic": "/ɡʌm/",
+    "phonics_rule_id": "phonics_consonant_basic_g_001",
+    "word": "gum"
+  },
+  {
+    "_id": "word_in_001",
+    "difficulty": 1.4,
+    "meaning": "在...里",
+    "phonetic": "/ɪn/",
+    "phonics_rule_id": "phonics_vowel_short_i_001",
+    "word": "in"
+  },
+  {
+    "_id": "word_it_001",
+    "difficulty": 1.4,
+    "meaning": "它",
+    "phonetic": "/ɪt/",
+    "phonics_rule_id": "phonics_vowel_short_i_001",
+    "word": "it"
+  },
+  {
+    "_id": "word_is_001",
+    "difficulty": 1.4,
+    "meaning": "是",
+    "phonetic": "/ɪz/",
+    "phonics_rule_id": "phonics_vowel_short_i_001",
+    "word": "is"
+  },
+  {
+    "_id": "word_if_001",
+    "difficulty": 1.4,
+    "meaning": "如果",
+    "phonetic": "/ɪf/",
+    "phonics_rule_id": "phonics_vowel_short_i_001",
+    "word": "if"
+  },
+  {
+    "_id": "word_big_002",
+    "difficulty": 1.4,
+    "meaning": "大的",
+    "phonetic": "/bɪɡ/",
+    "phonics_rule_id": "phonics_vowel_short_i_001",
+    "word": "big"
+  },
+  {
+    "_id": "word_hat_002",
+    "difficulty": 1.4,
+    "meaning": "帽子",
+    "phonetic": "/hæt/",
+    "phonics_rule_id": "phonics_consonant_basic_h_001",
+    "word": "hat"
+  },
+  {
+    "_id": "word_hot_001",
+    "difficulty": 1.4,
+    "meaning": "热的",
+    "phonetic": "/hɒt/",
+    "phonics_rule_id": "phonics_consonant_basic_h_001",
+    "word": "hot"
+  },
+  {
+    "_id": "word_hit_001",
+    "difficulty": 1.4,
+    "meaning": "击打",
+    "phonetic": "/hɪt/",
+    "phonics_rule_id": "phonics_consonant_basic_h_001",
+    "word": "hit"
+  },
+  {
+    "_id": "word_ham_001",
+    "difficulty": 1.4,
+    "meaning": "火腿",
+    "phonetic": "/hæm/",
+    "phonics_rule_id": "phonics_consonant_basic_h_001",
+    "word": "ham"
+  },
+  {
+    "_id": "word_hug_001",
+    "difficulty": 1.4,
+    "meaning": "拥抱",
+    "phonetic": "/hʌɡ/",
+    "phonics_rule_id": "phonics_consonant_basic_h_001",
+    "word": "hug"
+  },
+  {
+    "_id": "word_lip_001",
+    "difficulty": 1.5,
+    "meaning": "嘴唇",
+    "phonetic": "/lɪp/",
+    "phonics_rule_id": "phonics_consonant_basic_l_001",
+    "word": "lip"
+  },
+  {
+    "_id": "word_leg_001",
+    "difficulty": 1.5,
+    "meaning": "腿",
+    "phonetic": "/leɡ/",
+    "phonics_rule_id": "phonics_consonant_basic_l_001",
+    "word": "leg"
+  },
+  {
+    "_id": "word_log_001",
+    "difficulty": 1.5,
+    "meaning": "原木",
+    "phonetic": "/lɒɡ/",
+    "phonics_rule_id": "phonics_consonant_basic_l_001",
+    "word": "log"
+  },
+  {
+    "_id": "word_lid_001",
+    "difficulty": 1.5,
+    "meaning": "盖子",
+    "phonetic": "/lɪd/",
+    "phonics_rule_id": "phonics_consonant_basic_l_001",
+    "word": "lid"
+  },
+  {
+    "_id": "word_ball_002",
+    "difficulty": 1.5,
+    "meaning": "球",
+    "phonetic": "/bɔːl/",
+    "phonics_rule_id": "phonics_consonant_basic_l_001",
+    "word": "ball"
+  },
+  {
+    "_id": "word_rat_001",
+    "difficulty": 1.5,
+    "meaning": "老鼠",
+    "phonetic": "/ræt/",
+    "phonics_rule_id": "phonics_consonant_basic_r_001",
+    "word": "rat"
+  },
+  {
+    "_id": "word_red_001",
+    "difficulty": 1.5,
+    "meaning": "红色",
+    "phonetic": "/red/",
+    "phonics_rule_id": "phonics_consonant_basic_r_001",
+    "word": "red"
+  },
+  {
+    "_id": "word_run_001",
+    "difficulty": 1.5,
+    "meaning": "跑",
+    "phonetic": "/rʌn/",
+    "phonics_rule_id": "phonics_consonant_basic_r_001",
+    "word": "run"
+  },
+  {
+    "_id": "word_rug_001",
+    "difficulty": 1.5,
+    "meaning": "地毯",
+    "phonetic": "/rʌɡ/",
+    "phonics_rule_id": "phonics_consonant_basic_r_001",
+    "word": "rug"
+  },
+  {
+    "_id": "word_rip_001",
+    "difficulty": 1.5,
+    "meaning": "撕裂",
+    "phonetic": "/rɪp/",
+    "phonics_rule_id": "phonics_consonant_basic_r_001",
+    "word": "rip"
+  },
+  {
+    "_id": "word_jam_001",
+    "difficulty": 1.5,
+    "meaning": "果酱",
+    "phonetic": "/dʒæm/",
+    "phonics_rule_id": "phonics_consonant_basic_j_001",
+    "word": "jam"
+  },
+  {
+    "_id": "word_jug_001",
+    "difficulty": 1.5,
+    "meaning": "壶",
+    "phonetic": "/dʒʌɡ/",
+    "phonics_rule_id": "phonics_consonant_basic_j_001",
+    "word": "jug"
+  },
+  {
+    "_id": "word_jet_001",
+    "difficulty": 1.5,
+    "meaning": "喷气飞机",
+    "phonetic": "/dʒet/",
+    "phonics_rule_id": "phonics_consonant_basic_j_001",
+    "word": "jet"
+  },
+  {
+    "_id": "word_job_001",
+    "difficulty": 1.5,
+    "meaning": "工作",
+    "phonetic": "/dʒɒb/",
+    "phonics_rule_id": "phonics_consonant_basic_j_001",
+    "word": "job"
+  },
+  {
+    "_id": "word_jog_001",
+    "difficulty": 1.5,
+    "meaning": "慢跑",
+    "phonetic": "/dʒɒɡ/",
+    "phonics_rule_id": "phonics_consonant_basic_j_001",
+    "word": "jog"
+  },
+  {
+    "_id": "word_wet_001",
+    "difficulty": 1.6,
+    "meaning": "湿的",
+    "phonetic": "/wet/",
+    "phonics_rule_id": "phonics_consonant_basic_w_001",
+    "word": "wet"
+  },
+  {
+    "_id": "word_web_001",
+    "difficulty": 1.6,
+    "meaning": "网",
+    "phonetic": "/web/",
+    "phonics_rule_id": "phonics_consonant_basic_w_001",
+    "word": "web"
+  },
+  {
+    "_id": "word_win_001",
+    "difficulty": 1.6,
+    "meaning": "赢",
+    "phonetic": "/wɪn/",
+    "phonics_rule_id": "phonics_consonant_basic_w_001",
+    "word": "win"
+  },
+  {
+    "_id": "word_wag_001",
+    "difficulty": 1.6,
+    "meaning": "摇摆",
+    "phonetic": "/wæɡ/",
+    "phonics_rule_id": "phonics_consonant_basic_w_001",
+    "word": "wag"
+  },
+  {
+    "_id": "word_wig_001",
+    "difficulty": 1.6,
+    "meaning": "假发",
+    "phonetic": "/wɪɡ/",
+    "phonics_rule_id": "phonics_consonant_basic_w_001",
+    "word": "wig"
+  },
+  {
+    "_id": "word_van_001",
+    "difficulty": 1.6,
+    "meaning": "厢式车",
+    "phonetic": "/væn/",
+    "phonics_rule_id": "phonics_consonant_basic_v_001",
+    "word": "van"
+  },
+  {
+    "_id": "word_vet_001",
+    "difficulty": 1.6,
+    "meaning": "兽医",
+    "phonetic": "/vet/",
+    "phonics_rule_id": "phonics_consonant_basic_v_001",
+    "word": "vet"
+  },
+  {
+    "_id": "word_vat_001",
+    "difficulty": 1.6,
+    "meaning": "大桶",
+    "phonetic": "/væt/",
+    "phonics_rule_id": "phonics_consonant_basic_v_001",
+    "word": "vat"
+  },
+  {
+    "_id": "word_vest_001",
+    "difficulty": 1.6,
+    "meaning": "背心",
+    "phonetic": "/vest/",
+    "phonics_rule_id": "phonics_consonant_basic_v_001",
+    "word": "vest"
+  },
+  {
+    "_id": "word_vim_001",
+    "difficulty": 1.6,
+    "meaning": "活力",
+    "phonetic": "/vɪm/",
+    "phonics_rule_id": "phonics_consonant_basic_v_001",
+    "word": "vim"
+  },
+  {
+    "_id": "word_fox_001",
+    "difficulty": 1.6,
+    "meaning": "狐狸",
+    "phonetic": "/fɒks/",
+    "phonics_rule_id": "phonics_consonant_basic_x_001",
+    "word": "fox"
+  },
+  {
+    "_id": "word_box_001",
+    "difficulty": 1.6,
+    "meaning": "盒子",
+    "phonetic": "/bɒks/",
+    "phonics_rule_id": "phonics_consonant_basic_x_001",
+    "word": "box"
+  },
+  {
+    "_id": "word_six_001",
+    "difficulty": 1.6,
+    "meaning": "六",
+    "phonetic": "/sɪks/",
+    "phonics_rule_id": "phonics_consonant_basic_x_001",
+    "word": "six"
+  },
+  {
+    "_id": "word_mix_001",
+    "difficulty": 1.6,
+    "meaning": "混合",
+    "phonetic": "/mɪks/",
+    "phonics_rule_id": "phonics_consonant_basic_x_001",
+    "word": "mix"
+  },
+  {
+    "_id": "word_fix_001",
+    "difficulty": 1.6,
+    "meaning": "修理",
+    "phonetic": "/fɪks/",
+    "phonics_rule_id": "phonics_consonant_basic_x_001",
+    "word": "fix"
+  },
+  {
+    "_id": "word_hot_002",
+    "difficulty": 1.7,
+    "meaning": "热的",
+    "phonetic": "/hɒt/",
+    "phonics_rule_id": "phonics_vowel_short_o_001",
+    "word": "hot"
+  },
+  {
+    "_id": "word_pot_002",
+    "difficulty": 1.7,
+    "meaning": "锅",
+    "phonetic": "/pɒt/",
+    "phonics_rule_id": "phonics_vowel_short_o_001",
+    "word": "pot"
+  },
+  {
+    "_id": "word_dog_002",
+    "difficulty": 1.7,
+    "meaning": "狗",
+    "phonetic": "/dɒɡ/",
+    "phonics_rule_id": "phonics_vowel_short_o_001",
+    "word": "dog"
+  },
+  {
+    "_id": "word_box_002",
+    "difficulty": 1.7,
+    "meaning": "盒子",
+    "phonetic": "/bɒks/",
+    "phonics_rule_id": "phonics_vowel_short_o_001",
+    "word": "box"
+  },
+  {
+    "_id": "word_fog_002",
+    "difficulty": 1.7,
+    "meaning": "雾",
+    "phonetic": "/fɒɡ/",
+    "phonics_rule_id": "phonics_vowel_short_o_001",
+    "word": "fog"
+  },
+  {
+    "_id": "word_yes_001",
+    "difficulty": 1.7,
+    "meaning": "是的",
+    "phonetic": "/jes/",
+    "phonics_rule_id": "phonics_consonant_basic_y_001",
+    "word": "yes"
+  },
+  {
+    "_id": "word_yam_001",
+    "difficulty": 1.7,
+    "meaning": "山药",
+    "phonetic": "/jæm/",
+    "phonics_rule_id": "phonics_consonant_basic_y_001",
+    "word": "yam"
+  },
+  {
+    "_id": "word_yap_001",
+    "difficulty": 1.7,
+    "meaning": "吠叫",
+    "phonetic": "/jæp/",
+    "phonics_rule_id": "phonics_consonant_basic_y_001",
+    "word": "yap"
+  },
+  {
+    "_id": "word_yak_001",
+    "difficulty": 1.7,
+    "meaning": "牦牛",
+    "phonetic": "/jæk/",
+    "phonics_rule_id": "phonics_consonant_basic_y_001",
+    "word": "yak"
+  },
+  {
+    "_id": "word_yum_001",
+    "difficulty": 1.7,
+    "meaning": "好吃",
+    "phonetic": "/jʌm/",
+    "phonics_rule_id": "phonics_consonant_basic_y_001",
+    "word": "yum"
+  },
+  {
+    "_id": "word_bed_002",
+    "difficulty": 1.8,
+    "meaning": "床",
+    "phonetic": "/bed/",
+    "phonics_rule_id": "phonics_vowel_short_e_001",
+    "word": "bed"
+  },
+  {
+    "_id": "word_pet_001",
+    "difficulty": 1.8,
+    "meaning": "宠物",
+    "phonetic": "/pet/",
+    "phonics_rule_id": "phonics_vowel_short_e_001",
+    "word": "pet"
+  },
+  {
+    "_id": "word_wet_002",
+    "difficulty": 1.8,
+    "meaning": "湿的",
+    "phonetic": "/wet/",
+    "phonics_rule_id": "phonics_vowel_short_e_001",
+    "word": "wet"
+  },
+  {
+    "_id": "word_leg_002",
+    "difficulty": 1.8,
+    "meaning": "腿",
+    "phonetic": "/leɡ/",
+    "phonics_rule_id": "phonics_vowel_short_e_001",
+    "word": "leg"
+  },
+  {
+    "_id": "word_ten_002",
+    "difficulty": 1.8,
+    "meaning": "十",
+    "phonetic": "/ten/",
+    "phonics_rule_id": "phonics_vowel_short_e_001",
+    "word": "ten"
+  },
+  {
+    "_id": "word_zip_001",
+    "difficulty": 1.8,
+    "meaning": "拉链",
+    "phonetic": "/zɪp/",
+    "phonics_rule_id": "phonics_consonant_basic_z_001",
+    "word": "zip"
+  },
+  {
+    "_id": "word_zap_001",
+    "difficulty": 1.8,
+    "meaning": "击打",
+    "phonetic": "/zæp/",
+    "phonics_rule_id": "phonics_consonant_basic_z_001",
+    "word": "zap"
+  },
+  {
+    "_id": "word_zoo_001",
+    "difficulty": 1.8,
+    "meaning": "动物园",
+    "phonetic": "/zuː/",
+    "phonics_rule_id": "phonics_consonant_basic_z_001",
+    "word": "zoo"
+  },
+  {
+    "_id": "word_buzz_001",
+    "difficulty": 1.8,
+    "meaning": "嗡嗡声",
+    "phonetic": "/bʌz/",
+    "phonics_rule_id": "phonics_consonant_basic_z_001",
+    "word": "buzz"
+  },
+  {
+    "_id": "word_fizz_001",
+    "difficulty": 1.8,
+    "meaning": "嘶嘶声",
+    "phonetic": "/fɪz/",
+    "phonics_rule_id": "phonics_consonant_basic_z_001",
+    "word": "fizz"
+  },
+  {
+    "_id": "word_bug_001",
+    "difficulty": 1.9,
+    "meaning": "虫子",
+    "phonetic": "/bʌɡ/",
+    "phonics_rule_id": "phonics_vowel_short_u_001",
+    "word": "bug"
+  },
+  {
+    "_id": "word_cup_002",
+    "difficulty": 1.9,
+    "meaning": "杯子",
+    "phonetic": "/kʌp/",
+    "phonics_rule_id": "phonics_vowel_short_u_001",
+    "word": "cup"
+  },
+  {
+    "_id": "word_sun_002",
+    "difficulty": 1.9,
+    "meaning": "太阳",
+    "phonetic": "/sʌn/",
+    "phonics_rule_id": "phonics_vowel_short_u_001",
+    "word": "sun"
+  },
+  {
+    "_id": "word_run_002",
+    "difficulty": 1.9,
+    "meaning": "跑",
+    "phonetic": "/rʌn/",
+    "phonics_rule_id": "phonics_vowel_short_u_001",
+    "word": "run"
+  },
+  {
+    "_id": "word_hut_001",
+    "difficulty": 1.9,
+    "meaning": "小屋",
+    "phonetic": "/hʌt/",
+    "phonics_rule_id": "phonics_vowel_short_u_001",
+    "word": "hut"
+  },
+  {
+    "_id": "word_ship_001",
+    "difficulty": 1.9,
+    "meaning": "船",
+    "phonetic": "/ʃɪp/",
+    "phonics_rule_id": "phonics_consonant_digraph_sh_001",
+    "word": "ship"
+  },
+  {
+    "_id": "word_shop_001",
+    "difficulty": 1.9,
+    "meaning": "商店",
+    "phonetic": "/ʃɒp/",
+    "phonics_rule_id": "phonics_consonant_digraph_sh_001",
+    "word": "shop"
+  },
+  {
+    "_id": "word_fish_001",
+    "difficulty": 1.9,
+    "meaning": "鱼",
+    "phonetic": "/fɪʃ/",
+    "phonics_rule_id": "phonics_consonant_digraph_sh_001",
+    "word": "fish"
+  },
+  {
+    "_id": "word_dish_001",
+    "difficulty": 1.9,
+    "meaning": "盘子",
+    "phonetic": "/dɪʃ/",
+    "phonics_rule_id": "phonics_consonant_digraph_sh_001",
+    "word": "dish"
+  },
+  {
+    "_id": "word_shut_001",
+    "difficulty": 1.9,
+    "meaning": "关闭",
+    "phonetic": "/ʃʌt/",
+    "phonics_rule_id": "phonics_consonant_digraph_sh_001",
+    "word": "shut"
+  },
+  {
+    "_id": "word_chip_001",
+    "difficulty": 2,
+    "meaning": "薯片/碎片",
+    "phonetic": "/tʃɪp/",
+    "phonics_rule_id": "phonics_consonant_digraph_ch_001",
+    "word": "chip"
+  },
+  {
+    "_id": "word_chop_001",
+    "difficulty": 2,
+    "meaning": "砍/切",
+    "phonetic": "/tʃɒp/",
+    "phonics_rule_id": "phonics_consonant_digraph_ch_001",
+    "word": "chop"
+  },
+  {
+    "_id": "word_chin_001",
+    "difficulty": 2,
+    "meaning": "下巴",
+    "phonetic": "/tʃɪn/",
+    "phonics_rule_id": "phonics_consonant_digraph_ch_001",
+    "word": "chin"
+  },
+  {
+    "_id": "word_chat_001",
+    "difficulty": 2,
+    "meaning": "聊天",
+    "phonetic": "/tʃæt/",
+    "phonics_rule_id": "phonics_consonant_digraph_ch_001",
+    "word": "chat"
+  },
+  {
+    "_id": "word_catch_001",
+    "difficulty": 2,
+    "meaning": "接住",
+    "phonetic": "/kætʃ/",
+    "phonics_rule_id": "phonics_consonant_digraph_ch_001",
+    "word": "catch"
+  },
+  {
+    "_id": "word_duck_001",
+    "difficulty": 2,
+    "meaning": "鸭子",
+    "phonetic": "/dʌk/",
+    "phonics_rule_id": "phonics_consonant_digraph_ck_001",
+    "word": "duck"
+  },
+  {
+    "_id": "word_kick_002",
+    "difficulty": 2,
+    "meaning": "踢",
+    "phonetic": "/kɪk/",
+    "phonics_rule_id": "phonics_consonant_digraph_ck_001",
+    "word": "kick"
+  },
+  {
+    "_id": "word_sick_001",
+    "difficulty": 2,
+    "meaning": "生病的",
+    "phonetic": "/sɪk/",
+    "phonics_rule_id": "phonics_consonant_digraph_ck_001",
+    "word": "sick"
+  },
+  {
+    "_id": "word_lock_001",
+    "difficulty": 2,
+    "meaning": "锁",
+    "phonetic": "/lɒk/",
+    "phonics_rule_id": "phonics_consonant_digraph_ck_001",
+    "word": "lock"
+  },
+  {
+    "_id": "word_rock_001",
+    "difficulty": 2,
+    "meaning": "岩石",
+    "phonetic": "/rɒk/",
+    "phonics_rule_id": "phonics_consonant_digraph_ck_001",
+    "word": "rock"
+  },
+  {
+    "_id": "word_thin_001",
+    "difficulty": 2.1,
+    "meaning": "瘦的",
+    "phonetic": "/θɪn/",
+    "phonics_rule_id": "phonics_consonant_digraph_th_001",
+    "word": "thin"
+  },
+  {
+    "_id": "word_thick_001",
+    "difficulty": 2.1,
+    "meaning": "厚的",
+    "phonetic": "/θɪk/",
+    "phonics_rule_id": "phonics_consonant_digraph_th_001",
+    "word": "thick"
+  },
+  {
+    "_id": "word_path_001",
+    "difficulty": 2.1,
+    "meaning": "小路",
+    "phonetic": "/pɑːθ/",
+    "phonics_rule_id": "phonics_consonant_digraph_th_001",
+    "word": "path"
+  },
+  {
+    "_id": "word_bath_001",
+    "difficulty": 2.1,
+    "meaning": "洗澡",
+    "phonetic": "/bɑːθ/",
+    "phonics_rule_id": "phonics_consonant_digraph_th_001",
+    "word": "bath"
+  },
+  {
+    "_id": "word_math_001",
+    "difficulty": 2.1,
+    "meaning": "数学",
+    "phonetic": "/mæθ/",
+    "phonics_rule_id": "phonics_consonant_digraph_th_001",
+    "word": "math"
+  },
+  {
+    "_id": "word_this_001",
+    "difficulty": 2.1,
+    "meaning": "这个",
+    "phonetic": "/ðɪs/",
+    "phonics_rule_id": "phonics_consonant_digraph_th_002",
+    "word": "this"
+  },
+  {
+    "_id": "word_that_001",
+    "difficulty": 2.1,
+    "meaning": "那个",
+    "phonetic": "/ðæt/",
+    "phonics_rule_id": "phonics_consonant_digraph_th_002",
+    "word": "that"
+  },
+  {
+    "_id": "word_them_001",
+    "difficulty": 2.1,
+    "meaning": "他们",
+    "phonetic": "/ðɛm/",
+    "phonics_rule_id": "phonics_consonant_digraph_th_002",
+    "word": "them"
+  },
+  {
+    "_id": "word_then_001",
+    "difficulty": 2.1,
+    "meaning": "然后",
+    "phonetic": "/ðɛn/",
+    "phonics_rule_id": "phonics_consonant_digraph_th_002",
+    "word": "then"
+  },
+  {
+    "_id": "word_with_001",
+    "difficulty": 2.1,
+    "meaning": "和/与",
+    "phonetic": "/wɪð/",
+    "phonics_rule_id": "phonics_consonant_digraph_th_002",
+    "word": "with"
+  },
+  {
+    "_id": "word_sing_001",
+    "difficulty": 2.2,
+    "meaning": "唱歌",
+    "phonetic": "/sɪŋ/",
+    "phonics_rule_id": "phonics_consonant_digraph_ng_001",
+    "word": "sing"
+  },
+  {
+    "_id": "word_wing_001",
+    "difficulty": 2.2,
+    "meaning": "翅膀",
+    "phonetic": "/wɪŋ/",
+    "phonics_rule_id": "phonics_consonant_digraph_ng_001",
+    "word": "wing"
+  },
+  {
+    "_id": "word_ring_001",
+    "difficulty": 2.2,
+    "meaning": "戒指/铃声",
+    "phonetic": "/rɪŋ/",
+    "phonics_rule_id": "phonics_consonant_digraph_ng_001",
+    "word": "ring"
+  },
+  {
+    "_id": "word_king_001",
+    "difficulty": 2.2,
+    "meaning": "国王",
+    "phonetic": "/kɪŋ/",
+    "phonics_rule_id": "phonics_consonant_digraph_ng_001",
+    "word": "king"
+  },
+  {
+    "_id": "word_long_001",
+    "difficulty": 2.2,
+    "meaning": "长的",
+    "phonetic": "/lɒŋ/",
+    "phonics_rule_id": "phonics_consonant_digraph_ng_001",
+    "word": "long"
+  },
+  {
+    "_id": "word_quiz_001",
+    "difficulty": 2.2,
+    "meaning": "测验",
+    "phonetic": "/kwɪz/",
+    "phonics_rule_id": "phonics_consonant_digraph_qu_001",
+    "word": "quiz"
+  },
+  {
+    "_id": "word_quit_001",
+    "difficulty": 2.2,
+    "meaning": "退出",
+    "phonetic": "/kwɪt/",
+    "phonics_rule_id": "phonics_consonant_digraph_qu_001",
+    "word": "quit"
+  },
+  {
+    "_id": "word_quick_001",
+    "difficulty": 2.2,
+    "meaning": "快的",
+    "phonetic": "/kwɪk/",
+    "phonics_rule_id": "phonics_consonant_digraph_qu_001",
+    "word": "quick"
+  },
+  {
+    "_id": "word_queen_001",
+    "difficulty": 2.2,
+    "meaning": "女王",
+    "phonetic": "/kwiːn/",
+    "phonics_rule_id": "phonics_consonant_digraph_qu_001",
+    "word": "queen"
+  },
+  {
+    "_id": "word_quack_001",
+    "difficulty": 2.2,
+    "meaning": "嘎嘎声",
+    "phonetic": "/kwæk/",
+    "phonics_rule_id": "phonics_consonant_digraph_qu_001",
+    "word": "quack"
+  },
+  {
+    "_id": "word_what_001",
+    "difficulty": 2.2,
+    "meaning": "什么",
+    "phonetic": "/wɒt/",
+    "phonics_rule_id": "phonics_consonant_digraph_wh_001",
+    "word": "what"
+  },
+  {
+    "_id": "word_when_001",
+    "difficulty": 2.2,
+    "meaning": "什么时候",
+    "phonetic": "/wɛn/",
+    "phonics_rule_id": "phonics_consonant_digraph_wh_001",
+    "word": "when"
+  },
+  {
+    "_id": "word_which_001",
+    "difficulty": 2.2,
+    "meaning": "哪一个",
+    "phonetic": "/wɪtʃ/",
+    "phonics_rule_id": "phonics_consonant_digraph_wh_001",
+    "word": "which"
+  },
+  {
+    "_id": "word_whip_001",
+    "difficulty": 2.2,
+    "meaning": "鞭子",
+    "phonetic": "/wɪp/",
+    "phonics_rule_id": "phonics_consonant_digraph_wh_001",
+    "word": "whip"
+  },
+  {
+    "_id": "word_why_001",
+    "difficulty": 2.2,
+    "meaning": "为什么",
+    "phonetic": "/waɪ/",
+    "phonics_rule_id": "phonics_consonant_digraph_wh_001",
+    "word": "why"
+  },
+  {
+    "_id": "word_city_001",
+    "difficulty": 2.3,
+    "meaning": "城市",
+    "phonetic": "/ˈsɪti/",
+    "phonics_rule_id": "phonics_consonant_soft_c_001",
+    "word": "city"
+  },
+  {
+    "_id": "word_cent_001",
+    "difficulty": 2.3,
+    "meaning": "分币",
+    "phonetic": "/sɛnt/",
+    "phonics_rule_id": "phonics_consonant_soft_c_001",
+    "word": "cent"
+  },
+  {
+    "_id": "word_face_001",
+    "difficulty": 2.3,
+    "meaning": "脸",
+    "phonetic": "/feɪs/",
+    "phonics_rule_id": "phonics_consonant_soft_c_001",
+    "word": "face"
+  },
+  {
+    "_id": "word_rice_001",
+    "difficulty": 2.3,
+    "meaning": "米饭",
+    "phonetic": "/raɪs/",
+    "phonics_rule_id": "phonics_consonant_soft_c_001",
+    "word": "rice"
+  },
+  {
+    "_id": "word_nice_001",
+    "difficulty": 2.3,
+    "meaning": "好的",
+    "phonetic": "/naɪs/",
+    "phonics_rule_id": "phonics_consonant_soft_c_001",
+    "word": "nice"
+  },
+  {
+    "_id": "word_gem_001",
+    "difficulty": 2.3,
+    "meaning": "宝石",
+    "phonetic": "/dʒɛm/",
+    "phonics_rule_id": "phonics_consonant_soft_g_001",
+    "word": "gem"
+  },
+  {
+    "_id": "word_gym_001",
+    "difficulty": 2.3,
+    "meaning": "体育馆",
+    "phonetic": "/dʒɪm/",
+    "phonics_rule_id": "phonics_consonant_soft_g_001",
+    "word": "gym"
+  },
+  {
+    "_id": "word_page_001",
+    "difficulty": 2.3,
+    "meaning": "页面",
+    "phonetic": "/peɪdʒ/",
+    "phonics_rule_id": "phonics_consonant_soft_g_001",
+    "word": "page"
+  },
+  {
+    "_id": "word_cage_001",
+    "difficulty": 2.3,
+    "meaning": "笼子",
+    "phonetic": "/keɪdʒ/",
+    "phonics_rule_id": "phonics_consonant_soft_g_001",
+    "word": "cage"
+  },
+  {
+    "_id": "word_huge_001",
+    "difficulty": 2.3,
+    "meaning": "巨大的",
+    "phonetic": "/hjuːdʒ/",
+    "phonics_rule_id": "phonics_consonant_soft_g_001",
+    "word": "huge"
+  },
+  {
+    "_id": "word_his_001",
+    "difficulty": 2.3,
+    "meaning": "他的",
+    "phonetic": "/hɪz/",
+    "phonics_rule_id": "phonics_consonant_basic_s_voiced_001",
+    "word": "his"
+  },
+  {
+    "_id": "word_is_002",
+    "difficulty": 2.3,
+    "meaning": "是",
+    "phonetic": "/ɪz/",
+    "phonics_rule_id": "phonics_consonant_basic_s_voiced_001",
+    "word": "is"
+  },
+  {
+    "_id": "word_has_001",
+    "difficulty": 2.3,
+    "meaning": "有",
+    "phonetic": "/hæz/",
+    "phonics_rule_id": "phonics_consonant_basic_s_voiced_001",
+    "word": "has"
+  },
+  {
+    "_id": "word_rise_001",
+    "difficulty": 2.3,
+    "meaning": "上升",
+    "phonetic": "/raɪz/",
+    "phonics_rule_id": "phonics_consonant_basic_s_voiced_001",
+    "word": "rise"
+  },
+  {
+    "_id": "word_wise_001",
+    "difficulty": 2.3,
+    "meaning": "明智的",
+    "phonetic": "/waɪz/",
+    "phonics_rule_id": "phonics_consonant_basic_s_voiced_001",
+    "word": "wise"
+  },
+  {
+    "_id": "word_phone_001",
+    "difficulty": 2.3,
+    "meaning": "电话",
+    "phonetic": "/foʊn/",
+    "phonics_rule_id": "phonics_consonant_digraph_ph_001",
+    "word": "phone"
+  },
+  {
+    "_id": "word_photo_001",
+    "difficulty": 2.3,
+    "meaning": "照片",
+    "phonetic": "/ˈfoʊtoʊ/",
+    "phonics_rule_id": "phonics_consonant_digraph_ph_001",
+    "word": "photo"
+  },
+  {
+    "_id": "word_graph_001",
+    "difficulty": 2.3,
+    "meaning": "图表",
+    "phonetic": "/ɡræf/",
+    "phonics_rule_id": "phonics_consonant_digraph_ph_001",
+    "word": "graph"
+  },
+  {
+    "_id": "word_phase_001",
+    "difficulty": 2.3,
+    "meaning": "阶段",
+    "phonetic": "/feɪz/",
+    "phonics_rule_id": "phonics_consonant_digraph_ph_001",
+    "word": "phase"
+  },
+  {
+    "_id": "word_Phil_001",
+    "difficulty": 2.3,
+    "meaning": "菲尔",
+    "phonetic": "/fɪl/",
+    "phonics_rule_id": "phonics_consonant_digraph_ph_001",
+    "word": "Phil"
+  },
+  {
+    "_id": "word_black_001",
+    "difficulty": 2.4,
+    "meaning": "黑色的",
+    "phonetic": "/blæk/",
+    "phonics_rule_id": "phonics_consonant_blend_bl_001",
+    "word": "black"
+  },
+  {
+    "_id": "word_block_001",
+    "difficulty": 2.4,
+    "meaning": "积木",
+    "phonetic": "/blɒk/",
+    "phonics_rule_id": "phonics_consonant_blend_bl_001",
+    "word": "block"
+  },
+  {
+    "_id": "word_blow_001",
+    "difficulty": 2.4,
+    "meaning": "吹",
+    "phonetic": "/bloʊ/",
+    "phonics_rule_id": "phonics_consonant_blend_bl_001",
+    "word": "blow"
+  },
+  {
+    "_id": "word_blank_001",
+    "difficulty": 2.4,
+    "meaning": "空白的",
+    "phonetic": "/blæŋk/",
+    "phonics_rule_id": "phonics_consonant_blend_bl_001",
+    "word": "blank"
+  },
+  {
+    "_id": "word_clap_001",
+    "difficulty": 2.4,
+    "meaning": "拍手",
+    "phonetic": "/klæp/",
+    "phonics_rule_id": "phonics_consonant_blend_cl_001",
+    "word": "clap"
+  },
+  {
+    "_id": "word_clip_001",
+    "difficulty": 2.4,
+    "meaning": "夹子",
+    "phonetic": "/klɪp/",
+    "phonics_rule_id": "phonics_consonant_blend_cl_001",
+    "word": "clip"
+  },
+  {
+    "_id": "word_clock_001",
+    "difficulty": 2.4,
+    "meaning": "时钟",
+    "phonetic": "/klɒk/",
+    "phonics_rule_id": "phonics_consonant_blend_cl_001",
+    "word": "clock"
+  },
+  {
+    "_id": "word_cloud_001",
+    "difficulty": 2.4,
+    "meaning": "云",
+    "phonetic": "/klaʊd/",
+    "phonics_rule_id": "phonics_consonant_blend_cl_001",
+    "word": "cloud"
+  },
+  {
+    "_id": "word_clean_001",
+    "difficulty": 2.4,
+    "meaning": "清洁的",
+    "phonetic": "/kliːn/",
+    "phonics_rule_id": "phonics_consonant_blend_cl_001",
+    "word": "clean"
+  },
+  {
+    "_id": "word_fly_001",
+    "difficulty": 2.4,
+    "meaning": "飞",
+    "phonetic": "/flaɪ/",
+    "phonics_rule_id": "phonics_consonant_blend_fl_001",
+    "word": "fly"
+  },
+  {
+    "_id": "word_flag_001",
+    "difficulty": 2.4,
+    "meaning": "旗帜",
+    "phonetic": "/flæɡ/",
+    "phonics_rule_id": "phonics_consonant_blend_fl_001",
+    "word": "flag"
+  },
+  {
+    "_id": "word_flip_001",
+    "difficulty": 2.4,
+    "meaning": "翻转",
+    "phonetic": "/flɪp/",
+    "phonics_rule_id": "phonics_consonant_blend_fl_001",
+    "word": "flip"
+  },
+  {
+    "_id": "word_flat_001",
+    "difficulty": 2.4,
+    "meaning": "平的",
+    "phonetic": "/flæt/",
+    "phonics_rule_id": "phonics_consonant_blend_fl_001",
+    "word": "flat"
+  },
+  {
+    "_id": "word_flow_001",
+    "difficulty": 2.4,
+    "meaning": "流动",
+    "phonetic": "/floʊ/",
+    "phonics_rule_id": "phonics_consonant_blend_fl_001",
+    "word": "flow"
+  },
+  {
+    "_id": "word_glad_001",
+    "difficulty": 2.4,
+    "meaning": "高兴的",
+    "phonetic": "/ɡlæd/",
+    "phonics_rule_id": "phonics_consonant_blend_gl_001",
+    "word": "glad"
+  },
+  {
+    "_id": "word_glow_001",
+    "difficulty": 2.4,
+    "meaning": "发光",
+    "phonetic": "/ɡloʊ/",
+    "phonics_rule_id": "phonics_consonant_blend_gl_001",
+    "word": "glow"
+  },
+  {
+    "_id": "word_glue_001",
+    "difficulty": 2.4,
+    "meaning": "胶水",
+    "phonetic": "/ɡluː/",
+    "phonics_rule_id": "phonics_consonant_blend_gl_001",
+    "word": "glue"
+  },
+  {
+    "_id": "word_glass_001",
+    "difficulty": 2.4,
+    "meaning": "玻璃",
+    "phonetic": "/ɡlɑːs/",
+    "phonics_rule_id": "phonics_consonant_blend_gl_001",
+    "word": "glass"
+  },
+  {
+    "_id": "word_glide_001",
+    "difficulty": 2.4,
+    "meaning": "滑行",
+    "phonetic": "/ɡlaɪd/",
+    "phonics_rule_id": "phonics_consonant_blend_gl_001",
+    "word": "glide"
+  },
+  {
+    "_id": "word_play_001",
+    "difficulty": 2.4,
+    "meaning": "玩",
+    "phonetic": "/pleɪ/",
+    "phonics_rule_id": "phonics_consonant_blend_pl_001",
+    "word": "play"
+  },
+  {
+    "_id": "word_plan_001",
+    "difficulty": 2.4,
+    "meaning": "计划",
+    "phonetic": "/plæn/",
+    "phonics_rule_id": "phonics_consonant_blend_pl_001",
+    "word": "plan"
+  },
+  {
+    "_id": "word_plus_001",
+    "difficulty": 2.4,
+    "meaning": "加",
+    "phonetic": "/plʌs/",
+    "phonics_rule_id": "phonics_consonant_blend_pl_001",
+    "word": "plus"
+  },
+  {
+    "_id": "word_plum_001",
+    "difficulty": 2.4,
+    "meaning": "李子",
+    "phonetic": "/plʌm/",
+    "phonics_rule_id": "phonics_consonant_blend_pl_001",
+    "word": "plum"
+  },
+  {
+    "_id": "word_plug_001",
+    "difficulty": 2.4,
+    "meaning": "插头",
+    "phonetic": "/plʌɡ/",
+    "phonics_rule_id": "phonics_consonant_blend_pl_001",
+    "word": "plug"
+  },
+  {
+    "_id": "word_slip_001",
+    "difficulty": 2.4,
+    "meaning": "滑倒",
+    "phonetic": "/slɪp/",
+    "phonics_rule_id": "phonics_consonant_blend_sl_001",
+    "word": "slip"
+  },
+  {
+    "_id": "word_sled_001",
+    "difficulty": 2.4,
+    "meaning": "雪橇",
+    "phonetic": "/slɛd/",
+    "phonics_rule_id": "phonics_consonant_blend_sl_001",
+    "word": "sled"
+  },
+  {
+    "_id": "word_slam_001",
+    "difficulty": 2.4,
+    "meaning": "猛烈关上",
+    "phonetic": "/slæm/",
+    "phonics_rule_id": "phonics_consonant_blend_sl_001",
+    "word": "slam"
+  },
+  {
+    "_id": "word_sleep_001",
+    "difficulty": 2.4,
+    "meaning": "睡觉",
+    "phonetic": "/sliːp/",
+    "phonics_rule_id": "phonics_consonant_blend_sl_001",
+    "word": "sleep"
+  },
+  {
+    "_id": "word_slide_001",
+    "difficulty": 2.4,
+    "meaning": "滑梯",
+    "phonetic": "/slaɪd/",
+    "phonics_rule_id": "phonics_consonant_blend_sl_001",
+    "word": "slide"
+  },
+  {
+    "_id": "word_blue_001",
+    "difficulty": 2.4,
+    "meaning": "蓝色的",
+    "phonetic": "/bluː/",
+    "phonics_rule_id": "phonics_consonant_blend_bl_001",
+    "word": "blue"
+  },
+  {
+    "_id": "word_brag_001",
+    "difficulty": 2.5,
+    "meaning": "吹嘘",
+    "phonetic": "/bræɡ/",
+    "phonics_rule_id": "phonics_consonant_blend_br_001",
+    "word": "brag"
+  },
+  {
+    "_id": "word_brick_001",
+    "difficulty": 2.5,
+    "meaning": "砖块",
+    "phonetic": "/brɪk/",
+    "phonics_rule_id": "phonics_consonant_blend_br_001",
+    "word": "brick"
+  },
+  {
+    "_id": "word_brown_001",
+    "difficulty": 2.5,
+    "meaning": "棕色的",
+    "phonetic": "/braʊn/",
+    "phonics_rule_id": "phonics_consonant_blend_br_001",
+    "word": "brown"
+  },
+  {
+    "_id": "word_brush_001",
+    "difficulty": 2.5,
+    "meaning": "刷子",
+    "phonetic": "/brʌʃ/",
+    "phonics_rule_id": "phonics_consonant_blend_br_001",
+    "word": "brush"
+  },
+  {
+    "_id": "word_bread_001",
+    "difficulty": 2.5,
+    "meaning": "面包",
+    "phonetic": "/brɛd/",
+    "phonics_rule_id": "phonics_consonant_blend_br_001",
+    "word": "bread"
+  },
+  {
+    "_id": "word_crab_001",
+    "difficulty": 2.5,
+    "meaning": "螃蟹",
+    "phonetic": "/kræb/",
+    "phonics_rule_id": "phonics_consonant_blend_cr_001",
+    "word": "crab"
+  },
+  {
+    "_id": "word_crash_001",
+    "difficulty": 2.5,
+    "meaning": "撞击",
+    "phonetic": "/kræʃ/",
+    "phonics_rule_id": "phonics_consonant_blend_cr_001",
+    "word": "crash"
+  },
+  {
+    "_id": "word_crib_001",
+    "difficulty": 2.5,
+    "meaning": "婴儿床",
+    "phonetic": "/krɪb/",
+    "phonics_rule_id": "phonics_consonant_blend_cr_001",
+    "word": "crib"
+  },
+  {
+    "_id": "word_crop_001",
+    "difficulty": 2.5,
+    "meaning": "农作物",
+    "phonetic": "/krɒp/",
+    "phonics_rule_id": "phonics_consonant_blend_cr_001",
+    "word": "crop"
+  },
+  {
+    "_id": "word_crisp_001",
+    "difficulty": 2.5,
+    "meaning": "脆的",
+    "phonetic": "/krɪsp/",
+    "phonics_rule_id": "phonics_consonant_blend_cr_001",
+    "word": "crisp"
+  },
+  {
+    "_id": "word_drop_001",
+    "difficulty": 2.5,
+    "meaning": "滴落",
+    "phonetic": "/drɒp/",
+    "phonics_rule_id": "phonics_consonant_blend_dr_001",
+    "word": "drop"
+  },
+  {
+    "_id": "word_drum_001",
+    "difficulty": 2.5,
+    "meaning": "鼓",
+    "phonetic": "/drʌm/",
+    "phonics_rule_id": "phonics_consonant_blend_dr_001",
+    "word": "drum"
+  },
+  {
+    "_id": "word_dress_001",
+    "difficulty": 2.5,
+    "meaning": "连衣裙",
+    "phonetic": "/drɛs/",
+    "phonics_rule_id": "phonics_consonant_blend_dr_001",
+    "word": "dress"
+  },
+  {
+    "_id": "word_drive_001",
+    "difficulty": 2.5,
+    "meaning": "驾驶",
+    "phonetic": "/draɪv/",
+    "phonics_rule_id": "phonics_consonant_blend_dr_001",
+    "word": "drive"
+  },
+  {
+    "_id": "word_drink_001",
+    "difficulty": 2.5,
+    "meaning": "饮料",
+    "phonetic": "/drɪŋk/",
+    "phonics_rule_id": "phonics_consonant_blend_dr_001",
+    "word": "drink"
+  },
+  {
+    "_id": "word_frog_001",
+    "difficulty": 2.5,
+    "meaning": "青蛙",
+    "phonetic": "/frɒɡ/",
+    "phonics_rule_id": "phonics_consonant_blend_fr_001",
+    "word": "frog"
+  },
+  {
+    "_id": "word_fresh_001",
+    "difficulty": 2.5,
+    "meaning": "新鲜的",
+    "phonetic": "/frɛʃ/",
+    "phonics_rule_id": "phonics_consonant_blend_fr_001",
+    "word": "fresh"
+  },
+  {
+    "_id": "word_from_001",
+    "difficulty": 2.5,
+    "meaning": "从",
+    "phonetic": "/frɒm/",
+    "phonics_rule_id": "phonics_consonant_blend_fr_001",
+    "word": "from"
+  },
+  {
+    "_id": "word_fry_001",
+    "difficulty": 2.5,
+    "meaning": "油炸",
+    "phonetic": "/fraɪ/",
+    "phonics_rule_id": "phonics_consonant_blend_fr_001",
+    "word": "fry"
+  },
+  {
+    "_id": "word_frost_001",
+    "difficulty": 2.5,
+    "meaning": "霜",
+    "phonetic": "/frɒst/",
+    "phonics_rule_id": "phonics_consonant_blend_fr_001",
+    "word": "frost"
+  },
+  {
+    "_id": "word_grab_001",
+    "difficulty": 2.5,
+    "meaning": "抓取",
+    "phonetic": "/ɡræb/",
+    "phonics_rule_id": "phonics_consonant_blend_gr_001",
+    "word": "grab"
+  },
+  {
+    "_id": "word_grass_001",
+    "difficulty": 2.5,
+    "meaning": "草",
+    "phonetic": "/ɡrɑːs/",
+    "phonics_rule_id": "phonics_consonant_blend_gr_001",
+    "word": "grass"
+  },
+  {
+    "_id": "word_grin_001",
+    "difficulty": 2.5,
+    "meaning": "咧嘴笑",
+    "phonetic": "/ɡrɪn/",
+    "phonics_rule_id": "phonics_consonant_blend_gr_001",
+    "word": "grin"
+  },
+  {
+    "_id": "word_green_001",
+    "difficulty": 2.5,
+    "meaning": "绿色的",
+    "phonetic": "/ɡriːn/",
+    "phonics_rule_id": "phonics_consonant_blend_gr_001",
+    "word": "green"
+  },
+  {
+    "_id": "word_grape_001",
+    "difficulty": 2.5,
+    "meaning": "葡萄",
+    "phonetic": "/ɡreɪp/",
+    "phonics_rule_id": "phonics_consonant_blend_gr_001",
+    "word": "grape"
+  },
+  {
+    "_id": "word_pray_001",
+    "difficulty": 2.5,
+    "meaning": "祈祷",
+    "phonetic": "/preɪ/",
+    "phonics_rule_id": "phonics_consonant_blend_pr_001",
+    "word": "pray"
+  },
+  {
+    "_id": "word_proud_001",
+    "difficulty": 2.5,
+    "meaning": "骄傲的",
+    "phonetic": "/praʊd/",
+    "phonics_rule_id": "phonics_consonant_blend_pr_001",
+    "word": "proud"
+  },
+  {
+    "_id": "word_press_001",
+    "difficulty": 2.5,
+    "meaning": "按压",
+    "phonetic": "/prɛs/",
+    "phonics_rule_id": "phonics_consonant_blend_pr_001",
+    "word": "press"
+  },
+  {
+    "_id": "word_price_001",
+    "difficulty": 2.5,
+    "meaning": "价格",
+    "phonetic": "/praɪs/",
+    "phonics_rule_id": "phonics_consonant_blend_pr_001",
+    "word": "price"
+  },
+  {
+    "_id": "word_print_001",
+    "difficulty": 2.5,
+    "meaning": "打印",
+    "phonetic": "/prɪnt/",
+    "phonics_rule_id": "phonics_consonant_blend_pr_001",
+    "word": "print"
+  },
+  {
+    "_id": "word_trap_001",
+    "difficulty": 2.5,
+    "meaning": "陷阱",
+    "phonetic": "/træp/",
+    "phonics_rule_id": "phonics_consonant_blend_tr_001",
+    "word": "trap"
+  },
+  {
+    "_id": "word_trip_001",
+    "difficulty": 2.5,
+    "meaning": "旅行",
+    "phonetic": "/trɪp/",
+    "phonics_rule_id": "phonics_consonant_blend_tr_001",
+    "word": "trip"
+  },
+  {
+    "_id": "word_truck_001",
+    "difficulty": 2.5,
+    "meaning": "卡车",
+    "phonetic": "/trʌk/",
+    "phonics_rule_id": "phonics_consonant_blend_tr_001",
+    "word": "truck"
+  },
+  {
+    "_id": "word_train_001",
+    "difficulty": 2.5,
+    "meaning": "火车",
+    "phonetic": "/treɪn/",
+    "phonics_rule_id": "phonics_consonant_blend_tr_001",
+    "word": "train"
+  },
+  {
+    "_id": "word_tree_001",
+    "difficulty": 2.5,
+    "meaning": "树",
+    "phonetic": "/triː/",
+    "phonics_rule_id": "phonics_consonant_blend_tr_001",
+    "word": "tree"
+  },
+  {
+    "_id": "word_scan_001",
+    "difficulty": 2.6,
+    "meaning": "扫描",
+    "phonetic": "/skæn/",
+    "phonics_rule_id": "phonics_consonant_blend_sc_001",
+    "word": "scan"
+  },
+  {
+    "_id": "word_scar_001",
+    "difficulty": 2.6,
+    "meaning": "疤痕",
+    "phonetic": "/skɑːr/",
+    "phonics_rule_id": "phonics_consonant_blend_sc_001",
+    "word": "scar"
+  },
+  {
+    "_id": "word_scoop_001",
+    "difficulty": 2.6,
+    "meaning": "舀",
+    "phonetic": "/skuːp/",
+    "phonics_rule_id": "phonics_consonant_blend_sc_001",
+    "word": "scoop"
+  },
+  {
+    "_id": "word_scarf_001",
+    "difficulty": 2.6,
+    "meaning": "围巾",
+    "phonetic": "/skɑːrf/",
+    "phonics_rule_id": "phonics_consonant_blend_sc_001",
+    "word": "scarf"
+  },
+  {
+    "_id": "word_school_001",
+    "difficulty": 2.6,
+    "meaning": "学校",
+    "phonetic": "/skuːl/",
+    "phonics_rule_id": "phonics_consonant_blend_sc_001",
+    "word": "school"
+  },
+  {
+    "_id": "word_skip_001",
+    "difficulty": 2.6,
+    "meaning": "跳过",
+    "phonetic": "/skɪp/",
+    "phonics_rule_id": "phonics_consonant_blend_sk_001",
+    "word": "skip"
+  },
+  {
+    "_id": "word_skin_001",
+    "difficulty": 2.6,
+    "meaning": "皮肤",
+    "phonetic": "/skɪn/",
+    "phonics_rule_id": "phonics_consonant_blend_sk_001",
+    "word": "skin"
+  },
+  {
+    "_id": "word_skate_001",
+    "difficulty": 2.6,
+    "meaning": "滑冰",
+    "phonetic": "/skeɪt/",
+    "phonics_rule_id": "phonics_consonant_blend_sk_001",
+    "word": "skate"
+  },
+  {
+    "_id": "word_skull_001",
+    "difficulty": 2.6,
+    "meaning": "头骨",
+    "phonetic": "/skʌl/",
+    "phonics_rule_id": "phonics_consonant_blend_sk_001",
+    "word": "skull"
+  },
+  {
+    "_id": "word_sky_001",
+    "difficulty": 2.6,
+    "meaning": "天空",
+    "phonetic": "/skaɪ/",
+    "phonics_rule_id": "phonics_consonant_blend_sk_001",
+    "word": "sky"
+  },
+  {
+    "_id": "word_small_001",
+    "difficulty": 2.6,
+    "meaning": "小的",
+    "phonetic": "/smɔːl/",
+    "phonics_rule_id": "phonics_consonant_blend_sm_001",
+    "word": "small"
+  },
+  {
+    "_id": "word_smart_001",
+    "difficulty": 2.6,
+    "meaning": "聪明的",
+    "phonetic": "/smɑːrt/",
+    "phonics_rule_id": "phonics_consonant_blend_sm_001",
+    "word": "smart"
+  },
+  {
+    "_id": "word_smell_001",
+    "difficulty": 2.6,
+    "meaning": "闻",
+    "phonetic": "/smɛl/",
+    "phonics_rule_id": "phonics_consonant_blend_sm_001",
+    "word": "smell"
+  },
+  {
+    "_id": "word_smile_001",
+    "difficulty": 2.6,
+    "meaning": "微笑",
+    "phonetic": "/smaɪl/",
+    "phonics_rule_id": "phonics_consonant_blend_sm_001",
+    "word": "smile"
+  },
+  {
+    "_id": "word_smog_001",
+    "difficulty": 2.6,
+    "meaning": "烟雾",
+    "phonetic": "/smɒɡ/",
+    "phonics_rule_id": "phonics_consonant_blend_sm_001",
+    "word": "smog"
+  },
+  {
+    "_id": "word_snap_001",
+    "difficulty": 2.6,
+    "meaning": "啪嗒声",
+    "phonetic": "/snæp/",
+    "phonics_rule_id": "phonics_consonant_blend_sn_001",
+    "word": "snap"
+  },
+  {
+    "_id": "word_snip_001",
+    "difficulty": 2.6,
+    "meaning": "剪",
+    "phonetic": "/snɪp/",
+    "phonics_rule_id": "phonics_consonant_blend_sn_001",
+    "word": "snip"
+  },
+  {
+    "_id": "word_snow_001",
+    "difficulty": 2.6,
+    "meaning": "雪",
+    "phonetic": "/snoʊ/",
+    "phonics_rule_id": "phonics_consonant_blend_sn_001",
+    "word": "snow"
+  },
+  {
+    "_id": "word_snug_001",
+    "difficulty": 2.6,
+    "meaning": "舒适的",
+    "phonetic": "/snʌɡ/",
+    "phonics_rule_id": "phonics_consonant_blend_sn_001",
+    "word": "snug"
+  },
+  {
+    "_id": "word_snack_001",
+    "difficulty": 2.6,
+    "meaning": "小吃",
+    "phonetic": "/snæk/",
+    "phonics_rule_id": "phonics_consonant_blend_sn_001",
+    "word": "snack"
+  },
+  {
+    "_id": "word_span_001",
+    "difficulty": 2.6,
+    "meaning": "跨度",
+    "phonetic": "/spæn/",
+    "phonics_rule_id": "phonics_consonant_blend_sp_001",
+    "word": "span"
+  },
+  {
+    "_id": "word_spin_001",
+    "difficulty": 2.6,
+    "meaning": "旋转",
+    "phonetic": "/spɪn/",
+    "phonics_rule_id": "phonics_consonant_blend_sp_001",
+    "word": "spin"
+  },
+  {
+    "_id": "word_spot_001",
+    "difficulty": 2.6,
+    "meaning": "斑点",
+    "phonetic": "/spɒt/",
+    "phonics_rule_id": "phonics_consonant_blend_sp_001",
+    "word": "spot"
+  },
+  {
+    "_id": "word_spun_001",
+    "difficulty": 2.6,
+    "meaning": "旋转，过去式",
+    "phonetic": "/spʌn/",
+    "phonics_rule_id": "phonics_consonant_blend_sp_001",
+    "word": "spun"
+  },
+  {
+    "_id": "word_spill_001",
+    "difficulty": 2.6,
+    "meaning": "溢出",
+    "phonetic": "/spɪl/",
+    "phonics_rule_id": "phonics_consonant_blend_sp_001",
+    "word": "spill"
+  },
+  {
+    "_id": "word_step_001",
+    "difficulty": 2.6,
+    "meaning": "步骤",
+    "phonetic": "/stɛp/",
+    "phonics_rule_id": "phonics_consonant_blend_st_001",
+    "word": "step"
+  },
+  {
+    "_id": "word_stick_001",
+    "difficulty": 2.6,
+    "meaning": "棍子",
+    "phonetic": "/stɪk/",
+    "phonics_rule_id": "phonics_consonant_blend_st_001",
+    "word": "stick"
+  },
+  {
+    "_id": "word_stop_001",
+    "difficulty": 2.6,
+    "meaning": "停止",
+    "phonetic": "/stɒp/",
+    "phonics_rule_id": "phonics_consonant_blend_st_001",
+    "word": "stop"
+  },
+  {
+    "_id": "word_stub_001",
+    "difficulty": 2.6,
+    "meaning": "存根",
+    "phonetic": "/stʌb/",
+    "phonics_rule_id": "phonics_consonant_blend_st_001",
+    "word": "stub"
+  },
+  {
+    "_id": "word_star_001",
+    "difficulty": 2.6,
+    "meaning": "星星",
+    "phonetic": "/stɑːr/",
+    "phonics_rule_id": "phonics_consonant_blend_st_001",
+    "word": "star"
+  },
+  {
+    "_id": "word_swap_001",
+    "difficulty": 2.6,
+    "meaning": "交换",
+    "phonetic": "/swɒp/",
+    "phonics_rule_id": "phonics_consonant_blend_sw_001",
+    "word": "swap"
+  },
+  {
+    "_id": "word_swim_001",
+    "difficulty": 2.6,
+    "meaning": "游泳",
+    "phonetic": "/swɪm/",
+    "phonics_rule_id": "phonics_consonant_blend_sw_001",
+    "word": "swim"
+  },
+  {
+    "_id": "word_swing_001",
+    "difficulty": 2.6,
+    "meaning": "摇摆",
+    "phonetic": "/swɪŋ/",
+    "phonics_rule_id": "phonics_consonant_blend_sw_001",
+    "word": "swing"
+  },
+  {
+    "_id": "word_swift_001",
+    "difficulty": 2.6,
+    "meaning": "快速的",
+    "phonetic": "/swɪft/",
+    "phonics_rule_id": "phonics_consonant_blend_sw_001",
+    "word": "swift"
+  },
+  {
+    "_id": "word_sweet_001",
+    "difficulty": 2.6,
+    "meaning": "甜的",
+    "phonetic": "/swiːt/",
+    "phonics_rule_id": "phonics_consonant_blend_sw_001",
+    "word": "sweet"
+  },
+  {
+    "_id": "word_gate_001",
+    "difficulty": 2.7,
+    "meaning": "大门",
+    "phonetic": "/ɡeɪt/",
+    "phonics_rule_id": "phonics_vowel_long_ae_ai_ay_ey_001",
+    "word": "gate"
+  },
+  {
+    "_id": "word_make_001",
+    "difficulty": 2.7,
+    "meaning": "制作",
+    "phonetic": "/meɪk/",
+    "phonics_rule_id": "phonics_vowel_long_ae_ai_ay_ey_001",
+    "word": "make"
+  },
+  {
+    "_id": "word_take_001",
+    "difficulty": 2.7,
+    "meaning": "拿取",
+    "phonetic": "/teɪk/",
+    "phonics_rule_id": "phonics_vowel_long_ae_ai_ay_ey_001",
+    "word": "take"
+  },
+  {
+    "_id": "word_wave_001",
+    "difficulty": 2.7,
+    "meaning": "挥手",
+    "phonetic": "/weɪv/",
+    "phonics_rule_id": "phonics_vowel_long_ae_ai_ay_ey_001",
+    "word": "wave"
+  },
+  {
+    "_id": "word_rain_001",
+    "difficulty": 2.7,
+    "meaning": "雨",
+    "phonetic": "/reɪn/",
+    "phonics_rule_id": "phonics_vowel_long_ae_ai_ay_ey_001",
+    "word": "rain"
+  },
+  {
+    "_id": "word_tail_001",
+    "difficulty": 2.7,
+    "meaning": "尾巴",
+    "phonetic": "/teɪl/",
+    "phonics_rule_id": "phonics_vowel_long_ae_ai_ay_ey_001",
+    "word": "tail"
+  },
+  {
+    "_id": "word_wait_001",
+    "difficulty": 2.7,
+    "meaning": "等待",
+    "phonetic": "/weɪt/",
+    "phonics_rule_id": "phonics_vowel_long_ae_ai_ay_ey_001",
+    "word": "wait"
+  },
+  {
+    "_id": "word_mail_001",
+    "difficulty": 2.7,
+    "meaning": "邮件",
+    "phonetic": "/meɪl/",
+    "phonics_rule_id": "phonics_vowel_long_ae_ai_ay_ey_001",
+    "word": "mail"
+  },
+  {
+    "_id": "word_pain_001",
+    "difficulty": 2.7,
+    "meaning": "疼痛",
+    "phonetic": "/peɪn/",
+    "phonics_rule_id": "phonics_vowel_long_ae_ai_ay_ey_001",
+    "word": "pain"
+  },
+  {
+    "_id": "word_day_001",
+    "difficulty": 2.7,
+    "meaning": "天",
+    "phonetic": "/deɪ/",
+    "phonics_rule_id": "phonics_vowel_long_ae_ai_ay_ey_001",
+    "word": "day"
+  },
+  {
+    "_id": "word_may_001",
+    "difficulty": 2.7,
+    "meaning": "可能",
+    "phonetic": "/meɪ/",
+    "phonics_rule_id": "phonics_vowel_long_ae_ai_ay_ey_001",
+    "word": "may"
+  },
+  {
+    "_id": "word_play_002",
+    "difficulty": 2.7,
+    "meaning": "玩耍",
+    "phonetic": "/pleɪ/",
+    "phonics_rule_id": "phonics_vowel_long_ae_ai_ay_ey_001",
+    "word": "play"
+  },
+  {
+    "_id": "word_way_001",
+    "difficulty": 2.7,
+    "meaning": "方式",
+    "phonetic": "/weɪ/",
+    "phonics_rule_id": "phonics_vowel_long_ae_ai_ay_ey_001",
+    "word": "way"
+  },
+  {
+    "_id": "word_stay_001",
+    "difficulty": 2.7,
+    "meaning": "停留",
+    "phonetic": "/steɪ/",
+    "phonics_rule_id": "phonics_vowel_long_ae_ai_ay_ey_001",
+    "word": "stay"
+  },
+  {
+    "_id": "word_they_001",
+    "difficulty": 2.7,
+    "meaning": "他们",
+    "phonetic": "/ðeɪ/",
+    "phonics_rule_id": "phonics_vowel_long_ae_ai_ay_ey_001",
+    "word": "they"
+  },
+  {
+    "_id": "word_grey_001",
+    "difficulty": 2.7,
+    "meaning": "灰色",
+    "phonetic": "/ɡreɪ/",
+    "phonics_rule_id": "phonics_vowel_long_ae_ai_ay_ey_001",
+    "word": "grey"
+  },
+  {
+    "_id": "word_prey_001",
+    "difficulty": 2.7,
+    "meaning": "猎物",
+    "phonetic": "/preɪ/",
+    "phonics_rule_id": "phonics_vowel_long_ae_ai_ay_ey_001",
+    "word": "prey"
+  },
+  {
+    "_id": "word_obey_001",
+    "difficulty": 2.7,
+    "meaning": "服从",
+    "phonetic": "/əˈbeɪ/",
+    "phonics_rule_id": "phonics_vowel_long_ae_ai_ay_ey_001",
+    "word": "obey"
+  },
+  {
+    "_id": "word_survey_001",
+    "difficulty": 2.7,
+    "meaning": "调查",
+    "phonetic": "/ˈsɜːrveɪ/",
+    "phonics_rule_id": "phonics_vowel_long_ae_ai_ay_ey_001",
+    "word": "survey"
+  },
+  {
+    "_id": "word_cake_001",
+    "difficulty": 2.7,
+    "meaning": "蛋糕",
+    "phonetic": "/keɪk/",
+    "phonics_rule_id": "phonics_vowel_long_ae_ai_ay_ey_001",
+    "word": "cake"
+  },
+  {
+    "_id": "word_bee_001",
+    "difficulty": 2.8,
+    "meaning": "蜜蜂",
+    "phonetic": "/biː/",
+    "phonics_rule_id": "phonics_vowel_long_ee_ea_e_y_001",
+    "word": "bee"
+  },
+  {
+    "_id": "word_feed_001",
+    "difficulty": 2.8,
+    "meaning": "喂食",
+    "phonetic": "/fiːd/",
+    "phonics_rule_id": "phonics_vowel_long_ee_ea_e_y_001",
+    "word": "feed"
+  },
+  {
+    "_id": "word_meet_001",
+    "difficulty": 2.8,
+    "meaning": "见面",
+    "phonetic": "/miːt/",
+    "phonics_rule_id": "phonics_vowel_long_ee_ea_e_y_001",
+    "word": "meet"
+  },
+  {
+    "_id": "word_seed_001",
+    "difficulty": 2.8,
+    "meaning": "种子",
+    "phonetic": "/siːd/",
+    "phonics_rule_id": "phonics_vowel_long_ee_ea_e_y_001",
+    "word": "seed"
+  },
+  {
+    "_id": "word_tree_002",
+    "difficulty": 2.8,
+    "meaning": "树",
+    "phonetic": "/triː/",
+    "phonics_rule_id": "phonics_vowel_long_ee_ea_e_y_001",
+    "word": "tree"
+  },
+  {
+    "_id": "word_bean_001",
+    "difficulty": 2.8,
+    "meaning": "豆子",
+    "phonetic": "/biːn/",
+    "phonics_rule_id": "phonics_vowel_long_ee_ea_e_y_001",
+    "word": "bean"
+  },
+  {
+    "_id": "word_eat_001",
+    "difficulty": 2.8,
+    "meaning": "吃",
+    "phonetic": "/iːt/",
+    "phonics_rule_id": "phonics_vowel_long_ee_ea_e_y_001",
+    "word": "eat"
+  },
+  {
+    "_id": "word_leaf_001",
+    "difficulty": 2.8,
+    "meaning": "叶子",
+    "phonetic": "/liːf/",
+    "phonics_rule_id": "phonics_vowel_long_ee_ea_e_y_001",
+    "word": "leaf"
+  },
+  {
+    "_id": "word_meat_001",
+    "difficulty": 2.8,
+    "meaning": "肉",
+    "phonetic": "/miːt/",
+    "phonics_rule_id": "phonics_vowel_long_ee_ea_e_y_001",
+    "word": "meat"
+  },
+  {
+    "_id": "word_read_001",
+    "difficulty": 2.8,
+    "meaning": "阅读",
+    "phonetic": "/riːd/",
+    "phonics_rule_id": "phonics_vowel_long_ee_ea_e_y_001",
+    "word": "read"
+  },
+  {
+    "_id": "word_be_001",
+    "difficulty": 2.8,
+    "meaning": "是",
+    "phonetic": "/biː/",
+    "phonics_rule_id": "phonics_vowel_long_ee_ea_e_y_001",
+    "word": "be"
+  },
+  {
+    "_id": "word_he_001",
+    "difficulty": 2.8,
+    "meaning": "他",
+    "phonetic": "/hiː/",
+    "phonics_rule_id": "phonics_vowel_long_ee_ea_e_y_001",
+    "word": "he"
+  },
+  {
+    "_id": "word_me_001",
+    "difficulty": 2.8,
+    "meaning": "我",
+    "phonetic": "/miː/",
+    "phonics_rule_id": "phonics_vowel_long_ee_ea_e_y_001",
+    "word": "me"
+  },
+  {
+    "_id": "word_she_001",
+    "difficulty": 2.8,
+    "meaning": "她",
+    "phonetic": "/ʃiː/",
+    "phonics_rule_id": "phonics_vowel_long_ee_ea_e_y_001",
+    "word": "she"
+  },
+  {
+    "_id": "word_we_001",
+    "difficulty": 2.8,
+    "meaning": "我们",
+    "phonetic": "/wiː/",
+    "phonics_rule_id": "phonics_vowel_long_ee_ea_e_y_001",
+    "word": "we"
+  },
+  {
+    "_id": "word_baby_001",
+    "difficulty": 2.8,
+    "meaning": "婴儿",
+    "phonetic": "/ˈbeɪbi/",
+    "phonics_rule_id": "phonics_vowel_long_ee_ea_e_y_001",
+    "word": "baby"
+  },
+  {
+    "_id": "word_happy_001",
+    "difficulty": 2.8,
+    "meaning": "快乐的",
+    "phonetic": "/ˈhæpi/",
+    "phonics_rule_id": "phonics_vowel_long_ee_ea_e_y_001",
+    "word": "happy"
+  },
+  {
+    "_id": "word_tiny_001",
+    "difficulty": 2.8,
+    "meaning": "微小的",
+    "phonetic": "/ˈtaɪni/",
+    "phonics_rule_id": "phonics_vowel_long_ee_ea_e_y_001",
+    "word": "tiny"
+  },
+  {
+    "_id": "word_sunny_001",
+    "difficulty": 2.8,
+    "meaning": "阳光明媚的",
+    "phonetic": "/ˈsʌni/",
+    "phonics_rule_id": "phonics_vowel_long_ee_ea_e_y_001",
+    "word": "sunny"
+  },
+  {
+    "_id": "word_lazy_001",
+    "difficulty": 2.8,
+    "meaning": "懒惰的",
+    "phonetic": "/ˈleɪzi/",
+    "phonics_rule_id": "phonics_vowel_long_ee_ea_e_y_001",
+    "word": "lazy"
+  },
+  {
+    "_id": "word_bike_001",
+    "difficulty": 2.9,
+    "meaning": "自行车",
+    "phonetic": "/baɪk/",
+    "phonics_rule_id": "phonics_vowel_long_ie_igh_i_y_ye_001",
+    "word": "bike"
+  },
+  {
+    "_id": "word_hide_001",
+    "difficulty": 2.9,
+    "meaning": "躲藏",
+    "phonetic": "/haɪd/",
+    "phonics_rule_id": "phonics_vowel_long_ie_igh_i_y_ye_001",
+    "word": "hide"
+  },
+  {
+    "_id": "word_kite_001",
+    "difficulty": 2.9,
+    "meaning": "风筝",
+    "phonetic": "/kaɪt/",
+    "phonics_rule_id": "phonics_vowel_long_ie_igh_i_y_ye_001",
+    "word": "kite"
+  },
+  {
+    "_id": "word_like_001",
+    "difficulty": 2.9,
+    "meaning": "喜欢",
+    "phonetic": "/laɪk/",
+    "phonics_rule_id": "phonics_vowel_long_ie_igh_i_y_ye_001",
+    "word": "like"
+  },
+  {
+    "_id": "word_mine_001",
+    "difficulty": 2.9,
+    "meaning": "我的",
+    "phonetic": "/maɪn/",
+    "phonics_rule_id": "phonics_vowel_long_ie_igh_i_y_ye_001",
+    "word": "mine"
+  },
+  {
+    "_id": "word_high_001",
+    "difficulty": 2.9,
+    "meaning": "高的",
+    "phonetic": "/haɪ/",
+    "phonics_rule_id": "phonics_vowel_long_ie_igh_i_y_ye_001",
+    "word": "high"
+  },
+  {
+    "_id": "word_light_001",
+    "difficulty": 2.9,
+    "meaning": "光线",
+    "phonetic": "/laɪt/",
+    "phonics_rule_id": "phonics_vowel_long_ie_igh_i_y_ye_001",
+    "word": "light"
+  },
+  {
+    "_id": "word_night_001",
+    "difficulty": 2.9,
+    "meaning": "夜晚",
+    "phonetic": "/naɪt/",
+    "phonics_rule_id": "phonics_vowel_long_ie_igh_i_y_ye_001",
+    "word": "night"
+  },
+  {
+    "_id": "word_sight_001",
+    "difficulty": 2.9,
+    "meaning": "视力",
+    "phonetic": "/saɪt/",
+    "phonics_rule_id": "phonics_vowel_long_ie_igh_i_y_ye_001",
+    "word": "sight"
+  },
+  {
+    "_id": "word_tight_001",
+    "difficulty": 2.9,
+    "meaning": "紧的",
+    "phonetic": "/taɪt/",
+    "phonics_rule_id": "phonics_vowel_long_ie_igh_i_y_ye_001",
+    "word": "tight"
+  },
+  {
+    "_id": "word_find_001",
+    "difficulty": 2.9,
+    "meaning": "找到",
+    "phonetic": "/faɪnd/",
+    "phonics_rule_id": "phonics_vowel_long_ie_igh_i_y_ye_001",
+    "word": "find"
+  },
+  {
+    "_id": "word_kind_001",
+    "difficulty": 2.9,
+    "meaning": "友善的",
+    "phonetic": "/kaɪnd/",
+    "phonics_rule_id": "phonics_vowel_long_ie_igh_i_y_ye_001",
+    "word": "kind"
+  },
+  {
+    "_id": "word_mind_001",
+    "difficulty": 2.9,
+    "meaning": "思想",
+    "phonetic": "/maɪnd/",
+    "phonics_rule_id": "phonics_vowel_long_ie_igh_i_y_ye_001",
+    "word": "mind"
+  },
+  {
+    "_id": "word_wild_001",
+    "difficulty": 2.9,
+    "meaning": "野生的",
+    "phonetic": "/waɪld/",
+    "phonics_rule_id": "phonics_vowel_long_ie_igh_i_y_ye_001",
+    "word": "wild"
+  },
+  {
+    "_id": "word_child_001",
+    "difficulty": 2.9,
+    "meaning": "孩子",
+    "phonetic": "/tʃaɪld/",
+    "phonics_rule_id": "phonics_vowel_long_ie_igh_i_y_ye_001",
+    "word": "child"
+  },
+  {
+    "_id": "word_by_001",
+    "difficulty": 2.9,
+    "meaning": "靠近",
+    "phonetic": "/baɪ/",
+    "phonics_rule_id": "phonics_vowel_long_ie_igh_i_y_ye_001",
+    "word": "by"
+  },
+  {
+    "_id": "word_cry_001",
+    "difficulty": 2.9,
+    "meaning": "哭泣",
+    "phonetic": "/kraɪ/",
+    "phonics_rule_id": "phonics_vowel_long_ie_igh_i_y_ye_001",
+    "word": "cry"
+  },
+  {
+    "_id": "word_dry_001",
+    "difficulty": 2.9,
+    "meaning": "干燥的",
+    "phonetic": "/draɪ/",
+    "phonics_rule_id": "phonics_vowel_long_ie_igh_i_y_ye_001",
+    "word": "dry"
+  },
+  {
+    "_id": "word_fly_002",
+    "difficulty": 2.9,
+    "meaning": "飞",
+    "phonetic": "/flaɪ/",
+    "phonics_rule_id": "phonics_vowel_long_ie_igh_i_y_ye_001",
+    "word": "fly"
+  },
+  {
+    "_id": "word_my_001",
+    "difficulty": 2.9,
+    "meaning": "我的",
+    "phonetic": "/maɪ/",
+    "phonics_rule_id": "phonics_vowel_long_ie_igh_i_y_ye_001",
+    "word": "my"
+  },
+  {
+    "_id": "word_bone_001",
+    "difficulty": 3,
+    "meaning": "骨头",
+    "phonetic": "/boʊn/",
+    "phonics_rule_id": "phonics_vowel_long_oe_oa_o_ow_001",
+    "word": "bone"
+  },
+  {
+    "_id": "word_home_001",
+    "difficulty": 3,
+    "meaning": "家",
+    "phonetic": "/hoʊm/",
+    "phonics_rule_id": "phonics_vowel_long_oe_oa_o_ow_001",
+    "word": "home"
+  },
+  {
+    "_id": "word_nose_001",
+    "difficulty": 3,
+    "meaning": "鼻子",
+    "phonetic": "/noʊz/",
+    "phonics_rule_id": "phonics_vowel_long_oe_oa_o_ow_001",
+    "word": "nose"
+  },
+  {
+    "_id": "word_rope_001",
+    "difficulty": 3,
+    "meaning": "绳子",
+    "phonetic": "/roʊp/",
+    "phonics_rule_id": "phonics_vowel_long_oe_oa_o_ow_001",
+    "word": "rope"
+  },
+  {
+    "_id": "word_stone_001",
+    "difficulty": 3,
+    "meaning": "石头",
+    "phonetic": "/stoʊn/",
+    "phonics_rule_id": "phonics_vowel_long_oe_oa_o_ow_001",
+    "word": "stone"
+  },
+  {
+    "_id": "word_boat_001",
+    "difficulty": 3,
+    "meaning": "船",
+    "phonetic": "/boʊt/",
+    "phonics_rule_id": "phonics_vowel_long_oe_oa_o_ow_001",
+    "word": "boat"
+  },
+  {
+    "_id": "word_coat_001",
+    "difficulty": 3,
+    "meaning": "外套",
+    "phonetic": "/koʊt/",
+    "phonics_rule_id": "phonics_vowel_long_oe_oa_o_ow_001",
+    "word": "coat"
+  },
+  {
+    "_id": "word_goal_001",
+    "difficulty": 3,
+    "meaning": "目标",
+    "phonetic": "/ɡoʊl/",
+    "phonics_rule_id": "phonics_vowel_long_oe_oa_o_ow_001",
+    "word": "goal"
+  },
+  {
+    "_id": "word_road_001",
+    "difficulty": 3,
+    "meaning": "道路",
+    "phonetic": "/roʊd/",
+    "phonics_rule_id": "phonics_vowel_long_oe_oa_o_ow_001",
+    "word": "road"
+  },
+  {
+    "_id": "word_soap_001",
+    "difficulty": 3,
+    "meaning": "肥皂",
+    "phonetic": "/soʊp/",
+    "phonics_rule_id": "phonics_vowel_long_oe_oa_o_ow_001",
+    "word": "soap"
+  },
+  {
+    "_id": "word_go_001",
+    "difficulty": 3,
+    "meaning": "去",
+    "phonetic": "/ɡoʊ/",
+    "phonics_rule_id": "phonics_vowel_long_oe_oa_o_ow_001",
+    "word": "go"
+  },
+  {
+    "_id": "word_no_001",
+    "difficulty": 3,
+    "meaning": "不",
+    "phonetic": "/noʊ/",
+    "phonics_rule_id": "phonics_vowel_long_oe_oa_o_ow_001",
+    "word": "no"
+  },
+  {
+    "_id": "word_so_001",
+    "difficulty": 3,
+    "meaning": "所以",
+    "phonetic": "/soʊ/",
+    "phonics_rule_id": "phonics_vowel_long_oe_oa_o_ow_001",
+    "word": "so"
+  },
+  {
+    "_id": "word_both_001",
+    "difficulty": 3,
+    "meaning": "两者都",
+    "phonetic": "/boʊθ/",
+    "phonics_rule_id": "phonics_vowel_long_oe_oa_o_ow_001",
+    "word": "both"
+  },
+  {
+    "_id": "word_most_001",
+    "difficulty": 3,
+    "meaning": "大多数",
+    "phonetic": "/moʊst/",
+    "phonics_rule_id": "phonics_vowel_long_oe_oa_o_ow_001",
+    "word": "most"
+  },
+  {
+    "_id": "word_blow_002",
+    "difficulty": 3,
+    "meaning": "吹",
+    "phonetic": "/bloʊ/",
+    "phonics_rule_id": "phonics_vowel_long_oe_oa_o_ow_001",
+    "word": "blow"
+  },
+  {
+    "_id": "word_flow_002",
+    "difficulty": 3,
+    "meaning": "流动",
+    "phonetic": "/floʊ/",
+    "phonics_rule_id": "phonics_vowel_long_oe_oa_o_ow_001",
+    "word": "flow"
+  },
+  {
+    "_id": "word_grow_001",
+    "difficulty": 3,
+    "meaning": "生长",
+    "phonetic": "/ɡroʊ/",
+    "phonics_rule_id": "phonics_vowel_long_oe_oa_o_ow_001",
+    "word": "grow"
+  },
+  {
+    "_id": "word_show_001",
+    "difficulty": 3,
+    "meaning": "展示",
+    "phonetic": "/ʃoʊ/",
+    "phonics_rule_id": "phonics_vowel_long_oe_oa_o_ow_001",
+    "word": "show"
+  },
+  {
+    "_id": "word_snow_002",
+    "difficulty": 3,
+    "meaning": "雪",
+    "phonetic": "/snoʊ/",
+    "phonics_rule_id": "phonics_vowel_long_oe_oa_o_ow_001",
+    "word": "snow"
+  },
+  {
+    "_id": "word_flute_001",
+    "difficulty": 3.1,
+    "meaning": "长笛",
+    "phonetic": "/fluːt/",
+    "phonics_rule_id": "phonics_vowel_long_ue_ew_ui_001",
+    "word": "flute"
+  },
+  {
+    "_id": "word_rule_001",
+    "difficulty": 3.1,
+    "meaning": "规则",
+    "phonetic": "/ruːl/",
+    "phonics_rule_id": "phonics_vowel_long_ue_ew_ui_001",
+    "word": "rule"
+  },
+  {
+    "_id": "word_tune_001",
+    "difficulty": 3.1,
+    "meaning": "曲调",
+    "phonetic": "/tjuːn/",
+    "phonics_rule_id": "phonics_vowel_long_ue_ew_ui_001",
+    "word": "tune"
+  },
+  {
+    "_id": "word_true_001",
+    "difficulty": 3.1,
+    "meaning": "真实的",
+    "phonetic": "/truː/",
+    "phonics_rule_id": "phonics_vowel_long_ue_ew_ui_001",
+    "word": "true"
+  },
+  {
+    "_id": "word_grew_001",
+    "difficulty": 3.1,
+    "meaning": "生长，过去式",
+    "phonetic": "/ɡruː/",
+    "phonics_rule_id": "phonics_vowel_long_ue_ew_ui_001",
+    "word": "grew"
+  },
+  {
+    "_id": "word_chew_001",
+    "difficulty": 3.1,
+    "meaning": "嚼",
+    "phonetic": "/tʃuː/",
+    "phonics_rule_id": "phonics_vowel_long_ue_ew_ui_001",
+    "word": "chew"
+  },
+  {
+    "_id": "word_fruit_001",
+    "difficulty": 3.1,
+    "meaning": "水果",
+    "phonetic": "/fruːt/",
+    "phonics_rule_id": "phonics_vowel_long_ue_ew_ui_001",
+    "word": "fruit"
+  },
+  {
+    "_id": "word_juice_001",
+    "difficulty": 3.1,
+    "meaning": "果汁",
+    "phonetic": "/dʒuːs/",
+    "phonics_rule_id": "phonics_vowel_long_ue_ew_ui_001",
+    "word": "juice"
+  },
+  {
+    "_id": "word_food_001",
+    "difficulty": 3.1,
+    "meaning": "食物",
+    "phonetic": "/fuːd/",
+    "phonics_rule_id": "phonics_vowel_long_ue_ew_ui_001",
+    "word": "food"
+  },
+  {
+    "_id": "word_moon_001",
+    "difficulty": 3.1,
+    "meaning": "月亮",
+    "phonetic": "/muːn/",
+    "phonics_rule_id": "phonics_vowel_long_ue_ew_ui_001",
+    "word": "moon"
+  },
+  {
+    "_id": "word_pool_001",
+    "difficulty": 3.1,
+    "meaning": "游泳池",
+    "phonetic": "/puːl/",
+    "phonics_rule_id": "phonics_vowel_long_ue_ew_ui_001",
+    "word": "pool"
+  },
+  {
+    "_id": "word_book_001",
+    "difficulty": 3.1,
+    "meaning": "书",
+    "phonetic": "/bʊk/",
+    "phonics_rule_id": "phonics_vowel_short_oo_ou_u_001",
+    "word": "book"
+  },
+  {
+    "_id": "word_cook_001",
+    "difficulty": 3.1,
+    "meaning": "烹饪",
+    "phonetic": "/kʊk/",
+    "phonics_rule_id": "phonics_vowel_short_oo_ou_u_001",
+    "word": "cook"
+  },
+  {
+    "_id": "word_foot_001",
+    "difficulty": 3.1,
+    "meaning": "脚",
+    "phonetic": "/fʊt/",
+    "phonics_rule_id": "phonics_vowel_short_oo_ou_u_001",
+    "word": "foot"
+  },
+  {
+    "_id": "word_good_001",
+    "difficulty": 3.1,
+    "meaning": "好的",
+    "phonetic": "/ɡʊd/",
+    "phonics_rule_id": "phonics_vowel_short_oo_ou_u_001",
+    "word": "good"
+  },
+  {
+    "_id": "word_look_001",
+    "difficulty": 3.1,
+    "meaning": "看",
+    "phonetic": "/lʊk/",
+    "phonics_rule_id": "phonics_vowel_short_oo_ou_u_001",
+    "word": "look"
+  },
+  {
+    "_id": "word_could_001",
+    "difficulty": 3.1,
+    "meaning": "能",
+    "phonetic": "/kʊd/",
+    "phonics_rule_id": "phonics_vowel_short_oo_ou_u_001",
+    "word": "could"
+  },
+  {
+    "_id": "word_would_001",
+    "difficulty": 3.1,
+    "meaning": "会",
+    "phonetic": "/wʊd/",
+    "phonics_rule_id": "phonics_vowel_short_oo_ou_u_001",
+    "word": "would"
+  },
+  {
+    "_id": "word_should_001",
+    "difficulty": 3.1,
+    "meaning": "应当",
+    "phonetic": "/ʃʊd/",
+    "phonics_rule_id": "phonics_vowel_short_oo_ou_u_001",
+    "word": "should"
+  },
+  {
+    "_id": "word_push_001",
+    "difficulty": 3.1,
+    "meaning": "推",
+    "phonetic": "/pʊʃ/",
+    "phonics_rule_id": "phonics_vowel_short_oo_ou_u_001",
+    "word": "push"
+  },
+  {
+    "_id": "word_pull_001",
+    "difficulty": 3.1,
+    "meaning": "拉",
+    "phonetic": "/pʊl/",
+    "phonics_rule_id": "phonics_vowel_short_oo_ou_u_001",
+    "word": "pull"
+  },
+  {
+    "_id": "word_put_001",
+    "difficulty": 3.1,
+    "meaning": "放",
+    "phonetic": "/pʊt/",
+    "phonics_rule_id": "phonics_vowel_short_oo_ou_u_001",
+    "word": "put"
+  },
+  {
+    "_id": "word_full_001",
+    "difficulty": 3.1,
+    "meaning": "满的",
+    "phonetic": "/fʊl/",
+    "phonics_rule_id": "phonics_vowel_short_oo_ou_u_001",
+    "word": "full"
+  },
+  {
+    "_id": "word_blue_002",
+    "difficulty": 3.1,
+    "meaning": "蓝色的",
+    "phonetic": "/bluː/",
+    "phonics_rule_id": "phonics_vowel_long_ue_ew_ui_001",
+    "word": "blue"
+  },
+  {
+    "_id": "word_claw_001",
+    "difficulty": 3.2,
+    "meaning": "爪子",
+    "phonetic": "/klɔː/",
+    "phonics_rule_id": "phonics_vowel_team_aw_al_001",
+    "word": "claw"
+  },
+  {
+    "_id": "word_draw_001",
+    "difficulty": 3.2,
+    "meaning": "画",
+    "phonetic": "/drɔː/",
+    "phonics_rule_id": "phonics_vowel_team_aw_al_001",
+    "word": "draw"
+  },
+  {
+    "_id": "word_hawk_001",
+    "difficulty": 3.2,
+    "meaning": "鹰",
+    "phonetic": "/hɔːk/",
+    "phonics_rule_id": "phonics_vowel_team_aw_al_001",
+    "word": "hawk"
+  },
+  {
+    "_id": "word_law_001",
+    "difficulty": 3.2,
+    "meaning": "法律",
+    "phonetic": "/lɔː/",
+    "phonics_rule_id": "phonics_vowel_team_aw_al_001",
+    "word": "law"
+  },
+  {
+    "_id": "word_saw_001",
+    "difficulty": 3.2,
+    "meaning": "看见，过去式",
+    "phonetic": "/sɔː/",
+    "phonics_rule_id": "phonics_vowel_team_aw_al_001",
+    "word": "saw"
+  },
+  {
+    "_id": "word_ball_003",
+    "difficulty": 3.2,
+    "meaning": "球",
+    "phonetic": "/bɔːl/",
+    "phonics_rule_id": "phonics_vowel_team_aw_al_001",
+    "word": "ball"
+  },
+  {
+    "_id": "word_call_001",
+    "difficulty": 3.2,
+    "meaning": "打电话",
+    "phonetic": "/kɔːl/",
+    "phonics_rule_id": "phonics_vowel_team_aw_al_001",
+    "word": "call"
+  },
+  {
+    "_id": "word_fall_001",
+    "difficulty": 3.2,
+    "meaning": "落下",
+    "phonetic": "/fɔːl/",
+    "phonics_rule_id": "phonics_vowel_team_aw_al_001",
+    "word": "fall"
+  },
+  {
+    "_id": "word_tall_001",
+    "difficulty": 3.2,
+    "meaning": "高的",
+    "phonetic": "/tɔːl/",
+    "phonics_rule_id": "phonics_vowel_team_aw_al_001",
+    "word": "tall"
+  },
+  {
+    "_id": "word_walk_001",
+    "difficulty": 3.2,
+    "meaning": "走路",
+    "phonetic": "/wɔːk/",
+    "phonics_rule_id": "phonics_vowel_team_aw_al_001",
+    "word": "walk"
+  },
+  {
+    "_id": "word_haul_001",
+    "difficulty": 3.2,
+    "meaning": "拖运",
+    "phonetic": "/hɔːl/",
+    "phonics_rule_id": "phonics_vowel_team_aw_al_001",
+    "word": "haul"
+  },
+  {
+    "_id": "word_launch_001",
+    "difficulty": 3.2,
+    "meaning": "发射",
+    "phonetic": "/lɔːntʃ/",
+    "phonics_rule_id": "phonics_vowel_team_aw_al_001",
+    "word": "launch"
+  },
+  {
+    "_id": "word_pause_001",
+    "difficulty": 3.2,
+    "meaning": "暂停",
+    "phonetic": "/pɔːz/",
+    "phonics_rule_id": "phonics_vowel_team_aw_al_001",
+    "word": "pause"
+  },
+  {
+    "_id": "word_sauce_001",
+    "difficulty": 3.2,
+    "meaning": "酱料",
+    "phonetic": "/sɔːs/",
+    "phonics_rule_id": "phonics_vowel_team_aw_al_001",
+    "word": "sauce"
+  },
+  {
+    "_id": "word_fault_001",
+    "difficulty": 3.2,
+    "meaning": "错误",
+    "phonetic": "/fɔːlt/",
+    "phonics_rule_id": "phonics_vowel_team_aw_al_001",
+    "word": "fault"
+  },
+  {
+    "_id": "word_bark_001",
+    "difficulty": 3.2,
+    "meaning": "吠叫",
+    "phonetic": "/bɑːrk/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_ar_are_001",
+    "word": "bark"
+  },
+  {
+    "_id": "word_dark_001",
+    "difficulty": 3.2,
+    "meaning": "黑暗的",
+    "phonetic": "/dɑːrk/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_ar_are_001",
+    "word": "dark"
+  },
+  {
+    "_id": "word_farm_001",
+    "difficulty": 3.2,
+    "meaning": "农场",
+    "phonetic": "/fɑːrm/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_ar_are_001",
+    "word": "farm"
+  },
+  {
+    "_id": "word_hard_001",
+    "difficulty": 3.2,
+    "meaning": "困难的",
+    "phonetic": "/hɑːrd/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_ar_are_001",
+    "word": "hard"
+  },
+  {
+    "_id": "word_park_001",
+    "difficulty": 3.2,
+    "meaning": "公园",
+    "phonetic": "/pɑːrk/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_ar_are_001",
+    "word": "park"
+  },
+  {
+    "_id": "word_are_001",
+    "difficulty": 3.2,
+    "meaning": "是",
+    "phonetic": "/ɑːr/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_ar_are_001",
+    "word": "are"
+  },
+  {
+    "_id": "word_corn_001",
+    "difficulty": 3.3,
+    "meaning": "玉米",
+    "phonetic": "/kɔːrn/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_or_001",
+    "word": "corn"
+  },
+  {
+    "_id": "word_fork_001",
+    "difficulty": 3.3,
+    "meaning": "叉子",
+    "phonetic": "/fɔːrk/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_or_001",
+    "word": "fork"
+  },
+  {
+    "_id": "word_horn_001",
+    "difficulty": 3.3,
+    "meaning": "喇叭",
+    "phonetic": "/hɔːrn/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_or_001",
+    "word": "horn"
+  },
+  {
+    "_id": "word_port_001",
+    "difficulty": 3.3,
+    "meaning": "港口",
+    "phonetic": "/pɔːrt/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_or_001",
+    "word": "port"
+  },
+  {
+    "_id": "word_sort_001",
+    "difficulty": 3.3,
+    "meaning": "分类",
+    "phonetic": "/sɔːrt/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_or_001",
+    "word": "sort"
+  },
+  {
+    "_id": "word_her_001",
+    "difficulty": 3.3,
+    "meaning": "她的",
+    "phonetic": "/hɜːr/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_er_ir_ur_or_ear_001",
+    "word": "her"
+  },
+  {
+    "_id": "word_term_001",
+    "difficulty": 3.3,
+    "meaning": "学期",
+    "phonetic": "/tɜːrm/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_er_ir_ur_or_ear_001",
+    "word": "term"
+  },
+  {
+    "_id": "word_verb_001",
+    "difficulty": 3.3,
+    "meaning": "动词",
+    "phonetic": "/vɜːrb/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_er_ir_ur_or_ear_001",
+    "word": "verb"
+  },
+  {
+    "_id": "word_serve_001",
+    "difficulty": 3.3,
+    "meaning": "服务",
+    "phonetic": "/sɜːrv/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_er_ir_ur_or_ear_001",
+    "word": "serve"
+  },
+  {
+    "_id": "word_herd_001",
+    "difficulty": 3.3,
+    "meaning": "群",
+    "phonetic": "/hɜːrd/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_er_ir_ur_or_ear_001",
+    "word": "herd"
+  },
+  {
+    "_id": "word_bird_001",
+    "difficulty": 3.3,
+    "meaning": "鸟",
+    "phonetic": "/bɜːrd/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_er_ir_ur_or_ear_001",
+    "word": "bird"
+  },
+  {
+    "_id": "word_dirt_001",
+    "difficulty": 3.3,
+    "meaning": "泥土",
+    "phonetic": "/dɜːrt/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_er_ir_ur_or_ear_001",
+    "word": "dirt"
+  },
+  {
+    "_id": "word_girl_001",
+    "difficulty": 3.3,
+    "meaning": "女孩",
+    "phonetic": "/ɡɜːrl/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_er_ir_ur_or_ear_001",
+    "word": "girl"
+  },
+  {
+    "_id": "word_shirt_001",
+    "difficulty": 3.3,
+    "meaning": "衬衫",
+    "phonetic": "/ʃɜːrt/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_er_ir_ur_or_ear_001",
+    "word": "shirt"
+  },
+  {
+    "_id": "word_first_001",
+    "difficulty": 3.3,
+    "meaning": "第一",
+    "phonetic": "/fɜːrst/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_er_ir_ur_or_ear_001",
+    "word": "first"
+  },
+  {
+    "_id": "word_burn_001",
+    "difficulty": 3.3,
+    "meaning": "燃烧",
+    "phonetic": "/bɜːrn/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_er_ir_ur_or_ear_001",
+    "word": "burn"
+  },
+  {
+    "_id": "word_hurt_001",
+    "difficulty": 3.3,
+    "meaning": "受伤",
+    "phonetic": "/hɜːrt/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_er_ir_ur_or_ear_001",
+    "word": "hurt"
+  },
+  {
+    "_id": "word_turn_001",
+    "difficulty": 3.3,
+    "meaning": "转动",
+    "phonetic": "/tɜːrn/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_er_ir_ur_or_ear_001",
+    "word": "turn"
+  },
+  {
+    "_id": "word_surf_001",
+    "difficulty": 3.3,
+    "meaning": "冲浪",
+    "phonetic": "/sɜːrf/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_er_ir_ur_or_ear_001",
+    "word": "surf"
+  },
+  {
+    "_id": "word_nurse_001",
+    "difficulty": 3.3,
+    "meaning": "护士",
+    "phonetic": "/nɜːrs/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_er_ir_ur_or_ear_001",
+    "word": "nurse"
+  },
+  {
+    "_id": "word_learn_001",
+    "difficulty": 3.3,
+    "meaning": "学习",
+    "phonetic": "/lɜːrn/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_er_ir_ur_or_ear_001",
+    "word": "learn"
+  },
+  {
+    "_id": "word_word_001",
+    "difficulty": 3.3,
+    "meaning": "单词",
+    "phonetic": "/wɜːrd/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_er_ir_ur_or_ear_001",
+    "word": "word"
+  },
+  {
+    "_id": "word_work_001",
+    "difficulty": 3.3,
+    "meaning": "工作",
+    "phonetic": "/wɜːrk/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_er_ir_ur_or_ear_001",
+    "word": "work"
+  },
+  {
+    "_id": "word_world_001",
+    "difficulty": 3.3,
+    "meaning": "世界",
+    "phonetic": "/wɜːrld/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_er_ir_ur_or_ear_001",
+    "word": "world"
+  },
+  {
+    "_id": "word_earth_001",
+    "difficulty": 3.3,
+    "meaning": "地球",
+    "phonetic": "/ɜːrθ/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_er_ir_ur_or_ear_001",
+    "word": "earth"
+  },
+  {
+    "_id": "word_air_001",
+    "difficulty": 3.4,
+    "meaning": "空气",
+    "phonetic": "/ɛər/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_air_ear_ere_eir_001",
+    "word": "air"
+  },
+  {
+    "_id": "word_chair_001",
+    "difficulty": 3.4,
+    "meaning": "椅子",
+    "phonetic": "/tʃɛər/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_air_ear_ere_eir_001",
+    "word": "chair"
+  },
+  {
+    "_id": "word_fair_001",
+    "difficulty": 3.4,
+    "meaning": "公平的，集市",
+    "phonetic": "/fɛər/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_air_ear_ere_eir_001",
+    "word": "fair"
+  },
+  {
+    "_id": "word_pair_001",
+    "difficulty": 3.4,
+    "meaning": "一对",
+    "phonetic": "/pɛər/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_air_ear_ere_eir_001",
+    "word": "pair"
+  },
+  {
+    "_id": "word_their_001",
+    "difficulty": 3.4,
+    "meaning": "他们的",
+    "phonetic": "/ðɛər/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_air_ear_ere_eir_001",
+    "word": "their"
+  },
+  {
+    "_id": "word_where_001",
+    "difficulty": 3.4,
+    "meaning": "哪里",
+    "phonetic": "/wɛər/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_air_ear_ere_eir_001",
+    "word": "where"
+  },
+  {
+    "_id": "word_bear_001",
+    "difficulty": 3.4,
+    "meaning": "熊",
+    "phonetic": "/bɛər/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_air_ear_ere_eir_001",
+    "word": "bear"
+  },
+  {
+    "_id": "word_wear_001",
+    "difficulty": 3.4,
+    "meaning": "穿",
+    "phonetic": "/wɛər/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_air_ear_ere_eir_001",
+    "word": "wear"
+  },
+  {
+    "_id": "word_ear_001",
+    "difficulty": 3.4,
+    "meaning": "耳朵",
+    "phonetic": "/ɪər/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_ear_eer_ere_001",
+    "word": "ear"
+  },
+  {
+    "_id": "word_dear_001",
+    "difficulty": 3.4,
+    "meaning": "亲爱的",
+    "phonetic": "/dɪər/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_ear_eer_ere_001",
+    "word": "dear"
+  },
+  {
+    "_id": "word_hear_001",
+    "difficulty": 3.4,
+    "meaning": "听见",
+    "phonetic": "/hɪər/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_ear_eer_ere_001",
+    "word": "hear"
+  },
+  {
+    "_id": "word_near_001",
+    "difficulty": 3.4,
+    "meaning": "靠近",
+    "phonetic": "/nɪər/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_ear_eer_ere_001",
+    "word": "near"
+  },
+  {
+    "_id": "word_cheer_001",
+    "difficulty": 3.4,
+    "meaning": "欢呼",
+    "phonetic": "/tʃɪər/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_ear_eer_ere_001",
+    "word": "cheer"
+  },
+  {
+    "_id": "word_peer_001",
+    "difficulty": 3.4,
+    "meaning": "同龄人",
+    "phonetic": "/pɪər/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_ear_eer_ere_001",
+    "word": "peer"
+  },
+  {
+    "_id": "word_here_001",
+    "difficulty": 3.4,
+    "meaning": "这里",
+    "phonetic": "/hɪər/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_ear_eer_ere_001",
+    "word": "here"
+  },
+  {
+    "_id": "word_cure_001",
+    "difficulty": 3.4,
+    "meaning": "治愈",
+    "phonetic": "/kjʊər/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_ure_001",
+    "word": "cure"
+  },
+  {
+    "_id": "word_pure_001",
+    "difficulty": 3.4,
+    "meaning": "纯净的",
+    "phonetic": "/pjʊər/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_ure_001",
+    "word": "pure"
+  },
+  {
+    "_id": "word_sure_001",
+    "difficulty": 3.4,
+    "meaning": "确定的",
+    "phonetic": "/ʃʊər/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_ure_001",
+    "word": "sure"
+  },
+  {
+    "_id": "word_secure_001",
+    "difficulty": 3.4,
+    "meaning": "安全的",
+    "phonetic": "/sɪˈkjʊər/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_ure_001",
+    "word": "secure"
+  },
+  {
+    "_id": "word_lure_001",
+    "difficulty": 3.4,
+    "meaning": "诱惑",
+    "phonetic": "/lʊər/",
+    "phonics_rule_id": "phonics_vowel_rcontrolled_ure_001",
+    "word": "lure"
+  },
+  {
+    "_id": "word_cow_001",
+    "difficulty": 3.5,
+    "meaning": "奶牛",
+    "phonetic": "/kaʊ/",
+    "phonics_rule_id": "phonics_vowel_diphthong_ow_ou_001",
+    "word": "cow"
+  },
+  {
+    "_id": "word_how_001",
+    "difficulty": 3.5,
+    "meaning": "如何",
+    "phonetic": "/haʊ/",
+    "phonics_rule_id": "phonics_vowel_diphthong_ow_ou_001",
+    "word": "how"
+  },
+  {
+    "_id": "word_now_001",
+    "difficulty": 3.5,
+    "meaning": "现在",
+    "phonetic": "/naʊ/",
+    "phonics_rule_id": "phonics_vowel_diphthong_ow_ou_001",
+    "word": "now"
+  },
+  {
+    "_id": "word_down_001",
+    "difficulty": 3.5,
+    "meaning": "向下",
+    "phonetic": "/daʊn/",
+    "phonics_rule_id": "phonics_vowel_diphthong_ow_ou_001",
+    "word": "down"
+  },
+  {
+    "_id": "word_town_001",
+    "difficulty": 3.5,
+    "meaning": "城镇",
+    "phonetic": "/taʊn/",
+    "phonics_rule_id": "phonics_vowel_diphthong_ow_ou_001",
+    "word": "town"
+  },
+  {
+    "_id": "word_out_001",
+    "difficulty": 3.5,
+    "meaning": "出去",
+    "phonetic": "/aʊt/",
+    "phonics_rule_id": "phonics_vowel_diphthong_ow_ou_001",
+    "word": "out"
+  },
+  {
+    "_id": "word_house_001",
+    "difficulty": 3.5,
+    "meaning": "房子",
+    "phonetic": "/haʊs/",
+    "phonics_rule_id": "phonics_vowel_diphthong_ow_ou_001",
+    "word": "house"
+  },
+  {
+    "_id": "word_mouse_001",
+    "difficulty": 3.5,
+    "meaning": "老鼠",
+    "phonetic": "/maʊs/",
+    "phonics_rule_id": "phonics_vowel_diphthong_ow_ou_001",
+    "word": "mouse"
+  },
+  {
+    "_id": "word_loud_001",
+    "difficulty": 3.5,
+    "meaning": "响亮的",
+    "phonetic": "/laʊd/",
+    "phonics_rule_id": "phonics_vowel_diphthong_ow_ou_001",
+    "word": "loud"
+  },
+  {
+    "_id": "word_cloud_002",
+    "difficulty": 3.5,
+    "meaning": "云",
+    "phonetic": "/klaʊd/",
+    "phonics_rule_id": "phonics_vowel_diphthong_ow_ou_001",
+    "word": "cloud"
+  },
+  {
+    "_id": "word_oil_001",
+    "difficulty": 3.5,
+    "meaning": "油",
+    "phonetic": "/ɔɪl/",
+    "phonics_rule_id": "phonics_vowel_diphthong_oi_oy_001",
+    "word": "oil"
+  },
+  {
+    "_id": "word_coin_001",
+    "difficulty": 3.5,
+    "meaning": "硬币",
+    "phonetic": "/kɔɪn/",
+    "phonics_rule_id": "phonics_vowel_diphthong_oi_oy_001",
+    "word": "coin"
+  },
+  {
+    "_id": "word_soil_001",
+    "difficulty": 3.5,
+    "meaning": "土壤",
+    "phonetic": "/sɔɪl/",
+    "phonics_rule_id": "phonics_vowel_diphthong_oi_oy_001",
+    "word": "soil"
+  },
+  {
+    "_id": "word_point_001",
+    "difficulty": 3.5,
+    "meaning": "点",
+    "phonetic": "/pɔɪnt/",
+    "phonics_rule_id": "phonics_vowel_diphthong_oi_oy_001",
+    "word": "point"
+  },
+  {
+    "_id": "word_voice_001",
+    "difficulty": 3.5,
+    "meaning": "声音",
+    "phonetic": "/vɔɪs/",
+    "phonics_rule_id": "phonics_vowel_diphthong_oi_oy_001",
+    "word": "voice"
+  },
+  {
+    "_id": "word_boy_001",
+    "difficulty": 3.5,
+    "meaning": "男孩",
+    "phonetic": "/bɔɪ/",
+    "phonics_rule_id": "phonics_vowel_diphthong_oi_oy_001",
+    "word": "boy"
+  },
+  {
+    "_id": "word_toy_001",
+    "difficulty": 3.5,
+    "meaning": "玩具",
+    "phonetic": "/tɔɪ/",
+    "phonics_rule_id": "phonics_vowel_diphthong_oi_oy_001",
+    "word": "toy"
+  },
+  {
+    "_id": "word_joy_001",
+    "difficulty": 3.5,
+    "meaning": "欢乐",
+    "phonetic": "/dʒɔɪ/",
+    "phonics_rule_id": "phonics_vowel_diphthong_oi_oy_001",
+    "word": "joy"
+  },
+  {
+    "_id": "word_royal_001",
+    "difficulty": 3.5,
+    "meaning": "皇家的",
+    "phonetic": "/ˈrɔɪəl/",
+    "phonics_rule_id": "phonics_vowel_diphthong_oi_oy_001",
+    "word": "royal"
+  },
+  {
+    "_id": "word_enjoy_001",
+    "difficulty": 3.5,
+    "meaning": "享受",
+    "phonetic": "/ɪnˈdʒɔɪ/",
+    "phonics_rule_id": "phonics_vowel_diphthong_oi_oy_001",
+    "word": "enjoy"
+  },
+  {
+    "_id": "word_about_001",
+    "difficulty": 3.6,
+    "meaning": "关于",
+    "phonetic": "/əˈbaʊt/",
+    "phonics_rule_id": "phonics_vowel_schwa_001",
+    "word": "about"
+  },
+  {
+    "_id": "word_along_001",
+    "difficulty": 3.6,
+    "meaning": "沿着",
+    "phonetic": "/əˈlɔːŋ/",
+    "phonics_rule_id": "phonics_vowel_schwa_001",
+    "word": "along"
+  },
+  {
+    "_id": "word_again_001",
+    "difficulty": 3.6,
+    "meaning": "再次",
+    "phonetic": "/əˈɡen/",
+    "phonics_rule_id": "phonics_vowel_schwa_001",
+    "word": "again"
+  },
+  {
+    "_id": "word_away_001",
+    "difficulty": 3.6,
+    "meaning": "离开",
+    "phonetic": "/əˈweɪ/",
+    "phonics_rule_id": "phonics_vowel_schwa_001",
+    "word": "away"
+  },
+  {
+    "_id": "word_around_001",
+    "difficulty": 3.6,
+    "meaning": "周围",
+    "phonetic": "/əˈraʊnd/",
+    "phonics_rule_id": "phonics_vowel_schwa_001",
+    "word": "around"
+  },
+  {
+    "_id": "word_taken_001",
+    "difficulty": 3.6,
+    "meaning": "拿走的",
+    "phonetic": "/ˈteɪkən/",
+    "phonics_rule_id": "phonics_vowel_schwa_001",
+    "word": "taken"
+  },
+  {
+    "_id": "word_open_001",
+    "difficulty": 3.6,
+    "meaning": "打开",
+    "phonetic": "/ˈoʊpən/",
+    "phonics_rule_id": "phonics_vowel_schwa_001",
+    "word": "open"
+  },
+  {
+    "_id": "word_broken_001",
+    "difficulty": 3.6,
+    "meaning": "破碎的",
+    "phonetic": "/ˈbroʊkən/",
+    "phonics_rule_id": "phonics_vowel_schwa_001",
+    "word": "broken"
+  },
+  {
+    "_id": "word_happen_001",
+    "difficulty": 3.6,
+    "meaning": "发生",
+    "phonetic": "/ˈhæpən/",
+    "phonics_rule_id": "phonics_vowel_schwa_001",
+    "word": "happen"
+  },
+  {
+    "_id": "word_chicken_001",
+    "difficulty": 3.6,
+    "meaning": "鸡",
+    "phonetic": "/ˈtʃɪkən/",
+    "phonics_rule_id": "phonics_vowel_schwa_001",
+    "word": "chicken"
+  },
+  {
+    "_id": "word_pencil_001",
+    "difficulty": 3.6,
+    "meaning": "铅笔",
+    "phonetic": "/ˈpensəl/",
+    "phonics_rule_id": "phonics_vowel_schwa_001",
+    "word": "pencil"
+  },
+  {
+    "_id": "word_fossil_001",
+    "difficulty": 3.6,
+    "meaning": "化石",
+    "phonetic": "/ˈfɒsəl/",
+    "phonics_rule_id": "phonics_vowel_schwa_001",
+    "word": "fossil"
+  },
+  {
+    "_id": "word_April_001",
+    "difficulty": 3.6,
+    "meaning": "四月",
+    "phonetic": "/ˈeɪprəl/",
+    "phonics_rule_id": "phonics_vowel_schwa_001",
+    "word": "April"
+  },
+  {
+    "_id": "word_evil_001",
+    "difficulty": 3.6,
+    "meaning": "邪恶的",
+    "phonetic": "/ˈiːvəl/",
+    "phonics_rule_id": "phonics_vowel_schwa_001",
+    "word": "evil"
+  },
+  {
+    "_id": "word_rabbit_001",
+    "difficulty": 3.6,
+    "meaning": "兔子",
+    "phonetic": "/ˈræbət/",
+    "phonics_rule_id": "phonics_vowel_schwa_001",
+    "word": "rabbit"
+  },
+  {
+    "_id": "word_memory_001",
+    "difficulty": 3.6,
+    "meaning": "记忆",
+    "phonetic": "/ˈmeməri/",
+    "phonics_rule_id": "phonics_vowel_schwa_001",
+    "word": "memory"
+  },
+  {
+    "_id": "word_history_001",
+    "difficulty": 3.6,
+    "meaning": "历史",
+    "phonetic": "/ˈhɪstəri/",
+    "phonics_rule_id": "phonics_vowel_schwa_001",
+    "word": "history"
+  },
+  {
+    "_id": "word_factory_001",
+    "difficulty": 3.6,
+    "meaning": "工厂",
+    "phonetic": "/ˈfæktəri/",
+    "phonics_rule_id": "phonics_vowel_schwa_001",
+    "word": "factory"
+  },
+  {
+    "_id": "word_melody_001",
+    "difficulty": 3.6,
+    "meaning": "旋律",
+    "phonetic": "/ˈmelədi/",
+    "phonics_rule_id": "phonics_vowel_schwa_001",
+    "word": "melody"
+  },
+  {
+    "_id": "word_doctor_001",
+    "difficulty": 3.6,
+    "meaning": "医生",
+    "phonetic": "/ˈdɒktər/",
+    "phonics_rule_id": "phonics_vowel_schwa_001",
+    "word": "doctor"
+  },
+  {
+    "_id": "word_circus_001",
+    "difficulty": 3.6,
+    "meaning": "马戏团",
+    "phonetic": "/ˈsɜːrkəs/",
+    "phonics_rule_id": "phonics_vowel_schwa_001",
+    "word": "circus"
+  },
+  {
+    "_id": "word_campus_001",
+    "difficulty": 3.6,
+    "meaning": "校园",
+    "phonetic": "/ˈkæmpəs/",
+    "phonics_rule_id": "phonics_vowel_schwa_001",
+    "word": "campus"
+  },
+  {
+    "_id": "word_lotus_001",
+    "difficulty": 3.6,
+    "meaning": "莲花",
+    "phonetic": "/ˈloʊtəs/",
+    "phonics_rule_id": "phonics_vowel_schwa_001",
+    "word": "lotus"
+  },
+  {
+    "_id": "word_cactus_001",
+    "difficulty": 3.6,
+    "meaning": "仙人掌",
+    "phonetic": "/ˈkæktəs/",
+    "phonics_rule_id": "phonics_vowel_schwa_001",
+    "word": "cactus"
+  },
+  {
+    "_id": "word_status_001",
+    "difficulty": 3.6,
+    "meaning": "状态",
+    "phonetic": "/ˈsteɪtəs/",
+    "phonics_rule_id": "phonics_vowel_schwa_001",
+    "word": "status"
+  },
+  {
+    "_id": "word_knee_001",
+    "difficulty": 3.7,
+    "meaning": "膝盖",
+    "phonetic": "/niː/",
+    "phonics_rule_id": "phonics_consonant_silent_kn_001",
+    "word": "knee"
+  },
+  {
+    "_id": "word_knife_001",
+    "difficulty": 3.7,
+    "meaning": "刀",
+    "phonetic": "/naɪf/",
+    "phonics_rule_id": "phonics_consonant_silent_kn_001",
+    "word": "knife"
+  },
+  {
+    "_id": "word_knock_001",
+    "difficulty": 3.7,
+    "meaning": "敲",
+    "phonetic": "/nɒk/",
+    "phonics_rule_id": "phonics_consonant_silent_kn_001",
+    "word": "knock"
+  },
+  {
+    "_id": "word_knit_001",
+    "difficulty": 3.7,
+    "meaning": "编织",
+    "phonetic": "/nɪt/",
+    "phonics_rule_id": "phonics_consonant_silent_kn_001",
+    "word": "knit"
+  },
+  {
+    "_id": "word_know_001",
+    "difficulty": 3.7,
+    "meaning": "知道",
+    "phonetic": "/noʊ/",
+    "phonics_rule_id": "phonics_consonant_silent_kn_001",
+    "word": "know"
+  },
+  {
+    "_id": "word_knot_001",
+    "difficulty": 3.7,
+    "meaning": "结",
+    "phonetic": "/nɒt/",
+    "phonics_rule_id": "phonics_consonant_silent_kn_001",
+    "word": "knot"
+  },
+  {
+    "_id": "word_knight_001",
+    "difficulty": 3.7,
+    "meaning": "骑士",
+    "phonetic": "/naɪt/",
+    "phonics_rule_id": "phonics_consonant_silent_kn_001",
+    "word": "knight"
+  },
+  {
+    "_id": "word_knob_001",
+    "difficulty": 3.7,
+    "meaning": "把手",
+    "phonetic": "/nɒb/",
+    "phonics_rule_id": "phonics_consonant_silent_kn_001",
+    "word": "knob"
+  },
+  {
+    "_id": "word_gnome_001",
+    "difficulty": 3.7,
+    "meaning": "地精",
+    "phonetic": "/noʊm/",
+    "phonics_rule_id": "phonics_consonant_silent_gn_001",
+    "word": "gnome"
+  },
+  {
+    "_id": "word_gnat_001",
+    "difficulty": 3.7,
+    "meaning": "蚊子",
+    "phonetic": "/næt/",
+    "phonics_rule_id": "phonics_consonant_silent_gn_001",
+    "word": "gnat"
+  },
+  {
+    "_id": "word_gnaw_001",
+    "difficulty": 3.7,
+    "meaning": "啃咬",
+    "phonetic": "/nɔː/",
+    "phonics_rule_id": "phonics_consonant_silent_gn_001",
+    "word": "gnaw"
+  },
+  {
+    "_id": "word_sign_001",
+    "difficulty": 3.7,
+    "meaning": "标志",
+    "phonetic": "/saɪn/",
+    "phonics_rule_id": "phonics_consonant_silent_gn_001",
+    "word": "sign"
+  },
+  {
+    "_id": "word_design_001",
+    "difficulty": 3.7,
+    "meaning": "设计",
+    "phonetic": "/dɪˈzaɪn/",
+    "phonics_rule_id": "phonics_consonant_silent_gn_001",
+    "word": "design"
+  },
+  {
+    "_id": "word_assign_001",
+    "difficulty": 3.7,
+    "meaning": "分配",
+    "phonetic": "/əˈsaɪn/",
+    "phonics_rule_id": "phonics_consonant_silent_gn_001",
+    "word": "assign"
+  },
+  {
+    "_id": "word_write_001",
+    "difficulty": 3.7,
+    "meaning": "写",
+    "phonetic": "/raɪt/",
+    "phonics_rule_id": "phonics_consonant_silent_wr_001",
+    "word": "write"
+  },
+  {
+    "_id": "word_wrong_001",
+    "difficulty": 3.7,
+    "meaning": "错误的",
+    "phonetic": "/rɒŋ/",
+    "phonics_rule_id": "phonics_consonant_silent_wr_001",
+    "word": "wrong"
+  },
+  {
+    "_id": "word_wrap_001",
+    "difficulty": 3.7,
+    "meaning": "包裹",
+    "phonetic": "/ræp/",
+    "phonics_rule_id": "phonics_consonant_silent_wr_001",
+    "word": "wrap"
+  },
+  {
+    "_id": "word_wrist_001",
+    "difficulty": 3.7,
+    "meaning": "手腕",
+    "phonetic": "/rɪst/",
+    "phonics_rule_id": "phonics_consonant_silent_wr_001",
+    "word": "wrist"
+  },
+  {
+    "_id": "word_wreck_001",
+    "difficulty": 3.7,
+    "meaning": "破坏",
+    "phonetic": "/rek/",
+    "phonics_rule_id": "phonics_consonant_silent_wr_001",
+    "word": "wreck"
+  },
+  {
+    "_id": "word_wring_001",
+    "difficulty": 3.7,
+    "meaning": "拧",
+    "phonetic": "/rɪŋ/",
+    "phonics_rule_id": "phonics_consonant_silent_wr_001",
+    "word": "wring"
+  }
+]

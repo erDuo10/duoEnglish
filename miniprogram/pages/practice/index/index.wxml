@@ -1,0 +1,111 @@
+<view class="container">
+  <!-- Tab Navigation -->
+  <view class="tab-nav">
+    <view class="tab-item {{activeTab === 0 ? 'active' : ''}}" bindtap="switchTab" data-tab="0">单词发音</view>
+    <view class="tab-item {{activeTab === 1 ? 'active' : ''}}" bindtap="switchTab" data-tab="1">故事阅读</view>
+  </view>
+
+  <!-- Loading Indicator -->
+  <!-- 修改：isLoading 控制整体页面加载，isContentLoaded 控制主要内容是否已尝试加载，isContentLoading 控制具体单词/故事列表的加载 -->
+  <view wx:if="{{isLoading}}" class="loading-indicator">正在加载页面...</view>
+  <view wx:elif="{{!isContentLoaded && !isLoading}}" class="loading-indicator">等待内容加载...</view>
+
+  <!-- Main Content Area - 使用与 review 页面一致的类名 tab-content -->
+  <view class="tab-content" wx:else>
+    <!-- Task Selection Button -->
+    <!-- 修改：当没有选中任务 selectedTask 并且页面已加载 isContentLoaded 时显示 -->
+    <view wx:if="{{!selectedTask && isContentLoaded}}" class="task-selection-area">
+       <!-- 修改：按钮的 disabled 和文本条件基于 allDayPlanItems -->
+       <button class="btn-select-task" bindtap="showTaskModal" disabled="{{allDayPlanItems.length === 0}}">
+         {{allDayPlanItems.length === 0 ? '暂无练习任务' : '选择练习任务'}}
+       </button>
+       <!-- 修改：提示的条件也基于 allDayPlanItems 和 isLoading -->
+       <view wx:if="{{allDayPlanItems.length === 0 && !isLoading && isContentLoaded}}" class="no-task-tip">
+         可能需要先完成一些学习计划哦~
+       </view>
+    </view>
+
+    <!-- Practice Components - 直接放置在 tab-content 中 -->
+    <block wx:if="{{selectedTask}}">
+      <!-- 显示具体练习内容加载状态 -->
+      <view wx:if="{{isContentLoading}}" class="loading-indicator">正在加载练习内容...</view>
+      
+      <!-- 练习状态提示 -->
+      <view wx:if="{{practiceCompleted && !isContentLoading}}" class="practice-status completed">
+        <view class="status-icon">✓</view>
+        <view class="status-text">本次练习已完成</view>
+        <view class="status-tip">可以选择其他任务继续练习</view>
+      </view>
+      
+      <!-- 提交状态提示 -->
+      <view wx:if="{{isSubmitting}}" class="practice-status submitting">
+        <view class="status-icon">⏳</view>
+        <view class="status-text">正在保存学习记录...</view>
+      </view>
+      
+      <block wx:else>
+        <!-- Word Practice Component -->
+        <pronunciation-practice
+          id="wordPractice"
+          wx:if="{{activeTab === 0 && wordList.length > 0 && !practiceCompleted && !isSubmitting}}"
+          wordList="{{wordList}}"
+          currentIndex="{{currentWordIndex}}"
+          totalWords="{{wordList.length}}"
+          soeAppId="{{soeAppId}}"
+          scoreCoeff="{{scoreCoeff}}"
+          bind:requestnext="handleRequestNext"
+          bind:complete="handleComplete"
+          bind:retry="handleRetry"
+          bind:audioplay="handleAudioPlay"
+          bind:evaluated="handlePronunciationEvaluated"
+        />
+        <view wx:if="{{activeTab === 0 && !isContentLoading && wordList.length === 0 && selectedTask}}" class="no-content-tip">
+          当前任务无单词内容。
+        </view>
+
+        <!-- Story Practice Component -->
+        <pronunciation-story-practice
+          id="storyPractice"
+          wx:if="{{activeTab === 1 && storySegments.length > 0 && !practiceCompleted && !isSubmitting}}"
+          storySegments="{{storySegments}}"
+          currentIndex="{{currentSegmentIndex}}"
+          totalSegments="{{storySegments.length}}"
+          soeAppId="{{soeAppId}}"
+          scoreCoeff="{{scoreCoeff}}"
+          fullStoryContent="{{fullStoryContent}}"
+          storyAudioUrl="{{storyAudioUrl}}"
+          bind:requestnext="handleRequestNext"
+          bind:complete="handleComplete"
+          bind:retry="handleRetry"
+          bind:audioplay="handleAudioPlay"
+          bind:evaluated="handlePronunciationEvaluated"
+        />
+        <view wx:if="{{activeTab === 1 && !isContentLoading && storySegments.length === 0 && selectedTask}}" class="no-content-tip">
+          当前任务无故事内容。
+        </view>
+      </block>
+
+       <!-- Button to change task if a task is selected -->
+       <!-- 修改：wx:if 条件中的 practiceTasks.length 改为 allDayPlanItems.length -->
+      <button
+        class="btn-change-task"
+        bindtap="showTaskModal"
+        wx:if="{{selectedTask && allDayPlanItems.length > 1}}"
+      >更换任务</button>
+    </block>
+
+  </view>
+
+  <!-- Task Selector Modal -->
+  <!-- 修改：传递给 modal 的 tasks 属性改为 allDayPlanItems，并新增 userProgress -->
+  <task-selector-modal
+    wx:if="{{showTaskModal}}"
+    allDayPlanItems="{{allDayPlanItems}}"
+    userProgress="{{userProgress}}"
+    totalStudyDays="{{allDayPlanItems.length > 0 ? allDayPlanItems[allDayPlanItems.length -1].day : 28}}" 
+    activePracticeType="{{activeTab === 0 ? 'phonics' : 'story'}}" 
+    bind:confirm="handleTaskSelected"
+    bind:cancel="hideTaskModal"
+  />
+
+</view>

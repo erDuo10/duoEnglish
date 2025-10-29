@@ -1,0 +1,53 @@
+<!--components/word-review/index.wxml-->
+<view class="word-review">
+  <!-- Word List Loading Indicator (controlled by parent) -->
+  <view class="loading-indicator" wx:if="{{isWordListLoading}}">努力加载中...</view>
+
+  <!-- Main content: Display current word if not loading and wordList is not empty -->
+  <block wx:if="{{!isWordListLoading && wordList && wordList.length > 0 && currentWord.word}}">
+    <!-- Word Card -->
+    <word-card
+      word="{{currentWord.word}}"
+      meaning="{{currentWord.meaning}}"           
+      phonetic="{{currentWord.phonetic}}"
+      exampleSentence="{{currentWord.exampleSentence}}" 
+      imageUrl="{{currentWord.imageUrl}}"         
+      audioUrl="{{currentWord.audioUrl}}"
+      difficulty="{{currentWord.difficulty}}"      
+      tags="{{currentWord.tags}}"                   
+      bind:audioplay="onAudioPlay"
+      class="custom-word-card"
+    />
+    
+    <!-- Actions for the current word -->
+    <view class="card-actions">
+      <button class="btn-unknown" bindtap="markAsUnknown">
+        <text class="icon">✗</text> 不认识
+      </button>
+      <button class="btn-known" bindtap="markAsKnown">
+        <text class="icon">✓</text> 认识
+      </button>
+    </view>
+
+    <!-- Progress Bar for the current word list -->
+    <view class="progress-container">
+      <text class="progress-text">{{currentIndex + 1}} / {{wordList.length}}</text>
+      <progress-bar
+        value="{{currentIndex + 1}}"
+        max="{{wordList.length || 1}}" 
+        color="#4080ff"
+        showInfo="{{false}}"
+      />
+    </view>
+
+  </block>
+  
+  <!-- Placeholder when no words are loaded (e.g., initial state, or task has no words) -->
+  <view wx:elif="{{!isWordListLoading && (!wordList || wordList.length === 0)}}" class="empty-card-placeholder">
+    <text>当前任务无单词内容，或请选择其他任务。</text>
+  </view>
+
+  <!-- "更换任务" button, always visible if not page loading -->
+  <button class="btn-change-task-footer" bindtap="onChangeTask">更换任务</button>
+
+</view>

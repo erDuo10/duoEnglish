@@ -1,0 +1,75 @@
+<!--components/task-selector-modal/index.wxml-->
+<view class="modal-mask" bindtap="handleMaskTap">
+  <view class="modal-content" catchtap="handleContentTap">
+    <view class="modal-title">选择练习任务</view>
+
+    <!-- 顶部显示区域 -->
+    <view class="top-display-area">
+      <view wx:if="{{isLoadingTopDetails}}" class="loading-text">正在加载 {{topDisplayData.currentDayDisplay || '当天'}} 内容...</view>
+      <block wx:else>
+        <!-- 显示 "第 X 天" -->
+        <view class="current-day-header">{{topDisplayData.currentDayDisplay}}</view>
+
+        <!-- 根据 topDisplayData.type 决定显示内容 -->
+        <block wx:if="{{topDisplayData.type === 'phonics'}}">
+          <view class="phonics-rules-and-words-list" wx:if="{{topDisplayData.phonicsDisplayItems.length > 0}}">
+            <block wx:for="{{topDisplayData.phonicsDisplayItems}}" wx:key="id" wx:for-item="item" wx:for-index="itemIndex">
+              <view class="phonics-item-group">
+                <text class="phonics-rule-title">{{item.title}}:</text>
+                <view class="words-for-rule-list">
+                  <block wx:if="{{item.words.length > 0}}">
+                    <block wx:for="{{item.words}}" wx:key="*this" wx:for-item="word" wx:for-index="wordIndex">
+                      <text class="word-for-rule-item">{{word}}</text>
+                    </block>
+                  </block>
+                  <text wx:else class="no-words-for-rule-tip">(暂无关联单词)</text>
+                </view>
+              </view>
+            </block>
+          </view>
+          <view wx:if="{{topDisplayData.phonicsDisplayItems.length === 0 && topDisplayData.message}}" class="info-message">
+            {{topDisplayData.message}}
+          </view>
+        </block>
+
+        <block wx:if="{{topDisplayData.type === 'story'}}">
+          <view class="story-title-container">
+            <text class="story-title-label">主要故事:</text>
+            <text class="story-title-text">{{topDisplayData.storyTitle || '暂无故事信息'}}</text>
+          </view>
+        </block>
+
+        <block wx:if="{{topDisplayData.type === 'message' && !isLoadingTopDetails}}">
+          <view class="info-message">{{topDisplayData.message || '暂无信息'}}</view>
+        </block>
+      </block>
+    </view>
+
+    <!-- 日期选择网格 -->
+    <view class="days-grid-container">
+      <block wx:for="{{gridDaysMatrix}}" wx:key="index" wx:for-item="week" wx:for-index="weekIndex">
+        <view class="days-grid-row">
+          <block wx:for="{{week}}" wx:key="dayNum" wx:for-item="dayItem" wx:for-index="dayIndex">
+            <view 
+              class="day-cell {{dayItem.statusClass}} {{selectedDayInModal === dayItem.dayNum ? 'selected' : ''}} {{!dayItem.isClickable ? 'disabled-day' : ''}}"
+              data-day="{{dayItem.dayNum}}"
+              bindtap="{{dayItem.isClickable ? 'handleDayCellClick' : ''}}"
+            >
+              <text>{{dayItem.dayNum > 0 ? dayItem.dayNum : ''}}</text>
+            </view>
+          </block>
+        </view>
+      </block>
+    </view>
+
+    <!-- 底部按钮 -->
+    <view class="modal-actions">
+      <button class="action-button cancel-button" bindtap="handleCancel">取消</button>
+      <button 
+        class="action-button confirm-button {{ (!selectedDayInModal || isLoadingTopDetails) ? 'disabled-button-class' : '' }}" 
+        bindtap="handleConfirm" 
+        disabled="{{!selectedDayInModal || isLoadingTopDetails}}"
+      >确定</button>
+    </view>
+  </view>
+</view>

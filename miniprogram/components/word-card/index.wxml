@@ -1,0 +1,63 @@
+<!-- components/word-card/index.wxml -->
+<view class="word-card">
+  <view class="card-content">
+    <!-- 顶部图片 -->
+    <view class="word-image-container" wx:if="{{displayImageUrl}}">
+      <image class="word-image" src="{{displayImageUrl}}" mode="aspectFit" binderror="handleImageError"></image>
+    </view>
+    
+    <!-- 中文释义 -->
+    <view class="word-translation">{{meaning}}</view>
+    
+    <!-- 单词和音标 -->
+    <view class="word-header">
+      <view class="word-display">
+        <text 
+          wx:for="{{processedWordSegments}}" 
+          wx:key="index" 
+          wx:for-item="segment"
+          class="word-segment {{segment.highlight ? 'phonics-highlight ' + phonicsRuleType : ''}}"
+        >{{segment.text}}</text>
+      </view>
+      <view class="phonetic-display" wx:if="{{phonetic}}">
+        <text>/</text><text 
+          wx:for="{{processedPhoneticSegments}}" 
+          wx:key="index" 
+          wx:for-item="segment"
+          class="phonetic-segment {{segment.highlight ? 'phonics-highlight ' + phonicsRuleType : ''}}"
+        >{{segment.text}}</text><text>/</text>
+      </view>
+      <view class="play-button" bindtap="handleWordAudioPlay">
+        <image class="audio-icon" src="/images/icons/audio.png" />
+      </view>
+    </view>
+    
+    <!-- 例句 -->
+    <view class="example-section" wx:if="{{showDetails && exampleSentence}}">
+      <view class="example-title">示例句子</view>
+      <view class="example-container">
+        <view class="example-text-display">
+          <text 
+            wx:for="{{processedExampleSentenceSegments}}" 
+            wx:key="index" 
+            wx:for-item="segment"
+            class="sentence-segment {{segment.isWordHighlight ? 'example-word-highlight' : ''}}"
+          >{{segment.text}}</text>
+        </view>
+        <view class="example-audio" wx:if="{{exampleAudioUrl}}" bindtap="handleExampleAudioPlay">
+          <image class="audio-icon small" src="/images/icons/audio.png" />
+        </view>
+      </view>
+    </view>
+
+    <!-- 难度和标签 -->
+    <view class="word-meta">
+      <view class="difficulty-indicator" wx:if="{{difficulty}}">
+        <text>难度: {{difficulty}}</text>
+      </view>
+      <!-- <view class="tags-container" wx:if="{{tags && tags.length > 0}}">
+        <text class="tag" wx:for="{{tags}}" wx:key="*this">{{item}}</text>
+      </view> -->
+    </view>
+  </view>
+</view>

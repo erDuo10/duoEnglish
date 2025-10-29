@@ -1,0 +1,57 @@
+/* components/word-learning/index.wxss */
+
+.word-learning {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  position: relative;
+}
+
+/* 单词卡片容器 */
+.word-card-container {
+  width: 100%;
+  margin-bottom: 30rpx;
+}
+
+/* 单词卡片 */
+.vocabulary-word-card {
+  width: 100%;
+  margin: 0 auto;
+  box-shadow: 0 4rpx 20rpx rgba(0, 0, 0, 0.08);
+  border-radius: 20rpx;
+}
+
+/* 单词操作按钮 */
+.word-actions {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin-bottom: 30rpx;
+}
+
+.unknown-btn, .known-btn {
+  width: 45%;
+  border-radius: 40rpx;
+  font-size: 28rpx;
+  padding: 20rpx 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.unknown-btn {
+  background-color: #fff;
+  color: #666;
+  border: 1rpx solid #ddd;
+}
+
+.known-btn {
+  background-color: #07C160;
+  color: #fff;
+}
+
+/* 进度条容器 */
+.progress-container {
+  width: 100%;
+  margin: 20rpx 0 30rpx;
+}

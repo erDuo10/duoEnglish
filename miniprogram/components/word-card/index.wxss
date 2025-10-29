@@ -1,0 +1,181 @@
+/* components/word-card/index.wxss */
+.word-card {
+  background: #fff;
+  border-radius: 16rpx;
+  padding: 30rpx;
+  box-shadow: 0 2rpx 12rpx rgba(0, 0, 0, 0.08);
+}
+
+.card-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+/* 图片容器 */
+.word-image-container {
+  width: 100%;
+  height: 300rpx;
+  background: #f5f7fa;
+  border-radius: 12rpx;
+  overflow: hidden;
+  margin-bottom: 30rpx;
+  display: flex; /* For centering image if smaller */
+  justify-content: center;
+  align-items: center;
+}
+
+.word-image {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain; /* Changed from cover to contain for better display */
+}
+
+/* 中文释义 */
+.word-translation {
+  font-size: 32rpx;
+  color: #333;
+  margin: 20rpx 0;
+  text-align: center;
+}
+
+/* 单词和音标 */
+.word-header {
+  display: flex;
+  align-items: center; /* Vertically align items */
+  justify-content: center; /* Center content horizontally */
+  flex-wrap: wrap; /* Allow wrapping if content is too long */
+  gap: 16rpx;
+  margin: 10rpx 0 20rpx;
+  width: 100%;
+}
+
+.word-display {
+  font-size: 48rpx;
+  font-weight: bold;
+  color: #333;
+  line-height: 1.2;
+  text-align: center; /* Center if wrapped */
+}
+
+.phonetic-display {
+  font-size: 32rpx;
+  color: #666;
+  line-height: 1.2;
+  display: inline-flex; /* Keep slashes and text together */
+  align-items: baseline;
+}
+
+.word-segment, .phonetic-segment, .sentence-segment {
+  display: inline; /* Allow segments to flow naturally */
+}
+
+.phonics-highlight.consonants {
+  color: #3a86ff; /* 辅音蓝色 */
+  /* font-weight: bold;  already bold for word-display */
+}
+
+.phonics-highlight.vowels {
+  color: #ff006e; /* 元音粉色 */
+  /* font-weight: bold; */
+}
+
+/* 例句部分 */
+.example-section {
+  width: 100%;
+  margin-top: 20rpx;
+}
+
+.example-title {
+  font-size: 28rpx;
+  color: #666;
+  margin-bottom: 12rpx;
+}
+
+.example-container {
+  background: #f8f9fa;
+  border-radius: 12rpx;
+  padding: 20rpx;
+  position: relative; /* For example-audio positioning */
+}
+
+.example-text-display {
+  font-size: 28rpx;
+  color: #333;
+  line-height: 1.6;
+  padding-right: 48rpx; /* Space for audio icon */
+}
+
+.example-word-highlight {
+  background-color: #e6f7ff; 
+  color: #1890ff;       
+  padding: 1rpx 6rpx;
+  border-radius: 6rpx;
+  font-weight: 500; /* Slightly less bold than main word */
+}
+
+.example-audio {
+  position: absolute;
+  right: 16rpx;
+  bottom: 16rpx;
+  width: 60rpx;
+  height: 60rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.audio-icon {
+  width: 80rpx;
+  height: 80rpx;
+}
+
+.audio-icon.small {
+  width: 60rpx;
+  height: 60rpx;
+}
+
+/* 标签和难度 */
+.word-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12rpx;
+  margin-top: 20rpx;
+  width: 100%;
+}
+
+.difficulty-indicator {
+  background: #f0f9f4;
+  padding: 4rpx 16rpx;
+  border-radius: 16rpx;
+  font-size: 24rpx;
+  color: #07C160;
+}
+
+.tags-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8rpx;
+}
+
+.tag {
+  background: #f5f7fa;
+  padding: 4rpx 16rpx;
+  border-radius: 16rpx;
+  font-size: 24rpx;
+  color: #666;
+}
+
+/* 音频播放按钮样式 */
+.play-button {
+  width: 80rpx;  /* Adjusted for better touch target */
+  height: 80rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  /* margin-left: 8rpx; Removed as gap is used in word-header */
+}
+

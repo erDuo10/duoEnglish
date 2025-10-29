@@ -1,0 +1,9 @@
+{
+  "usingComponents": {
+    "segmented-progress-bar": "/components/segmented-progress-bar/index",
+    "phonics-learning": "/components/phonics-learning/index",
+    "word-learning": "/components/word-learning/index",
+    "story-reading": "/components/story-reading/index",
+    "audio-player": "/components/audio-player/index"
+  }
+}

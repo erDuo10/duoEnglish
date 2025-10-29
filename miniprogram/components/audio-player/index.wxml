@@ -1,0 +1,30 @@
+<!-- components/audio-player/index.wxml -->
+<view class="audio-player">
+  <view class="audio-controls">
+    <view class="play-button {{isPlaying ? 'playing' : ''}} {{isLoading ? 'loading' : ''}}" 
+          bindtap="{{!isLoading ? 'togglePlay' : ''}}">
+      <view class="play-icon" wx:if="{{!isPlaying && !isLoading}}"></view>
+      <view class="pause-icon" wx:if="{{isPlaying && !isLoading}}"></view>
+      <view class="loading-icon" wx:if="{{isLoading}}"></view>
+    </view>
+    
+    <view class="progress-container">
+      <view class="progress-bar">
+        <view class="progress-fill" style="width: {{progress}}%"></view>
+      </view>
+      <view class="time-info">
+        <text class="current-time">{{currentTime}}</text>
+        <text class="total-time">{{totalTime}}</text>
+      </view>
+    </view>
+    
+    <view class="volume-control" bindtap="toggleMute">
+      <view class="volume-icon {{isMuted ? 'muted' : ''}}"></view>
+    </view>
+  </view>
+  
+  <view class="audio-info" wx:if="{{showInfo}}">
+    <view class="audio-title">{{title}}</view>
+    <view class="audio-subtitle" wx:if="{{subtitle}}">{{subtitle}}</view>
+  </view>
+</view>

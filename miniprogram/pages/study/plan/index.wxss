@@ -1,0 +1,319 @@
+/* pages/study/plan/index.wxss */
+
+.container {
+  padding: 0;
+  background-color: #f5f7fa;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* 加载与错误状态样式 - 与学习首页保持一致 */
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60rpx 0;
+  background-color: #ffffff;
+  border-radius: 12rpx;
+  margin: 30rpx;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.05);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.loading-icon {
+  width: 80rpx;
+  height: 80rpx;
+  border: 6rpx solid #f3f3f3;
+  border-top: 6rpx solid #4080FF;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 20rpx;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.loading-text {
+  font-size: 30rpx;
+  color: #666666;
+}
+
+.error-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60rpx 0;
+  background-color: #ffffff;
+  border-radius: 12rpx;
+  margin: 30rpx;
+  width: 90%;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.05);
+}
+
+.error-icon {
+  font-size: 60rpx;
+  margin-bottom: 20rpx;
+}
+
+.error-text {
+  font-size: 30rpx;
+  color: #ff4d4f;
+  margin-bottom: 30rpx;
+  text-align: center;
+  padding: 0 40rpx;
+}
+
+.retry-button {
+  background-color: #4080FF;
+  color: white;
+  font-size: 28rpx;
+  padding: 10rpx 40rpx;
+  border-radius: 30rpx;
+}
+
+/* 页面标题与快捷操作 */
+.page-header {
+  width: 92%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 30rpx 0 15rpx;
+}
+
+.page-title {
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #333;
+}
+
+.go-today-btn {
+  padding: 12rpx 30rpx;
+  background-color: #4080FF;
+  color: white;
+  border-radius: 30rpx;
+  font-size: 28rpx;
+  box-shadow: 0 4rpx 8rpx rgba(64, 128, 255, 0.2);
+}
+
+/* 修改周选择器样式，使其与学习首页更一致 */
+.week-selector {
+  display: flex;
+  justify-content: space-around;
+  padding: 20rpx 30rpx;
+  background-color: #ffffff;
+  border-radius: 16rpx;
+  width: 92%;
+  box-sizing: border-box;
+  margin-top: 20rpx;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.05);
+}
+
+.week-item {
+  padding: 16rpx 30rpx;
+  font-size: 28rpx;
+  color: #666666;
+  border-radius: 30rpx;
+  background-color: #f5f5f5;
+}
+
+.week-item.active {
+  color: #333333;
+  background-color: #ffffff;
+  font-weight: 500;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.1);
+}
+
+/* 学习计划内容样式 */
+.plan-content {
+  width: 92%;
+  padding: 30rpx;
+  background-color: #fff;
+  border-radius: 12rpx;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.03);
+  margin: 20rpx 0;
+  box-sizing: border-box;
+}
+
+.plan-header {
+  margin-bottom: 30rpx;
+}
+
+.plan-title {
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10rpx;
+}
+
+.plan-subtitle {
+  font-size: 26rpx;
+  color: #8a9aa9;
+}
+
+/* 每日学习项目样式 */
+.day-list {
+  margin-top: 20rpx;
+}
+
+.day-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30rpx;
+  margin-bottom: 20rpx;
+  background-color: #f8fafc;
+  border-radius: 10rpx;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 2rpx 6rpx rgba(0, 0, 0, 0.05);
+}
+
+/* 添加左侧彩色边框，与学习首页保持一致 */
+.day-item::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 8rpx;
+  background-color: #e0e0e0;
+}
+
+.day-item.completed::before {
+  background-color: #52c41a;
+}
+
+.day-item.today::before {
+  background-color: #4080FF;
+}
+
+.day-item.waiting::before {
+  background-color: #bfbfbf;
+}
+
+.day-info {
+  flex: 1;
+}
+
+.day-title {
+  font-size: 30rpx;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 10rpx;
+}
+
+.day-content {
+  font-size: 26rpx;
+  color: #666;
+}
+
+.day-status {
+  font-size: 24rpx;
+  color: #8a9aa9;
+  padding: 8rpx 20rpx;
+  border-radius: 20rpx;
+  background-color: #f0f3f7;
+  min-width: 120rpx;
+  text-align: center;
+}
+
+.day-status.completed {
+  color: #52c41a;
+  background-color: #f6ffed;
+}
+
+.day-status.today {
+  color: #ffffff;
+  background-color: #4080FF;
+}
+
+/* 学习提示样式 */
+.tips-container {
+  width: 82%;
+  padding: 30rpx;
+  background-color: #fffbe6;
+  border-radius: 12rpx;
+  margin: 0 0 20rpx 0;
+  box-sizing: border-box;
+}
+
+.tips-title {
+  font-size: 30rpx;
+  font-weight: 500;
+  color: #d48806;
+  margin-bottom: 20rpx;
+}
+
+.tips-list {
+  color: #8c6d3f;
+}
+
+.tip-item {
+  font-size: 26rpx;
+  line-height: 1.8;
+  margin-bottom: 10rpx;
+}
+
+/* 底部操作区 */
+.bottom-actions {
+  width: 92%;
+  padding: 30rpx 0;
+  margin-bottom: 20rpx;
+}
+
+.back-home-btn {
+  background-color: #ffffff;
+  color: #4080FF;
+  border: 1rpx solid #4080FF;
+  font-size: 30rpx;
+  padding: 16rpx 0;
+  border-radius: 45rpx;
+  width: 100%;
+}
+
+/* miniprogram/pages/study/plan/index.wxss */
+.day-item.today-task {
+  background-color: #e6f0ff; /* 示例：浅蓝色背景 */
+  border-left: 4px solid #007bff; /* 示例：蓝色左边框 */
+}
+
+.day-status.status-today-task {
+  background-color: #007bff; /* 示例：深蓝色背景 */
+  color: white;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 24rpx;
+}
+
+.day-item.completed {
+  background-color: #e6f9f0; /* 示例：浅绿色背景 */
+}
+
+.day-status.status-completed {
+  background-color: #d4edda; /* 示例：稍深的绿色 */
+  color: #155724;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 24rpx;
+}
+
+/* 顶部 "今日学习" 按钮样式 */
+.primary-button { 
+  background-color: #007bff;
+  color: white;
+  /* 其他样式 */
+}
+
+/* 底部 "返回学习首页" 按钮样式 */
+.secondary-button {
+  background-color: #6c757d;
+  color: white;
+  /* 其他样式 */
+}

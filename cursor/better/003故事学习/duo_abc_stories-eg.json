@@ -1,0 +1,19 @@
+{
+    "_id": "plan_28days_001_001",
+    "summary": "妈妈、地图和公交车",
+    "title": "Mom, Map, and Bus",
+    "cover_image": "cloud://erduo-oneplustwo-3eve8.6572-erduo-oneplustwo-3eve8-1302319177/abc/stories/covers/plan_28days_001/day1story.png",
+    "created_at": {
+        "$date": "2025-03-21T00:00:00Z"
+    },
+    "difficulty": 1.0,
+    "plan_id": "plan_28days_001",
+    "day": 1,
+    "reading_time": 3.0,
+    "updated_at": {
+        "$date": "2025-03-21T00:00:00Z"
+    },
+    "audio_url": "cloud://erduo-oneplustwo-3eve8.6572-erduo-oneplustwo-3eve8-1302319177/abc/stories/audio/plan_28days_001/day1story.mp3",
+    "content": "[Mom] has a [map]. [Mom] has a [big] [bus].\nA [pig] is on the [bus]. A [big] [pig]!\nThe [pig] has a [ball]. A [big], [big] [ball]!\nThe [pig] has a [pen], too. The [pen] is on a [mat].\n[Mom] gives a soft [pat] to the [pig].\nLook! A [bat] is by the [mud].\n[Mom] has a [mug]. The [pig] has a [pan].\nNo [pot] on the [bus]. No [bed] for a [nap] on the [bus]!\nThe [pig] and [Mom] are happy on the [big] [bus].",
+    "chinese_content": "[Mom]有张[map]。[Mom]有一辆[big][bus]。\n一只[pig]在[bus]上。一只[big][pig]！\n这只[pig]有一个[ball]。一个[big]、[big]的[ball]！\n这只[pig]也有一支[pen]。[Pen]在[mat]上。\n[Mom]轻轻地[pat]了[pig]一下。\n看！一只[bat]在[mud]旁边。\n[Mom]有一个[mug]。[Pig]有一个[pan]。\n[Bus]上没有[pot]。[Bus]上也没有[bed]可以[nap]！\n[Pig]和[Mom]在[big][bus]上很开心。"
+}

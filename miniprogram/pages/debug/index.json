@@ -1,0 +1,6 @@
+{
+  "usingComponents": {
+    "duo-learning-progress-day": "/components/duo-learning-progress-day/index"
+  },
+  "navigationBarTitleText": "进度组件测试"
+}

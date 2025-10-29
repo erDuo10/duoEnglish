@@ -1,0 +1,59 @@
+{
+  "pages": [
+    "pages/study/index/index",
+    "pages/study/plan/index",
+    "pages/statistics/index/index",
+    "pages/profile/index/index",
+    "pages/study/learn/index",
+    "pages/practice/index/index",
+    "pages/review/index/index",
+    "pages/debug/index"
+  ],
+  "plugins": {
+    "myPlugin": {
+      "version": "2.0.5",
+      "provider": "wxe5a00a1780c8eb95"
+    }
+  },
+  "window": {
+    "backgroundColor": "#F6F6F6",
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#F6F6F6",
+    "navigationBarTitleText": "潼学自然拼读",
+    "navigationBarTextStyle": "black"
+  },
+  "sitemapLocation": "sitemap.json",
+  "style": "v2",
+  "lazyCodeLoading": "requiredComponents",
+  "tabBar": {
+    "color": "#A2A9B0",
+    "selectedColor": "#07C160",
+    "backgroundColor": "#ffffff",
+    "list": [
+      {
+        "pagePath": "pages/study/index/index",
+        "text": "学习",
+        "iconPath": "images/icons/books.png",
+        "selectedIconPath": "images/icons/books-active.png"
+      },
+      {
+        "pagePath": "pages/practice/index/index",
+        "text": "练习",
+        "iconPath": "images/icons/microphone.png",
+        "selectedIconPath": "images/icons/microphone-active.png"
+      },
+      {
+        "pagePath": "pages/review/index/index",
+        "text": "复习",
+        "iconPath": "images/icons/refresh.png",
+        "selectedIconPath": "images/icons/refresh-active.png"
+      },
+      {
+        "pagePath": "pages/profile/index/index",
+        "text": "我的",
+        "iconPath": "images/icons/user-profile.png",
+        "selectedIconPath": "images/icons/user-profile-active.png"
+      }
+    ]
+  }
+}

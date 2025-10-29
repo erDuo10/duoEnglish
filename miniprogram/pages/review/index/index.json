@@ -1,0 +1,9 @@
+{
+  "usingComponents": {
+    "word-review": "/components/word-review/index",
+    "pronunciation-review": "/components/pronunciation-review/index",
+    "quiz-review": "/components/quiz-review/index",
+    "task-selector-modal": "/components/task-selector-modal/index"
+  },
+  "navigationBarTitleText": "复习"
+}

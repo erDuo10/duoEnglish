@@ -1,0 +1,96 @@
+<!--components/story-reading/index.wxml-->
+<view class="story-reading">
+  <view class="story-card">
+    <!-- 标题 -->
+    <view class="story-header">
+      <text class="story-title">{{currentStory.title}}</text>
+      <!-- 音频按钮已移至英文原文区域 -->
+    </view>
+
+    <!-- 故事封面图片 -->
+    <view class="story-image">
+      <image wx:if="{{coverImageUrl && !isLoading}}" 
+             src="{{coverImageUrl}}" 
+             mode="aspectFit"
+             binderror="handleImageError" />
+      <view wx:elif="{{isLoading}}" class="loading-image">
+        <view class="loading-spinner"></view>
+        <text>加载中...</text>
+      </view>
+      <view wx:else class="loading-image"> <!-- Fallback for when not loading but no image -->
+        <image src="/images/default-story-cover.png" mode="aspectFit" />
+      </view>
+    </view>
+
+    <!-- 英文原文 -->
+    <view class="english-original">
+      <view class="english-original-header">
+        <text class="english-original-title">英文原文</text>
+        <view class="play-audio-wrapper" wx:if="{{currentStory.audioUrl}}">
+          <view class="play-audio" bindtap="playStoryAudio">
+            <image class="audio-icon" src="/images/icons/audio.png" />
+          </view>
+        </view>
+      </view>
+      <view class="english-content-text">
+        <block wx:for="{{parsedEnglishContent}}" wx:key="index" wx:for-item="segment">
+          <text wx:if="{{segment.type === 'text'}}">{{segment.content}}</text>
+          <text wx:if="{{segment.type === 'highlighted_word'}}" class="english-highlight">{{segment.word}}</text>
+        </block>
+      </view>
+    </view>
+
+    <!-- 中文内容 -->
+    <view class="story-content">
+      <view class="chinese-content-header">
+        <text class="chinese-content-title">中文释义</text>
+        <view class="toggle-chinese-btn" bindtap="toggleChineseDisplayMode">
+          {{showSimpleChinese ? '卡片模式' : '简洁模式'}}
+        </view>
+      </view>
+      <block wx:for="{{parsedChineseContent}}" wx:key="paragraphIndex" wx:for-item="paragraphSegments">
+        <view class="story-paragraph">
+          <block wx:for="{{paragraphSegments}}" wx:key="segmentIndex" wx:for-item="segment">
+            <text wx:if="{{segment.type === 'text'}}">{{segment.content}}</text>
+            
+            <!-- Card Mode -->
+            <view wx:if="{{segment.type === 'word' && !showSimpleChinese}}"
+                  class="word-card {{vocabularyMap[segment.word] && vocabularyMap[segment.word].isImageLoading ? 'loading' : ''}}" 
+                  catchtap="playWordAudio"
+                  data-word="{{segment.word}}">
+              <view class="word-card-image">
+                <block wx:if="{{vocabularyMap[segment.word] && vocabularyMap[segment.word].imageUrl && !vocabularyMap[segment.word].isImageLoading}}">
+                  <image src="{{vocabularyMap[segment.word].imageUrl}}" 
+                         mode="aspectFit"
+                         binderror="handleWordImageError"
+                         data-word="{{segment.word}}" />
+                </block>
+                <view wx:elif="{{vocabularyMap[segment.word] && vocabularyMap[segment.word].isImageLoading}}" class="word-image-loading">
+                  <view class="loading-spinner"></view>
+                </view>
+                <image wx:else src="/images/default-word.png" mode="aspectFit" />
+              </view>
+              <view class="word-card-content">
+                <text class="word-card-english">{{segment.word}}</text>
+                <text class="word-card-phonetic">{{vocabularyMap[segment.word] ? vocabularyMap[segment.word].phonetic : ''}}</text>
+              </view>
+              <view class="word-card-audio"> 
+                <image src="/images/icons/audio.png" />
+              </view>
+            </view>
+
+            <!-- Simple Mode: Updated structure -->
+            <text wx:if="{{segment.type === 'word' && showSimpleChinese}}"
+                  class="simple-highlighted-unit"
+                  bindtap="playWordAudio"
+                  data-word="{{segment.word}}">
+                <text class="simple-unit-chinese-part">{{ vocabularyMap[segment.word] && vocabularyMap[segment.word].meaning ? vocabularyMap[segment.word].meaning : segment.word }}</text>
+                <text wx:if="{{vocabularyMap[segment.word] && vocabularyMap[segment.word].meaning}}" class="simple-unit-english-part">({{segment.word}})</text>
+            </text>
+
+          </block>
+        </view>
+      </block>
+    </view>
+  </view>
+</view>

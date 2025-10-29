@@ -1,0 +1,70 @@
+<!--components/pronunciation-review/index.wxml-->
+<view class="pronunciation-review">
+  <!-- Word List Loading Indicator -->
+  <view class="loading-indicator" wx:if="{{isWordListLoading}}">加载发音练习...</view>
+
+  <!-- Main content: Display if not loading and wordList is not empty -->
+  <block wx:if="{{!isWordListLoading && wordList && wordList.length > 0 && currentWord.word}}">
+    <view class="pronunciation-card">
+      <view class="word-display">
+        <image class="word-image" wx:if="{{currentWord.imageUrl}}" src="{{currentWord.imageUrl}}" mode="aspectFit"/>
+        <view class="word-english">{{currentWord.word}}</view>
+        <view class="word-phonetic">{{currentWord.phonetic}}</view>
+        <view class="word-meaning">{{currentWord.meaning}}</view>
+        <view class="audio-play-button" bindtap="onAudioPlay"> <text class="icon">🔊</text> </view>
+      </view>
+
+      <view class="soe-feedback {{feedbackColorClass}}">
+        <block wx:if="{{feedbackText}}">
+            <view class="feedback-score" wx:if="{{suggestedScore !== null}}">得分: {{suggestedScore}}</view>
+            <view class="feedback-text">{{feedbackText}}</view>
+            <view class="feedback-details" wx:if="{{pronAccuracy !== null}}">
+                准确度: {{pronAccuracy}} | 流利度: {{pronFluency}} | 完整度: {{pronCompletion}}
+            </view>
+        </block>
+        <view class="feedback-placeholder" wx:else></view>
+      </view>
+
+      <view class="record-section">
+        <button
+          wx:if="{{!isLastWordCorrect}}"
+          class="btn-record {{isRecording ? 'recording' : ''}}"
+          bindlongpress="startRecording"
+          bindtouchend="stopRecording"
+        >
+          <text class="icon">🎤</text> {{recordBtnText}}
+        </button>
+        <button
+          wx:else 
+          class="btn-complete"
+          bindtap="completeReview"
+        >
+          完成本组练习
+        </button>
+      </view>
+
+       <view class="action-buttons" wx:if="{{currentIndex < totalWords - 1 && !isLastWordCorrect}}">
+           <button class="btn-next" bindtap="nextPronunciation" disabled="{{!soeResult}}">下一个 <text class="icon">›</text></button>
+       </view>
+
+       <view class="progress-container">
+         <text class="progress-text">{{currentIndex + 1}} / {{totalWords}}</text>
+         <progress-bar
+           value="{{currentIndex + 1}}"
+           max="{{totalWords || 1}}"
+           color="#4080ff"
+           showInfo="{{false}}"
+         />
+       </view>
+    </view>
+  </block>
+
+  <!-- Placeholder when no words or task selected -->
+  <view wx:elif="{{!isWordListLoading && (!wordList || wordList.length === 0)}}" class="empty-card-placeholder">
+    <text>当前任务无发音练习内容，或请选择其他任务。</text>
+  </view>
+
+  <!-- "更换任务" button -->
+  <button class="btn-change-task-footer" bindtap="onChangeTask">更换任务</button>
+
+</view>

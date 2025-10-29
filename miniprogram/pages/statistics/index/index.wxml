@@ -1,0 +1,110 @@
+<!--pages/statistics/index/index.wxml-->
+<view class="statistics-container">
+  <!-- 顶部统计卡片 -->
+  <view class="stats-cards">
+    <view class="stat-card">
+      <view class="stat-icon">
+        <text class="iconfont icon-calendar"></text>
+      </view>
+      <view class="stat-label">总学习天数</view>
+      <view class="stat-value">{{stats.totalDays}}天</view>
+    </view>
+    
+    <view class="stat-card">
+      <view class="stat-icon">
+        <text class="iconfont icon-time"></text>
+      </view>
+      <view class="stat-label">总学习时长</view>
+      <view class="stat-value">{{stats.totalHours}}小时</view>
+    </view>
+    
+    <view class="stat-card">
+      <view class="stat-icon">
+        <text class="iconfont icon-chart"></text>
+      </view>
+      <view class="stat-label">掌握单词</view>
+      <view class="stat-value">{{stats.masteredWords}}个</view>
+    </view>
+  </view>
+  
+  <!-- 学习热力图 -->
+  <view class="heatmap-card">
+    <view class="card-title">学习热力图</view>
+    <view class="heatmap-grid">
+      <block wx:for="{{heatmapData}}" wx:key="index">
+        <view class="heatmap-cell" style="background-color: {{item.color}}"></view>
+      </block>
+    </view>
+    <view class="heatmap-legend">
+      <view class="legend-text">较少</view>
+      <view class="legend-dots">
+        <view class="legend-dot" style="background-color: #e5e9f2"></view>
+        <view class="legend-dot" style="background-color: #c0d3ff"></view>
+        <view class="legend-dot" style="background-color: #7ba2ff"></view>
+        <view class="legend-dot" style="background-color: #4285f4"></view>
+      </view>
+      <view class="legend-text">较多</view>
+    </view>
+  </view>
+  
+  <!-- 学习进度 -->
+  <view class="progress-card">
+    <view class="card-title">学习进度</view>
+    
+    <view class="progress-item">
+      <view class="progress-header">
+        <view class="progress-icon phonics">
+          <text class="iconfont icon-book"></text>
+        </view>
+        <view class="progress-title">拼读规则</view>
+        <navigator url="/pages/phonics/list/index" class="view-all">查看全部 ›</navigator>
+      </view>
+      <view class="progress-info">已完成 {{progress.phonics.completed}}/{{progress.phonics.total}}</view>
+      <view class="progress-bar">
+        <view class="progress-fill" style="width: {{progress.phonics.percentage}}%"></view>
+      </view>
+    </view>
+    
+    <view class="progress-item">
+      <view class="progress-header">
+        <view class="progress-icon words">
+          <text class="iconfont icon-word"></text>
+        </view>
+        <view class="progress-title">单词</view>
+        <navigator url="/pages/words/list/index" class="view-all">查看全部 ›</navigator>
+      </view>
+      <view class="progress-info">已完成 {{progress.words.completed}}/{{progress.words.total}}</view>
+      <view class="progress-bar">
+        <view class="progress-fill" style="width: {{progress.words.percentage}}%"></view>
+      </view>
+    </view>
+    
+    <view class="progress-item">
+      <view class="progress-header">
+        <view class="progress-icon stories">
+          <text class="iconfont icon-story"></text>
+        </view>
+        <view class="progress-title">故事</view>
+        <navigator url="/pages/stories/list/index" class="view-all">查看全部 ›</navigator>
+      </view>
+      <view class="progress-info">已完成 {{progress.stories.completed}}/{{progress.stories.total}}</view>
+      <view class="progress-bar">
+        <view class="progress-fill" style="width: {{progress.stories.percentage}}%"></view>
+      </view>
+    </view>
+    
+    <view class="progress-item">
+      <view class="progress-header">
+        <view class="progress-icon conversations">
+          <text class="iconfont icon-conversation"></text>
+        </view>
+        <view class="progress-title">会话</view>
+        <navigator url="/pages/conversations/list/index" class="view-all">查看全部 ›</navigator>
+      </view>
+      <view class="progress-info">已完成 {{progress.conversations.completed}}/{{progress.conversations.total}}</view>
+      <view class="progress-bar">
+        <view class="progress-fill" style="width: {{progress.conversations.percentage}}%"></view>
+      </view>
+    </view>
+  </view>
+</view>

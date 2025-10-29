@@ -1,0 +1,610 @@
+[
+    {
+      "_id": "phonics_consonant_basic_b_001",
+      "letter": "b",
+      "phonetic": "/b/",
+      "pronunciation_rule": "字母 'b' 发 /b/ 音。双唇闭合，声带振动",
+      "subtype": "basic",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_basic_d_001",
+      "letter": "d",
+      "phonetic": "/d/",
+      "pronunciation_rule": "字母 'd' 发 /d/ 音。舌尖抵住上齿龈，声带振动",
+      "subtype": "basic",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_basic_f_001",
+      "letter": "f",
+      "phonetic": "/f/",
+      "pronunciation_rule": "字母 'f' 或 'ff' 发 /f/ 音。上齿轻触下唇，送气",
+      "subtype": "basic",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_basic_g_001",
+      "letter": "g",
+      "phonetic": "/g/",
+      "pronunciation_rule": "字母 'g' 通常发硬音 /g/。舌后部抵住软腭，声带振动",
+      "subtype": "basic",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_basic_l_001",
+      "letter": "l",
+      "phonetic": "/l/",
+      "pronunciation_rule": "字母 'l' 或 'll' 发 /l/ 音。舌尖抵住上齿龈，气流从舌两侧通过",
+      "subtype": "basic",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_basic_m_001",
+      "letter": "m",
+      "phonetic": "/m/",
+      "pronunciation_rule": "字母 'm' 发 /m/ 音。双唇闭合，气流从鼻腔通过",
+      "subtype": "basic",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_basic_n_001",
+      "letter": "n",
+      "phonetic": "/n/",
+      "pronunciation_rule": "字母 'n' 发 /n/ 音。舌尖抵住上齿龈，气流从鼻腔通过",
+      "subtype": "basic",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_basic_h_001",
+      "letter": "h",
+      "phonetic": "/h/",
+      "pronunciation_rule": "字母 'h' 发 /h/ 音。口微张，送气音",
+      "subtype": "basic",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_basic_p_001",
+      "letter": "p",
+      "phonetic": "/p/",
+      "pronunciation_rule": "字母 'p' 发 /p/ 音。双唇闭合，不送气，声带不振动",
+      "subtype": "basic",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_basic_s_001",
+      "letter": "s",
+      "phonetic": "/s/",
+      "pronunciation_rule": "字母 's' 或 'ss' 发 /s/ 音。舌尖接近上齿龈，气流从中间通过",
+      "subtype": "basic",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_basic_t_001",
+      "letter": "t",
+      "phonetic": "/t/",
+      "pronunciation_rule": "字母 't' 发 /t/ 音。舌尖抵住上齿龈，不送气，声带不振动",
+      "subtype": "basic",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_basic_w_001",
+      "letter": "w",
+      "phonetic": "/w/",
+      "pronunciation_rule": "字母 'w' 发 /w/ 音。双唇收圆，声带振动",
+      "subtype": "basic",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_basic_y_001",
+      "letter": "y",
+      "phonetic": "/j/",
+      "pronunciation_rule": "字母 'y' 在词首通常发辅音 /j/。舌面抬高接近硬腭，声带振动",
+      "subtype": "basic",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_basic_z_001",
+      "letter": "z",
+      "phonetic": "/z/",
+      "pronunciation_rule": "字母 'z' 或 'zz' 发 /z/ 音。舌尖接近上齿龈，声带振动",
+      "subtype": "basic",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_digraph_ch_001",
+      "letter": "ch",
+      "phonetic": "/tʃ/",
+      "pronunciation_rule": "字母组合 'ch' 或 'tch' 发 /tʃ/ 音。舌尖抵住上齿龈后，迅速松开",
+      "subtype": "digraph",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_digraph_sh_001",
+      "letter": "sh",
+      "phonetic": "/ʃ/",
+      "pronunciation_rule": "字母组合 'sh' 发 /ʃ/ 音。舌面抬高，气流从舌面和硬腭之间通过",
+      "subtype": "digraph",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_basic_c_001",
+      "letter": "c",
+      "phonetic": "/k/",
+      "pronunciation_rule": "字母 'c' 在 a, o, u 前通常发硬音 /k/",
+      "subtype": "basic",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_soft_c_001",
+      "letter": "c",
+      "phonetic": "/s/",
+      "pronunciation_rule": "字母 'c' 在 e, i, y 前通常发软音 /s/ (也写作 'ce', 'ci', 'cy')",
+      "subtype": "soft",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_basic_k_001",
+      "letter": "k",
+      "phonetic": "/k/",
+      "pronunciation_rule": "字母 'k' 发 /k/ 音 (与硬音 'c' 相同)",
+      "subtype": "basic",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_basic_j_001",
+      "letter": "j",
+      "phonetic": "/dʒ/",
+      "pronunciation_rule": "字母 'j' 发 /dʒ/ 音。舌尖抵住上齿龈后，声带振动并松开",
+      "subtype": "basic",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_basic_r_001",
+      "letter": "r",
+      "phonetic": "/r/",
+      "pronunciation_rule": "字母 'r' 发 /r/ 音。舌尖卷起但不触碰上颚",
+      "subtype": "basic",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_basic_v_001",
+      "letter": "v",
+      "phonetic": "/v/",
+      "pronunciation_rule": "字母 'v' 发 /v/ 音。上齿轻触下唇，声带振动",
+      "subtype": "basic",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_basic_x_001",
+      "letter": "x",
+      "phonetic": "/ks/",
+      "pronunciation_rule": "字母 'x' 或字母组合 'cks' (通常在短元音后) 发 /ks/ 音",
+      "subtype": "basic",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_blend_dr_001",
+      "letter": "dr",
+      "phonetic": "/dr/",
+      "pronunciation_rule": "辅音丛 'dr' 连续发 /d/ 和 /r/ 两个音",
+      "subtype": "blend",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_blend_tr_001",
+      "letter": "tr",
+      "phonetic": "/tr/",
+      "pronunciation_rule": "辅音丛 'tr' 连续发 /t/ 和 /r/ 两个音",
+      "subtype": "blend",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_digraph_th_001",
+      "letter": "th",
+      "phonetic": "/θ/",
+      "pronunciation_rule": "字母组合 'th' 发清音 /θ/。舌尖轻抵上下齿之间，不振动声带",
+      "subtype": "digraph",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_digraph_th_002",
+      "letter": "th",
+      "phonetic": "/ð/",
+      "pronunciation_rule": "字母组合 'th' 发浊音 /ð/。舌尖轻抵上下齿之间，振动声带",
+      "subtype": "digraph",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_vowel_short_a_001",
+      "letter": "a",
+      "phonetic": "/æ/",
+      "pronunciation_rule": "字母 'a' 在闭音节中通常发短元音 /æ/。嘴巴张开，舌头平放",
+      "subtype": "short",
+      "type": "vowels"
+    },
+    {
+      "_id": "phonics_vowel_short_e_001",
+      "letter": "e",
+      "phonetic": "/ɛ/",
+      "pronunciation_rule": "字母 'e' 在闭音节中通常发短元音 /ɛ/ (有时也写作 /e/)",
+      "subtype": "short",
+      "type": "vowels"
+    },
+    {
+      "_id": "phonics_vowel_short_i_001",
+      "letter": "i",
+      "phonetic": "/ɪ/",
+      "pronunciation_rule": "字母 'i' 在闭音节中通常发短元音 /ɪ/。嘴微微张开，舌头稍微抬高",
+      "subtype": "short",
+      "type": "vowels"
+    },
+    {
+      "_id": "phonics_vowel_short_o_001",
+      "letter": "o",
+      "phonetic": "/ɒ/",
+      "pronunciation_rule": "字母 'o' 在闭音节中通常发短元音 /ɒ/ (英音) 或 /ɑː/ (美音)。嘴唇圆形张开",
+      "subtype": "short",
+      "type": "vowels"
+    },
+    {
+      "_id": "phonics_vowel_short_u_001",
+      "letter": "u",
+      "phonetic": "/ʌ/",
+      "pronunciation_rule": "字母 'u' 在闭音节中通常发短元音 /ʌ/。嘴张开，舌头放松",
+      "subtype": "short",
+      "type": "vowels"
+    },
+    {
+      "_id": "phonics_vowel_long_ae_ai_ay_ey_001",
+      "letter": "a-e",
+      "phonetic": "/eɪ/",
+      "pronunciation_rule": "字母组合 'a_e', 'ai', 'ay', 'ey' 通常发长元音 /eɪ/",
+      "subtype": "long",
+      "type": "vowels"
+    },
+    {
+      "_id": "phonics_vowel_long_ee_ea_e_y_001",
+      "letter": "ea",
+      "phonetic": "/iː/",
+      "pronunciation_rule": "字母组合 'ea', 'ee', 'e', 'y' (在词尾) 通常发长元音 /iː/",
+      "subtype": "long",
+      "type": "vowels"
+    },
+    {
+      "_id": "phonics_vowel_long_ie_igh_i_y_ye_001",
+      "letter": "i-e",
+      "phonetic": "/aɪ/",
+      "pronunciation_rule": "字母组合 'i_e', 'igh', 'i', 'y', 'ye' 通常发长元音 /aɪ/",
+      "subtype": "long",
+      "type": "vowels"
+    },
+    {
+      "_id": "phonics_vowel_long_oe_oa_o_ow_001",
+      "letter": "o-e",
+      "phonetic": "/əʊ/",
+      "pronunciation_rule": "字母组合 'o_e', 'oa', 'o', 'ow' 通常发长元音 /əʊ/ (英音) 或 /oʊ/ (美音)",
+      "subtype": "long",
+      "type": "vowels"
+    },
+    {
+      "_id": "phonics_vowel_long_ue_ew_ui_001",
+      "letter": "u-e",
+      "phonetic": "/uː/",
+      "pronunciation_rule": "字母组合 'u_e', 'ue', 'ew', 'ui', 'oo' 通常发长元音 /uː/ (或 /juː/)",
+      "subtype": "long",
+      "type": "vowels"
+    },
+    {
+      "_id": "phonics_vowel_short_oo_ou_u_001",
+      "letter": "oo",
+      "phonetic": "/ʊ/",
+      "pronunciation_rule": "字母组合 'oo', 'ou', 'u' 有时发短元音 /ʊ/",
+      "subtype": "short",
+      "type": "vowels"
+    },
+    {
+      "_id": "phonics_vowel_diphthong_ow_ou_001",
+      "letter": "ow",
+      "phonetic": "/aʊ/",
+      "pronunciation_rule": "字母组合 'ow', 'ou' 通常发双元音 /aʊ/",
+      "subtype": "diphthong",
+      "type": "vowels"
+    },
+    {
+      "_id": "phonics_vowel_rcontrolled_ar_are_001",
+      "letter": "ar",
+      "phonetic": "/ɑːr/",
+      "pronunciation_rule": "字母组合 'ar' 或 'are' (词尾) 发 /ɑːr/ 音",
+      "subtype": "r_controlled",
+      "type": "vowels"
+    },
+    {
+      "_id": "phonics_vowel_rcontrolled_er_ir_ur_or_ear_001",
+      "letter": "er",
+      "phonetic": "/ɜːr/",
+      "pronunciation_rule": "字母组合 'er', 'ir', 'ur', 'or' (在 w 后), 'ear' 通常发 /ɜːr/ 音",
+      "subtype": "r_controlled",
+      "type": "vowels"
+    },
+    {
+      "_id": "phonics_vowel_rcontrolled_or_001",
+      "letter": "or",
+      "phonetic": "/ɔːr/",
+      "pronunciation_rule": "字母组合 'or' 通常发 /ɔːr/ 音",
+      "subtype": "r_controlled",
+      "type": "vowels"
+    },
+    {
+      "_id": "phonics_vowel_rcontrolled_air_ear_ere_eir_001",
+      "letter": "air",
+      "phonetic": "/ɛər/",
+      "pronunciation_rule": "字母组合 'air', 'ear', 'ere', 'eir' 通常发 /ɛər/ 音 (英音) 或 /ɛr/ (美音)",
+      "subtype": "r_controlled",
+      "type": "vowels"
+    },
+    {
+      "_id": "phonics_vowel_team_aw_al_001",
+      "letter": "aw",
+      "phonetic": "/ɔː/",
+      "pronunciation_rule": "字母组合 'aw', 'al', 'au' 通常发 /ɔː/ 音",
+      "subtype": "vowel_team",
+      "type": "vowels"
+    },
+    {
+      "_id": "phonics_consonant_digraph_ck_001",
+      "letter": "ck",
+      "phonetic": "/k/",
+      "pronunciation_rule": "字母组合 'ck' 通常出现在短元音后，发 /k/ 音",
+      "subtype": "digraph",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_soft_g_001",
+      "letter": "g",
+      "phonetic": "/dʒ/",
+      "pronunciation_rule": "字母 'g' 在 e, i, y 前通常发软音 /dʒ/ (也写作 'ge', 'gi', 'gy')",
+      "subtype": "soft",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_vowel_rcontrolled_ear_eer_ere_001",
+      "letter": "ear",
+      "phonetic": "/ɪər/",
+      "pronunciation_rule": "字母组合 'ear', 'eer', 'ere' 通常发 /ɪər/ 音 (英音) 或 /ɪr/ (美音)",
+      "subtype": "r_controlled",
+      "type": "vowels"
+    },
+    {
+      "_id": "phonics_consonant_silent_gn_001",
+      "letter": "gn",
+      "phonetic": "/n/",
+      "pronunciation_rule": "字母组合 'gn' 在词首时，'g' 不发音，只发 /n/ 音",
+      "subtype": "silent",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_silent_kn_001",
+      "letter": "kn",
+      "phonetic": "/n/",
+      "pronunciation_rule": "字母组合 'kn' 在词首时，'k' 不发音，只发 /n/ 音",
+      "subtype": "silent",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_digraph_ng_001",
+      "letter": "ng",
+      "phonetic": "/ŋ/",
+      "pronunciation_rule": "字母组合 'ng' 通常在词尾发 /ŋ/ 音",
+      "subtype": "digraph",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_vowel_diphthong_oi_oy_001",
+      "letter": "oi",
+      "phonetic": "/ɔɪ/",
+      "pronunciation_rule": "字母组合 'oi', 'oy' 通常发双元音 /ɔɪ/",
+      "subtype": "diphthong",
+      "type": "vowels"
+    },
+    {
+      "_id": "phonics_consonant_digraph_qu_001",
+      "letter": "qu",
+      "phonetic": "/kw/",
+      "pronunciation_rule": "字母组合 'qu' 通常发 /kw/ 音",
+      "subtype": "digraph",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_basic_s_voiced_001",
+      "letter": "s",
+      "phonetic": "/z/",
+      "pronunciation_rule": "字母 's' 在某些情况下发浊音 /z/ (例如在两个元音之间或词尾)",
+      "subtype": "basic",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_vowel_rcontrolled_ure_001",
+      "letter": "ure",
+      "phonetic": "/ʊər/",
+      "pronunciation_rule": "字母组合 'ure' 通常发 /ʊər/ 音 (英音) 或 /ʊr/ (美音)",
+      "subtype": "r_controlled",
+      "type": "vowels"
+    },
+    {
+      "_id": "phonics_consonant_digraph_wh_001",
+      "letter": "wh",
+      "phonetic": "/hw/",
+      "pronunciation_rule": "字母组合 'wh' 通常发 /hw/ 或 /w/ 音",
+      "subtype": "digraph",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_silent_wr_001",
+      "letter": "wr",
+      "phonetic": "/r/",
+      "pronunciation_rule": "字母组合 'wr' 在词首时，'w' 不发音，只发 /r/ 音",
+      "subtype": "silent",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_digraph_ph_001",
+      "letter": "ph",
+      "phonetic": "/f/",
+      "pronunciation_rule": "字母组合 'ph' 通常发 /f/ 音",
+      "subtype": "digraph",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_blend_bl_001",
+      "letter": "bl",
+      "phonetic": "/bl/",
+      "pronunciation_rule": "辅音丛 'bl' 连续发 /b/ 和 /l/ 两个音",
+      "subtype": "blend",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_blend_cl_001",
+      "letter": "cl",
+      "phonetic": "/kl/",
+      "pronunciation_rule": "辅音丛 'cl' 连续发 /k/ 和 /l/ 两个音",
+      "subtype": "blend",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_blend_fl_001",
+      "letter": "fl",
+      "phonetic": "/fl/",
+      "pronunciation_rule": "辅音丛 'fl' 连续发 /f/ 和 /l/ 两个音",
+      "subtype": "blend",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_blend_gl_001",
+      "letter": "gl",
+      "phonetic": "/gl/",
+      "pronunciation_rule": "辅音丛 'gl' 连续发 /g/ 和 /l/ 两个音",
+      "subtype": "blend",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_blend_pl_001",
+      "letter": "pl",
+      "phonetic": "/pl/",
+      "pronunciation_rule": "辅音丛 'pl' 连续发 /p/ 和 /l/ 两个音",
+      "subtype": "blend",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_blend_sl_001",
+      "letter": "sl",
+      "phonetic": "/sl/",
+      "pronunciation_rule": "辅音丛 'sl' 连续发 /s/ 和 /l/ 两个音",
+      "subtype": "blend",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_blend_br_001",
+      "letter": "br",
+      "phonetic": "/br/",
+      "pronunciation_rule": "辅音丛 'br' 连续发 /b/ 和 /r/ 两个音",
+      "subtype": "blend",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_blend_cr_001",
+      "letter": "cr",
+      "phonetic": "/kr/",
+      "pronunciation_rule": "辅音丛 'cr' 连续发 /k/ 和 /r/ 两个音",
+      "subtype": "blend",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_blend_fr_001",
+      "letter": "fr",
+      "phonetic": "/fr/",
+      "pronunciation_rule": "辅音丛 'fr' 连续发 /f/ 和 /r/ 两个音",
+      "subtype": "blend",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_blend_gr_001",
+      "letter": "gr",
+      "phonetic": "/gr/",
+      "pronunciation_rule": "辅音丛 'gr' 连续发 /g/ 和 /r/ 两个音",
+      "subtype": "blend",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_blend_pr_001",
+      "letter": "pr",
+      "phonetic": "/pr/",
+      "pronunciation_rule": "辅音丛 'pr' 连续发 /p/ 和 /r/ 两个音",
+      "subtype": "blend",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_blend_sc_001",
+      "letter": "sc",
+      "phonetic": "/sk/",
+      "pronunciation_rule": "辅音丛 'sc' 通常连续发 /s/ 和 /k/ 两个音",
+      "subtype": "blend",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_blend_sk_001",
+      "letter": "sk",
+      "phonetic": "/sk/",
+      "pronunciation_rule": "辅音丛 'sk' 连续发 /s/ 和 /k/ 两个音",
+      "subtype": "blend",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_blend_sm_001",
+      "letter": "sm",
+      "phonetic": "/sm/",
+      "pronunciation_rule": "辅音丛 'sm' 连续发 /s/ 和 /m/ 两个音",
+      "subtype": "blend",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_blend_sn_001",
+      "letter": "sn",
+      "phonetic": "/sn/",
+      "pronunciation_rule": "辅音丛 'sn' 连续发 /s/ 和 /n/ 两个音",
+      "subtype": "blend",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_blend_sp_001",
+      "letter": "sp",
+      "phonetic": "/sp/",
+      "pronunciation_rule": "辅音丛 'sp' 连续发 /s/ 和 /p/ 两个音",
+      "subtype": "blend",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_blend_st_001",
+      "letter": "st",
+      "phonetic": "/st/",
+      "pronunciation_rule": "辅音丛 'st' 连续发 /s/ 和 /t/ 两个音",
+      "subtype": "blend",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_consonant_blend_sw_001",
+      "letter": "sw",
+      "phonetic": "/sw/",
+      "pronunciation_rule": "辅音丛 'sw' 连续发 /s/ 和 /w/ 两个音",
+      "subtype": "blend",
+      "type": "consonants"
+    },
+    {
+      "_id": "phonics_vowel_schwa_001",
+      "letter": "a",
+      "phonetic": "/ə/",
+      "pronunciation_rule": "非重读元音字母 (a, e, i, o, u, ai 等) 可能发 Schwa 音 /ə/",
+      "subtype": "schwa",
+      "type": "vowels"
+    }
+  ]

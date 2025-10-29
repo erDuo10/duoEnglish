@@ -1,0 +1,103 @@
+/* components/duo-learning-progress-day/duo-learning-progress-day.wxss */
+.progress-card {
+  width: 120px; /* 方形组件宽度 */
+  height: 120px; /* 方形组件高度 */
+  position: relative;
+  box-sizing: border-box;
+  border: 1px solid #f0f0f0; /* 可选的卡片外边框 */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; /* 确保边框不会溢出 */
+  border-radius: 8px; /* 轻微圆角 */
+  background-color: #fff; /* 卡片背景 */
+}
+
+.progress-card .day-number {
+  font-size: 36px;
+  font-weight: bold;
+  color: #333;
+  z-index: 1; /* 确保数字在边框之上 */
+}
+
+.progress-card .top-border, .progress-card .bottom-border { height: 10px; }
+.progress-card .left-border, .progress-card .right-border { width: 10px; }
+
+/* small 尺寸的样式覆盖 */
+.progress-card.small {
+  width: 88rpx;
+  height: 88rpx;
+  border-radius: 8rpx;
+}
+.progress-card.small .day-number {
+  font-size: 30rpx;
+  font-weight: 400;
+}
+.progress-card.small .top-border,
+.progress-card.small .bottom-border {
+  height: 6rpx;
+}
+.progress-card.small .left-border,
+.progress-card.small .right-border {
+  width: 6rpx;
+}
+
+
+
+.border {
+  position: absolute;
+  box-sizing: border-box;
+}
+
+.top-border {
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 10px; /* 边框厚度 */
+}
+
+.right-border {
+  top: 0;
+  right: 0;
+  width: 10px; /* 边框厚度 */
+  height: 100%;
+  display: flex;
+  flex-direction: column; /* 垂直排列两个半边 */
+}
+
+.bottom-border {
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 10px; /* 边框厚度 */
+  display: flex;
+  flex-direction: row; /* 水平排列两个半边 */
+}
+
+.left-border {
+  top: 0;
+  left: 0;
+  width: 10px; /* 边框厚度 */
+  height: 100%;
+}
+
+.half-border {
+  flex: 1; /* 平分父容器空间 */
+  box-sizing: border-box;
+}
+
+/* 特殊处理：右边框的上下半部分 */
+.right-border .top-half {
+  height: 50%;
+}
+.right-border .bottom-half {
+  height: 50%;
+}
+
+/* 特殊处理：下边框的左右半部分 */
+.bottom-border .left-half {
+  width: 50%;
+}
+.bottom-border .right-half {
+  width: 50%;
+}

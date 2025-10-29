@@ -1,0 +1,60 @@
+.segmented-progress-container {
+  width: 100%;
+  margin-bottom: 20rpx;
+}
+
+.segmented-progress-bar {
+  display: flex;
+  height: 10rpx;
+  border-radius: 5rpx;
+  overflow: hidden;
+  background-color: #f0f0f0;
+}
+
+.segment {
+  position: relative;
+  height: 100%;
+}
+
+.phonics-segment {
+  background-color: #f0f4ff;
+}
+
+.vocabulary-segment {
+  background-color: #f0fff4;
+}
+
+.story-segment {
+  background-color: #fff0f4;
+}
+
+.segment-fill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  border-radius: 5rpx;
+}
+
+.phonics-segment .segment-fill {
+  background-color: #3a86ff;
+}
+
+.vocabulary-segment .segment-fill {
+  background-color: #4caf50;
+}
+
+.story-segment .segment-fill {
+  background-color: #ff3a86;
+}
+
+.segment-labels {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 5rpx;
+}
+
+.segment-label {
+  font-size: 20rpx;
+  color: #999;
+}

@@ -1,0 +1,8 @@
+{
+  "usingComponents": {
+    "pronunciation-practice": "/components/pronunciation-practice/index",
+    "pronunciation-story-practice": "/components/pronunciation-story-practice/index",
+    "task-selector-modal": "/components/task-selector-modal/index"
+  },
+  "navigationBarTitleText": "发音练习"
+}

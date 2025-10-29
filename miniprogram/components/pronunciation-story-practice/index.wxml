@@ -1,0 +1,78 @@
+<!--components/pronunciation-story-practice/index.wxml-->
+<view class="pronunciation-story-practice">
+  <!-- **新增：全文预览模式** -->
+  <view wx:if="{{!inPracticeMode}}" class="story-preview-card">
+    <view class="preview-title">故事预览</view>
+    <scroll-view scroll-y="true" class="preview-content-scroll">
+      <text class="preview-content">{{fullStoryContent || '加载中...'}}</text>
+    </scroll-view>
+    <view class="preview-actions">
+      <button class="btn-play-full" bindtap="onAudioPlay" disabled="{{!storyAudioUrl}}">
+         <text class="icon">🔊</text> 播放全文
+      </button>
+      <button class="btn-start-practice" bindtap="startSegmentPractice" disabled="{{!storySegments.length}}">
+         开始练习
+      </button>
+    </view>
+  </view>
+
+  <!-- **修改：分段练习模式，用 wx:else 包裹** -->
+  <view wx:else class="practice-card">
+    <!-- 当前段落显示区域 -->
+    <view class="segment-display">
+      <text class="segment-text">{{currentSegment || '加载中...'}}</text>
+      <!-- (可选) 播放整段音频按钮 -->
+      <!--
+      <view class="audio-play-button" bindtap="onAudioPlay">
+        <text class="icon">🔊</text>
+      </view>
+      -->
+    </view>
+
+    <!-- SOE 评测反馈区域 (与单词练习组件一致) -->
+    <view class="soe-feedback {{feedbackColorClass}}">
+      <block wx:if="{{feedbackText}}">
+          <view class="feedback-score" wx:if="{{suggestedScore !== null}}">得分: {{suggestedScore}}</view>
+          <view class="feedback-text">{{feedbackText}}</view>
+          <view class="feedback-details" wx:if="{{pronAccuracy !== null}}">
+              准确度: {{pronAccuracy}} | 流利度: {{pronFluency}} | 完整度: {{pronCompletion}}
+          </view>
+      </block>
+      <view class="feedback-placeholder" wx:else>请按住按钮录音</view>
+    </view>
+
+    <!-- 录音按钮 (与单词练习组件一致) -->
+    <view class="record-section">
+      <button
+        class="btn-record {{isRecording ? 'recording' : ''}}"
+        bindlongpress="startRecording"
+        bindtouchend="stopRecording"
+        disabled="{{!currentSegment}}"
+      >
+        <text class="icon">🎤</text> {{recordBtnText}}
+      </button>
+    </view>
+
+     <!-- 操作按钮区域 (与单词练习组件一致) -->
+     <view class="action-buttons" wx:if="{{showNextButton || showFinishButtons}}">
+       <!-- 下一个按钮 -->
+       <button wx:if="{{showNextButton}}" class="btn-next" bindtap="nextSegment">下一个 <text class="icon">›</text></button>
+       <!-- 完成/重试按钮 -->
+       <view wx:if="{{showFinishButtons}}" class="finish-buttons">
+          <button class="btn-retry-practice" bindtap="retryPractice">重头开始</button>
+          <button class="btn-complete-practice" bindtap="completePractice">完成练习</button>
+       </view>
+     </view>
+
+      <!-- 进度条 (与单词练习组件一致) -->
+     <view class="progress-container" wx:if="{{totalSegments > 0}}">
+       <text class="progress-text">{{currentIndex + 1}} / {{totalSegments}}</text>
+       <progress-bar
+         value="{{currentIndex + 1}}"
+         max="{{totalSegments || 1}}"
+         color="#4080ff"
+         showInfo="{{false}}"
+       />
+     </view>
+  </view>
+</view>

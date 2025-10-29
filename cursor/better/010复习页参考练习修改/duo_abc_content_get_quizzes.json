@@ -1,0 +1,70 @@
+{
+    "code": 0,
+    "message": "动态生成测验题目成功",
+    "data": {
+        "list": [
+            {
+                "_id": "atomic_wm_word_top_001_47",
+                "original_word_id": "word_top_001",
+                "phonics_rule_ids": [
+                    "phonics_consonant_basic_t_001"
+                ],
+                "question_type": "word_to_mean",
+                "question_stem": "top",
+                "options": [
+                    {
+                        "value": "适合",
+                        "text": "适合"
+                    },
+                    {
+                        "value": "野生的",
+                        "text": "野生的"
+                    },
+                    {
+                        "value": "踢",
+                        "text": "踢"
+                    },
+                    {
+                        "value": "顶部",
+                        "text": "顶部"
+                    }
+                ],
+                "correct_answer_value": "顶部",
+                "difficulty": 1.1,
+                "explanation": ""
+            },
+            {
+                "_id": "atomic_wm_word_dot_001_68",
+                "original_word_id": "word_dot_001",
+                "phonics_rule_ids": [
+                    "phonics_consonant_basic_d_001"
+                ],
+                "question_type": "word_to_mean",
+                "question_stem": "dot",
+                "options": [
+                    {
+                        "value": "混合",
+                        "text": "混合"
+                    },
+                    {
+                        "value": "游泳池",
+                        "text": "游泳池"
+                    },
+                    {
+                        "value": "水果",
+                        "text": "水果"
+                    },
+                    {
+                        "value": "点",
+                        "text": "点"
+                    }
+                ],
+                "correct_answer_value": "点",
+                "difficulty": 1.1,
+                "explanation": ""
+            }
+        ]   
+
+    }
+    
+}    

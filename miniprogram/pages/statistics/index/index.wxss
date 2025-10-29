@@ -1,0 +1,291 @@
+/* pages/statistics/index/index.wxss */
+
+.statistics-container {
+  padding: 20rpx;
+  background-color: #f5f7fa;
+  min-height: 100vh;
+}
+
+/* 顶部统计卡片 */
+.stats-cards {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30rpx;
+}
+
+.stat-card {
+  width: 30%;
+  background-color: #e8f0fe;
+  border-radius: 16rpx;
+  padding: 20rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.05);
+}
+
+.stat-icon {
+  font-size: 48rpx;
+  color: #4285f4;
+  margin-bottom: 10rpx;
+}
+
+.stat-label {
+  font-size: 24rpx;
+  color: #666;
+  margin-bottom: 10rpx;
+}
+
+.stat-value {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333;
+}
+
+/* 学习热力图 */
+.heatmap-card {
+  background-color: #fff;
+  border-radius: 16rpx;
+  padding: 30rpx;
+  margin-bottom: 30rpx;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.05);
+}
+
+.card-title {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20rpx;
+}
+
+.heatmap-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+  gap: 8rpx;
+  margin-bottom: 20rpx;
+}
+
+.heatmap-cell {
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 8rpx;
+}
+
+.heatmap-legend {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20rpx;
+}
+
+.legend-text {
+  font-size: 24rpx;
+  color: #999;
+}
+
+.legend-dots {
+  display: flex;
+  margin: 0 10rpx;
+}
+
+.legend-dot {
+  width: 16rpx;
+  height: 16rpx;
+  border-radius: 50%;
+  margin: 0 4rpx;
+}
+
+/* 学习进度 */
+.progress-card {
+  background-color: #fff;
+  border-radius: 16rpx;
+  padding: 30rpx;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.05);
+}
+
+.progress-item {
+  margin-bottom: 30rpx;
+}
+
+.progress-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10rpx;
+}
+
+.progress-icon {
+  width: 48rpx;
+  height: 48rpx;
+  border-radius: 8rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 16rpx;
+  color: #fff;
+}
+
+.phonics {
+  background-color: #4285f4;
+}
+
+.words {
+  background-color: #34a853;
+}
+
+.stories {
+  background-color: #ea4335;
+}
+
+.conversations {
+  background-color: #fbbc05;
+}
+
+.progress-title {
+  font-size: 28rpx;
+  font-weight: 500;
+  color: #333;
+  flex: 1;
+}
+
+.view-all {
+  font-size: 24rpx;
+  color: #4285f4;
+}
+
+.progress-info {
+  font-size: 24rpx;
+  color: #666;
+  margin-bottom: 8rpx;
+  margin-left: 64rpx;
+}
+
+.progress-bar {
+  height: 16rpx;
+  background-color: #f0f0f0;
+  border-radius: 8rpx;
+  overflow: hidden;
+  margin-left: 64rpx;
+}
+
+.progress-fill {
+  height: 100%;
+  background-color: #4285f4;
+  border-radius: 8rpx;
+}
+
+/* 图标字体 */
+@font-face {
+  font-family: 'iconfont';
+  src: url('data:font/woff2;charset=utf-8;base64,d09GMgABAAAAAAOQAAsAAAAAB8AAAANDAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHEIGVgCDHAqDFIJwATYCJAMQCwoABCAFhG0HQRvSBhHVm5HIvkiwOWPwRCzCJqZm/tld9GaS/P9/TfV+f2Z2dvYJkiTRaIlGSCQSJZFIECINUqGRhOTt/tfa9CYhE6bTdDKdxCYhVaE6nU7nz7tO5y6QTqd1Oh2YTvN/Lpe3Zn6/3+by2RtsY3LJIx6NpxNoNW5MFnBBOiDRcwLdJqwI7VxdXUOvkC8YF4hnQHpFrxRyDEXpN2wt4gMY9PSWvgS8978f/8EWPUhqBuPRw6tLBxT+An/ZFf7PUVwEOPw8YNtEximgEE8brSdIwewnSK3+t7iAtFaSX+Av8Mvul93/PyxOILUY9B+eJFkRDYaxCdgFmfiFJYn4hS9J/LKbRNFVnHYDjYBWwCvgHZEk9iaHh8zzQiprb2/fcAt5enxYQr9+bVJBQcvo6Bh5/HhXJEIdYy8ePtwaHt4cGtocGdkSiWwbHd0xPr6r4FBb29jIyNbQUCSyPTKSGh3dOT6+u6CgNRLZEg5vCYe3RiLbxsZ2TkzsLihoCYe3hsNbIpHt4+O7Jyd3FxS0jY5uDYVaw+FtkciO8fE9hYWtY2M7QqG2cHjH+PjeoqL2sbHtoVB7OLxjYmJfcXHH+PiOUKgjHN45MbG/pKRzfHx7KNQZDu+amDhQWto1Pr4tFOoKh3dPThZfutQ9NrYlGOwOh/dMTR2qqOgZH98cDPaEw3unp49UVvaOj28KBnvD4X3T00eqqvomJjYGg33h8P6ZmaM1Nf0TE+uDwf5w+MDMzLHa2oGpqXWBwEA4fHB29nhdXWp6em0gMBgOH5qbO9HQMDQzs9rvHwqHD8/Pn2xsHJ6dXeX3D4fDRxYWTjU1jczNrfT5RsLho4uLp5ubR+fmVvh8o+HwscXFMy0tY/PzK3y+sXD4+NLSudbWiYWF5T7feDh8Ynnl/O7WyaWFZT7fRDh8cmXlQlvb1OLiUp9vMhw+tbp6sa1tanFxic83FQ6fXlu71N4+vbS02OebDodPr69f7uiYWV5e5PPNhMNnNjautLfPLC8v9Plmw+Gzm5tXOztnV1YW+Hxz4fC5ra1rnZ1zq6vzfb75cPj89va1zs751dV5Pt9COHxhZ+d6V9fC2to8n28xHL64u3uzu3txfX2uzz8XCt3Y27vV07O0sTHH51sKh+8AQO9fC/+bPQbAj6XvAPDT6Ifx/0x3Af7XVAXgc/UXDQD4X/YbGCLxv+xKqnzVXwVV1b9lVQrgh1WFMb9iHnwxm1ZVrXQTSfOuaqCVz4JUQjjoLHgCWgEPQKvnCWj1vgZJvTegafAOtPq+Aa1hBKDVjwR0WrOK3RpkEIooNhG0BvYhqecEaeAMUuAK0sQzSAtvIC18gTTxC9LEX0iLYBGdNuKwu4YqRlQEC0jvQVejRVHJpPQN9XkfqbKF8D+kXtdAqcwyvqEXzxGLsSJd9YQEYYIZuIJHME0TcOAKZGkaMJMURSy9alJ6XTV6XQ3qMEQJgQUQ3QfSqmFJOvmm9Bvk8/lIKrNC5j+IejoNSFOxXOQb5BXPg7Fh2iJd6hEkEIxgDLgCHgmZRiZAB1YBsjSaT5hRRCLM0lNNFKlXFcrrN4B2GMdjiCGFHEqoQSv9CDnCcISOUdSULqYmqcvT6TQA') format('woff2');
+}
+
+.iconfont {
+  font-family: "iconfont" !important;
+  font-size: inherit;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-calendar:before {
+  content: "\e6a9";
+}
+
+.icon-time:before {
+  content: "\e65f";
+}
+
+.icon-chart:before {
+  content: "\e63c";
+}
+
+.icon-book:before {
+  content: "\e67c";
+}
+
+.icon-word:before {
+  content: "\e604";
+}
+
+.icon-story:before {
+  content: "\e60a";
+}
+
+.icon-conversation:before {
+  content: "\e655";
+}
+
+/* pages/profile/index/index.wxss */
+/* 在现有样式的基础上添加以下内容 */
+
+/* 学习进度部分 */
+.section-subtitle {
+  font-size: 30rpx;
+  font-weight: 500;
+  color: #333333;
+}
+
+.progress-section {
+  margin-top: 30rpx;
+}
+
+.progress-item {
+  margin-bottom: 30rpx;
+}
+
+.progress-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10rpx;
+}
+
+.progress-icon {
+  width: 48rpx;
+  height: 48rpx;
+  border-radius: 8rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 16rpx;
+  color: #fff;
+}
+
+.phonics {
+  background-color: #4285f4;
+}
+
+.words {
+  background-color: #07C160;
+}
+
+.stories {
+  background-color: #ea4335;
+}
+
+.conversations {
+  background-color: #fbbc05;
+}
+
+.progress-title {
+  font-size: 28rpx;
+  font-weight: 500;
+  color: #333333;
+  flex: 1;
+}
+
+.progress-info {
+  font-size: 24rpx;
+  color: #666666;
+  margin-bottom: 8rpx;
+  margin-left: 64rpx;
+}
+
+/* 图标字体补充 */
+.icon-word:before {
+  content: "🔤";
+}
+
+.icon-story:before {
+  content: "📖";
+}

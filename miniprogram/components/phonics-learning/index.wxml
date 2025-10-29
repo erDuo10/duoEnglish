@@ -1,0 +1,59 @@
+<!--components/phonics-learning/index.wxml-->
+<view class="phonics-learning">
+  <view class="phonics-rule">
+    <!-- 类型标签 -->
+    <view class="rule-header">
+      <view class="type-tags">
+        <view class="type-tag" style="--type-color: {{typeColors[currentRule.type]}}">
+          {{typeMap[currentRule.type] || currentRule.type}}
+        </view>
+        <view class="subtype-tag" style="--type-color: {{typeColors[currentRule.type]}}" 
+              wx:if="{{currentRule.subtypeDisplay}}">
+          {{currentRule.subtypeDisplay}}
+        </view>
+      </view>
+    </view>
+    
+    <!-- 字母和音标展示区域 -->
+    <view class="pronunciation-box" style="--type-color: {{typeColors[currentRule.type]}}">
+      <view class="pronunciation-content">
+        <view class="phonics-letter">{{currentRule.letter}}</view>
+        <view class="phonics-phonetic">{{currentRule.phonetic}}</view>
+      </view>
+      
+      <view class="main-word">
+        <block wx:if="{{processedMainWord.length > 0}}">
+          <text wx:for="{{processedMainWord}}" wx:key="index" wx:for-item="segment"
+                class="word-text {{segment.highlight ? 'highlight-letter' : ''}}"
+                style="{{segment.highlight ? 'color:' + typeColors[currentRule.type] : ''}}">{{segment.text}}</text>
+        </block>
+        <text wx:else class="word-text"> </text>
+      </view>
+      
+      <view class="play-button" 
+            bindtap="handlePlayAudio"
+            hover-class="play-button-hover" 
+            hover-stay-time="100">
+        <image class="audio-icon" src="/images/icons/audio.png" />
+      </view>
+    </view>
+
+    <!-- 发音规则说明 -->
+    <view class="section-title">发音规则</view>
+    <view class="rule-description">{{currentRule.pronunciation_rule}}</view>
+    
+    <!-- 示例单词列表 -->
+    <view class="section-title">示例单词</view>
+    <view class="examples-container">
+      <view class="examples-row">
+        <view class="example-item" wx:for="{{processedExamples}}" wx:key="index" wx:for-item="wordSegments">
+          <block wx:if="{{wordSegments.length > 0}}">
+             <text wx:for="{{wordSegments}}" wx:key="index" wx:for-item="segment"
+                   class="word-text {{segment.highlight ? 'highlight-letter' : ''}}"
+                   style="{{segment.highlight ? 'color:' + typeColors[currentRule.type] : ''}}">{{segment.text}}</text>
+          </block>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>

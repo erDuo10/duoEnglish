@@ -1,0 +1,77 @@
+{
+    "data": [
+        {
+            "id": "phonics_consonant_basic_d_001",
+            "title": "d /d/",
+            "description": "字母 'd' 发 /d/ 音。舌尖抵住上齿龈，声带振动",
+            "letter": "d",
+            "phonetic": "/d/",
+            "audioUrlDB": "cloud://erduo-oneplustwo-3eve8.6572-erduo-oneplustwo-3eve8-1302319177/abc/phonics/d-dip.mp3",
+            "audioUrl": "https://6572-erduo-oneplustwo-3eve8-1302319177.tcb.qcloud.la/abc/phonics/d-dip.mp3",
+            "examples": [
+                "dip",
+                "dad",
+                "dot",
+                "dig",
+                "dog"
+            ],
+            "type": "consonants",
+            "subtype": "basic",
+            "highlight_graphemes": [
+                "d"
+            ],
+            "examples_detailed": [],
+            "completed": false,
+            "expiresAt": 1748401910961
+        },
+        {
+            "id": "phonics_consonant_basic_n_001",
+            "title": "n /n/",
+            "description": "字母 'n' 发 /n/ 音。舌尖抵住上齿龈，气流从鼻腔通过",
+            "letter": "n",
+            "phonetic": "/n/",
+            "audioUrlDB": "cloud://erduo-oneplustwo-3eve8.6572-erduo-oneplustwo-3eve8-1302319177/abc/phonics/n-nap.mp3",
+            "audioUrl": "https://6572-erduo-oneplustwo-3eve8-1302319177.tcb.qcloud.la/abc/phonics/n-nap.mp3",
+            "examples": [
+                "nap",
+                "nut",
+                "net",
+                "nod",
+                "not"
+            ],
+            "type": "consonants",
+            "subtype": "basic",
+            "highlight_graphemes": [
+                "n"
+            ],
+            "examples_detailed": [],
+            "completed": false,
+            "expiresAt": 1748401910961
+        },
+        {
+            "id": "phonics_consonant_basic_t_001",
+            "title": "t /t/",
+            "description": "字母 't' 发 /t/ 音。舌尖抵住上齿龈，不送气，声带不振动",
+            "letter": "t",
+            "phonetic": "/t/",
+            "audioUrlDB": "cloud://erduo-oneplustwo-3eve8.6572-erduo-oneplustwo-3eve8-1302319177/abc/phonics/t-tuck.mp3",
+            "audioUrl": "https://6572-erduo-oneplustwo-3eve8-1302319177.tcb.qcloud.la/abc/phonics/t-tuck.mp3",
+            "examples": [
+                "tuck",
+                "ten",
+                "tip",
+                "tap",
+                "tin"
+            ],
+            "type": "consonants",
+            "subtype": "basic",
+            "highlight_graphemes": [
+                "t"
+            ],
+            "examples_detailed": [],
+            "completed": false,
+            "expiresAt": 1748401910961
+        }
+    ],
+    "expiry": 1748999810961
+}

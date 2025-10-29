@@ -1,0 +1,214 @@
+/* components/word-review/index.wxss */
+.word-review {
+  padding: 20rpx 0;
+  width: 100%; /* 保持为100%，由父容器控制实际宽度 */
+}
+
+.section-title {
+  font-size: 36rpx;
+  font-weight: bold;
+  margin-bottom: 20rpx;
+  color: #333;
+}
+
+/* 进度条容器样式 */
+.progress-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 20rpx 0 40rpx;
+  width: 100%;
+}
+
+.progress-text {
+  font-size: 28rpx;
+  color: #666666;
+  margin-bottom: 10rpx;
+}
+
+/* 自定义卡片样式 */
+.custom-word-card {
+  width: 100%;
+  margin: 0 auto 30rpx;
+}
+
+/* 复习内容样式 */
+.review-content {
+  margin-top: 40rpx;
+  width: 100%;
+}
+
+.review-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fff;
+  padding: 30rpx;
+  border-radius: 8rpx;
+  margin-bottom: 20rpx;
+}
+
+.review-item-info {
+  flex: 1;
+}
+
+.review-item-title {
+  font-size: 30rpx;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 8rpx;
+}
+
+.review-item-date {
+  font-size: 24rpx;
+  color: #999;
+}
+
+.btn-review {
+  width: 160rpx;
+  background-color: #fff;
+  color: #4080ff;
+  border: 2rpx solid #4080ff;
+  border-radius: 8rpx;
+  padding: 10rpx 0;
+  font-size: 26rpx;
+  margin-right: 40rpx;
+}
+
+/* 添加复习状态样式 */
+.review-status {
+  font-size: 26rpx;
+  text-align: right;
+  margin-bottom: 8rpx;
+}
+
+.review-status.completed {
+  color: #4CAF50;
+}
+
+.review-status.partial {
+  color: #FF9800;
+}
+
+/* 添加复习操作样式 */
+.review-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.review-action-group {
+  display: flex;
+}
+
+.review-action {
+  font-size: 24rpx;
+  color: #4080ff;
+  text-decoration: underline;
+  margin-left: 20rpx;
+  cursor: pointer;
+}
+
+/* 添加卡片操作按钮样式 */
+.card-actions {
+  display: flex;
+  justify-content: center;
+  gap: 30rpx;
+  margin: 20rpx 0 30rpx;
+}
+
+.btn-unknown, .btn-known {
+  width: 45%;
+  border-radius: 8rpx;
+  padding: 20rpx 0;
+  font-size: 28rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-unknown {
+  background-color: #fff;
+  color: #666;
+  border: 2rpx solid #ddd;
+}
+
+.btn-known {
+  background-color: #4080ff;
+  color: #fff;
+}
+
+.icon {
+  margin-right: 8rpx;
+}
+
+/* 详情查看模式样式 */
+.detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30rpx;
+  text-align: center;
+}
+
+.back-button {
+  font-size: 28rpx;
+  color: #4080ff;
+  display: flex;
+  align-items: center;
+}
+
+.detail-title {
+  font-size: 32rpx;
+  font-weight: bold;
+  flex: 1;
+  text-align: center;
+}
+
+.detail-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20rpx;
+}
+
+.btn-nav {
+  width: 160rpx;
+  background-color: #fff;
+  color: #4080ff;
+  border: 2rpx solid #4080ff;
+  border-radius: 8rpx;
+  padding: 10rpx 0;
+  font-size: 26rpx;
+}
+
+.btn-nav[disabled] {
+  color: #ccc;
+  border-color: #eee;
+}
+
+.nav-progress {
+  font-size: 28rpx;
+  color: #666;
+}
+
+/* ++ 新增/修改 "更换任务" 按钮样式 ++ */
+.btn-change-task-footer {
+  width: calc(100% - 80rpx); /* 左右各留40rpx边距 */
+  max-width: 600rpx; /* 最大宽度，防止在大屏幕上过宽 */
+  margin: 40rpx auto 20rpx auto; /* 上下边距，左右自动居中 */
+  padding: 24rpx 0; /* 增加按钮高度 */
+  font-size: 30rpx;
+  font-weight: 500;
+  color: #fff;
+  background-color: #FF9800; /* 橙色背景 */
+  border: none;
+  border-radius: 12rpx; /* 圆角 */
+  text-align: center;
+  display: block; /* 确保按钮独占一行并居中 */
+  box-shadow: 0 4rpx 12rpx rgba(255, 152, 0, 0.3);
+}
+
+.btn-change-task-footer:active {
+  background-color: #e68a00; /* 点击效果 */
+}

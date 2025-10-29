@@ -1,0 +1,110 @@
+<!--pages/review/index/index.wxml-->
+<view class="container">
+    <!-- Tab Navigation -->
+    <view class="tab-nav">
+        <view class="tab-item {{activeTab === 0 ? 'active' : ''}}" bindtap="switchTab" data-tab="0">单词卡片</view>
+        <view class="tab-item {{activeTab === 1 ? 'active' : ''}}" bindtap="switchTab" data-tab="1">发音复习</view>
+        <view class="tab-item {{activeTab === 2 ? 'active' : ''}}" bindtap="switchTab" data-tab="2">小测验</view>
+    </view>
+
+    <!-- 页面级加载状态 -->
+    <view wx:if="{{isPageLoading}}" class="loading-indicator">页面加载中...</view>
+
+    <!-- 主内容区域 -->
+    <block wx:else>
+        <!-- 任务选择触发按钮 (根据 selectedPlanItem 显示不同文本) -->
+        <!--
+        <view class="task-selector-trigger" bindtap="showTaskModal">
+            <text wx:if="{{selectedPlanItem}}">当前任务: 第 {{selectedPlanItem.day}} 天 - {{selectedPlanItem.title}} (点击更换)</text>
+            <text wx:else>请选择复习任务</text>
+        </view>
+        -->
+
+        <!-- 任务选择弹窗 -->
+        <task-selector-modal
+            wx:if="{{showTaskModal}}"
+            allDayPlanItems="{{allDayPlanItems}}"
+            userProgress="{{userProgress}}"
+            currentSelectedDay="{{selectedPlanItem ? selectedPlanItem.day : (userProgress.current_day || 1)}}" 
+            totalStudyDays="{{allDayPlanItems.length > 0 ? allDayPlanItems[allDayPlanItems.length -1].day : 28}}"
+            activePracticeType="{{ activeTab === 2 ? 'quiz_review_context' : 'phonics' }}" 
+            bind:confirm="handleTaskSelected"
+            bind:cancel="hideTaskModal"
+        />
+
+        <!-- 内容加载状态 (单词/测验列表) -->
+        <view wx:if="{{ (activeTab === 0 || activeTab === 1) && isWordListLoading }}" class="loading-indicator">单词加载中...</view>
+        <view wx:if="{{ activeTab === 2 && isQuizLoading }}" class="loading-indicator">测验加载中...</view>
+
+        <!-- 使用tab-content容器统一控制宽度 -->
+        <view class="tab-content" wx:if="{{isContentLoaded && selectedPlanItem}}"> 
+            <!-- 复习状态提示 - 只对单词复习和发音复习显示 -->
+            <view wx:if="{{reviewCompleted && !isWordListLoading && !isQuizLoading && (activeTab === 0 || activeTab === 1)}}" class="review-status completed">
+                <view class="status-icon">✓</view>
+                <view class="status-text">本次复习已完成</view>
+                <view class="status-tip">可以选择其他任务继续复习</view>
+                <!-- 添加更换任务按钮 -->
+                <view class="status-actions">
+                    <button class="btn-change-task" bindtap="handleChangeTaskRequested">更换任务</button>
+                </view>
+            </view>
+            
+            <!-- 提交状态提示 -->
+            <view wx:if="{{isSubmitting}}" class="review-status submitting">
+                <view class="status-icon">⏳</view>
+                <view class="status-text">正在保存学习记录...</view>
+            </view>
+            
+            <block wx:else>
+                <!-- 单词复习 Tab -->
+                <word-review
+                    id="word-review"
+                    wx:if="{{activeTab === 0 && !reviewCompleted && !isSubmitting}}"
+                    wordList="{{wordList}}"
+                    currentIndex="{{currentWordIndex}}"
+                    totalWords="{{wordList.length}}"
+                    bind:mark="handleWordMark"
+                    bind:audioplay="handleAudioPlay"
+                    bind:requestchangetask="handleChangeTaskRequested" 
+                    isWordListLoading="{{isWordListLoading}}"
+                />
+
+                <!-- 发音复习 Tab -->
+                <pronunciation-review
+                    id="pronunciation-review"
+                    wx:if="{{activeTab === 1 && !reviewCompleted && !isSubmitting}}"
+                    wordList="{{wordList}}"
+                    currentIndex="{{currentPronunciationIndex}}"
+                    totalWords="{{wordList.length}}"
+                    soeAppId="soe_1009662" 
+                    bind:audioplay="handleAudioPlay"
+                    bind:pronunciationevaluated="handlePronunciationEvaluated"
+                    bind:requestnext="handleRequestNextPronunciation"
+                    bind:completereview="handleCompletePronunciationReview"
+                    bind:requestchangetask="handleChangeTaskRequested"
+                    isWordListLoading="{{isWordListLoading}}"
+                />
+
+                <!-- 小测验 Tab - 允许在完成状态下显示详情 -->
+                <quiz-review
+                    id="quiz-review"
+                    wx:if="{{activeTab === 2}}"
+                    questions="{{quizQuestions}}"
+                    quizTitle="{{quizTitle}}"
+                    quizId="{{quizId}}"
+                    historyQuizzes="{{historyQuizzes}}"
+                    isQuizCompleted="{{quizCompleted}}"
+                    bind:submit="handleSubmitQuiz"
+                    bind:viewresult="handleViewQuizDetailResult"
+                    bind:requestchangetask="handleChangeTaskRequested"
+                    isParentLoading="{{isQuizLoading}}"
+                    isHistoryLoading="{{isHistoryLoading}}"
+                />
+            </block>
+        </view>
+        <view wx:elif="{{isContentLoaded && !selectedPlanItem}}" class="empty-tip">
+            请点击上方选择一个复习任务开始。
+        </view>
+
+    </block>
+</view>

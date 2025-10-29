@@ -1,0 +1,66 @@
+{
+    "_id": "quiz_short_a_001",
+    "questions": [
+        {
+            "correctAnswer": "cat",
+            "explanation": "单词 'cat' 中的 'a' 发短元音 /æ/。",
+            "id": "q1_short_a_which_word",
+            "options": [
+                {
+                    "text": "cake",
+                    "value": "cake"
+                },
+                {
+                    "text": "cat",
+                    "value": "cat"
+                },
+                {
+                    "text": "car",
+                    "value": "car"
+                }
+            ],
+            "question": "下列哪个单词包含短元音 'a' 的发音 /æ/？",
+            "type": "multiple-choice"
+        },
+        {
+            "correctAnswer": "cap",
+            "explanation": "'map' 和 'cap' 都以 /æp/ 音结尾。",
+            "id": "q2_short_a_rhyme",
+            "options": [
+                {
+                    "value": "tape",
+                    "text": "tape"
+                },
+                {
+                    "text": "cap",
+                    "value": "cap"
+                },
+                {
+                    "text": "mate",
+                    "value": "mate"
+                }
+            ],
+            "question": "哪个单词与 'map' 押韵？",
+            "type": "multiple-choice"
+        }
+    ],
+    "related_phonics_ids": [
+        "phonics_short_a_001"
+    ],
+    "tags": [
+        "phonics",
+        "short vowel",
+        "a",
+        "review"
+    ],
+    "updated_at": {
+        "$date": "2025-04-21T01:36:48.889Z"
+    },
+    "created_at": {
+        "$date": "2025-04-21T01:36:48.889Z"
+    },
+    "description": "测试短元音 'a' (/æ/) 相关单词",
+    "difficulty": 1.0,
+    "status": "published",
+    "title": "短元音 'a' 测验"
+}

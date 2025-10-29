@@ -1,0 +1,76 @@
+// utils.wxs
+
+/**
+ * 获取进度文本
+ */
+function getProgressText(currentTab) {
+  if (currentTab === 0) {
+    return '拼读规则';
+  } else if (currentTab === 1) {
+    return '单词学习';
+  } else if (currentTab === 2) {
+    return '故事阅读';
+  }
+  return '';
+}
+
+/**
+ * 获取进度计数
+ */
+function getProgressCount(currentIndex, total) {
+  return (currentIndex + 1) + '/' + total;
+}
+
+/**
+ * 判断上一步按钮是否禁用
+ */
+function isPrevDisabled(currentTab, currentRuleIndex) {
+  // 拼读规则模式下，且是第一个规则
+  return currentTab === 0 && currentRuleIndex === 0;
+}
+
+/**
+ * 判断下一步按钮是否禁用
+ */
+function isNextDisabled(currentTab, vocabularyWords, currentWordIndex) {
+  // 单词学习模式下，且当前单词未标记为认识
+  return currentTab === 1 && vocabularyWords[currentWordIndex] && !vocabularyWords[currentWordIndex].known;
+}
+
+/**
+ * 判断是否为最后一个故事
+ */
+function isLastStory(currentStoryIndex, storiesLength) {
+  return currentStoryIndex === storiesLength - 1;
+}
+
+/**
+ * 获取当前进度值
+ */
+function getCurrentProgressValue(currentTab, currentRuleIndex, currentWordIndex, currentStoryIndex, phonicsRulesLength, vocabularyWordsLength) {
+  if (currentTab === 0) {
+    return currentRuleIndex + 1;
+  } else if (currentTab === 1) {
+    return phonicsRulesLength + currentWordIndex + 1;
+  } else if (currentTab === 2) {
+    return phonicsRulesLength + vocabularyWordsLength + currentStoryIndex + 1;
+  }
+  return 1;
+}
+
+/**
+ * 获取总进度值
+ */
+function getTotalProgressValue(phonicsRulesLength, vocabularyWordsLength, storiesLength) {
+  return phonicsRulesLength + vocabularyWordsLength + storiesLength;
+}
+
+module.exports = {
+  getProgressText: getProgressText,
+  getProgressCount: getProgressCount,
+  isPrevDisabled: isPrevDisabled,
+  isNextDisabled: isNextDisabled,
+  isLastStory: isLastStory,
+  getCurrentProgressValue: getCurrentProgressValue,
+  getTotalProgressValue: getTotalProgressValue
+};

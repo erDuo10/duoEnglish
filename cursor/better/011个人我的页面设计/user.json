@@ -1,0 +1,40 @@
+{
+    "_id": "8524406c6836e9a6015c0fed3f5f2449",
+    "open_id": "oS3w85BiYoO5s2flDFOLdmyBh-ss",
+    "nick_name": "新用户",
+    "avatar_url": "",
+    "learning_plan_id": "plan_28days_001",
+    "progress": {
+        "current_day": 8,
+        "completed_days": [1, 2, 3, 4, 5, 6, 7],
+        "last_study_time": {
+            "$date": "2025-05-28T07:26:56.155Z"
+        },
+        "study_dates": [
+            "2025-05-20",
+            "2025-05-21", 
+            "2025-05-22",
+            "2025-05-23",
+            "2025-05-24",
+            "2025-05-27",
+            "2025-05-28"
+        ],
+        "streak_stats": {
+            "current_streak": 2,
+            "longest_streak": 5,
+            "last_study_date": "2025-05-28"
+        }
+    },
+    "statistics": {
+        "total_study_time": 1479,
+        "completed_phonics": 24,
+        "mastered_words": 120,
+        "completed_stories": 9
+    },
+    "created_at": {
+        "$date": "2025-05-28T10:47:02.302Z"
+    },
+    "updated_at": {
+        "$date": "2025-05-28T07:26:56.155Z"
+    }
+}

@@ -1,0 +1,237 @@
+{"_id":"plan_day_001","updated_at":{"$date":"2025-03-25T06:20:43.327Z"},"created_at":{"$date":"2025-03-25T06:20:43.327Z"},"day":1.0,"description":"a-/æ/ 和 b、-/b/的发音规则及相关单词","plan_id":"plan_28days_001","tasks":[{"title":"短元音a 和 基础辅音b ","type":"phonics",
+
+"content_ids":
+
+[
+  
+    "phonics_consonant_basic_b_001"
+ ,
+  
+    "phonics_consonant_basic_d_001"
+ ,
+  
+    "phonics_consonant_basic_f_001"
+ ,
+  
+    "phonics_consonant_basic_g_001"
+ ,
+  
+    "phonics_consonant_basic_l_001"
+ ,
+  
+    "phonics_consonant_basic_m_001"
+ ,
+  
+    "phonics_consonant_basic_n_001"
+ ,
+  
+    "phonics_consonant_basic_h_001"
+ ,
+  
+    "phonics_consonant_basic_p_001"
+ ,
+  
+    "phonics_consonant_basic_s_001"
+ ,
+  
+    "phonics_consonant_basic_t_001"
+ ,
+  
+    "phonics_consonant_basic_w_001"
+ ,
+  
+    "phonics_consonant_basic_y_001"
+ ,
+  
+    "phonics_consonant_basic_z_001"
+ ,
+  
+    "phonics_consonant_digraph_ch_001"
+ ,
+  
+    "phonics_consonant_digraph_sh_001"
+ ,
+  
+    "phonics_consonant_basic_c_001"
+ ,
+  
+    "phonics_consonant_soft_c_001"
+ ,
+  
+    "phonics_consonant_basic_k_001"
+ ,
+  
+    "phonics_consonant_basic_j_001"
+ ,
+  
+    "phonics_consonant_basic_r_001"
+ ,
+  
+    "phonics_consonant_basic_v_001"
+ ,
+  
+    "phonics_consonant_basic_x_001"
+ ,
+  
+    "phonics_consonant_blend_dr_001"
+ ,
+  
+    "phonics_consonant_blend_tr_001"
+ ,
+  
+    "phonics_consonant_digraph_th_001"
+ ,
+  
+    "phonics_consonant_digraph_th_002"
+ ,
+  
+    "phonics_vowel_short_a_001"
+ ,
+  
+    "phonics_vowel_short_e_001"
+ ,
+  
+    "phonics_vowel_short_i_001"
+ ,
+  
+    "phonics_vowel_short_o_001"
+ ,
+  
+    "phonics_vowel_short_u_001"
+ ,
+  
+    "phonics_vowel_long_ae_ai_ay_ey_001"
+ ,
+  
+    "phonics_vowel_long_ee_ea_e_y_001"
+ ,
+  
+    "phonics_vowel_long_ie_igh_i_y_ye_001"
+ ,
+  
+    "phonics_vowel_long_oe_oa_o_ow_001"
+ ,
+  
+    "phonics_vowel_long_ue_ew_ui_001"
+ ,
+  
+    "phonics_vowel_short_oo_ou_u_001"
+ ,
+  
+    "phonics_vowel_diphthong_ow_ou_001"
+ ,
+  
+    "phonics_vowel_rcontrolled_ar_are_001"
+ ,
+  
+    "phonics_vowel_rcontrolled_er_ir_ur_or_ear_001"
+ ,
+  
+    "phonics_vowel_rcontrolled_or_001"
+ ,
+  
+    "phonics_vowel_rcontrolled_air_ear_ere_eir_001"
+ ,
+  
+    "phonics_vowel_team_aw_al_001"
+ ,
+  
+    "phonics_consonant_digraph_ck_001"
+ ,
+  
+    "phonics_consonant_soft_g_001"
+ ,
+  
+    "phonics_vowel_rcontrolled_ear_eer_ere_001"
+ ,
+  
+    "phonics_consonant_silent_gn_001"
+ ,
+  
+    "phonics_consonant_silent_kn_001"
+ ,
+  
+    "phonics_consonant_digraph_ng_001"
+ ,
+  
+    "phonics_vowel_diphthong_oi_oy_001"
+ ,
+  
+    "phonics_consonant_digraph_qu_001"
+ ,
+  
+    "phonics_consonant_basic_s_voiced_001"
+ ,
+  
+    "phonics_vowel_rcontrolled_ure_001"
+ ,
+  
+    "phonics_consonant_digraph_wh_001"
+ ,
+  
+    "phonics_consonant_silent_wr_001"
+ ,
+  
+    "phonics_consonant_digraph_ph_001"
+ ,
+  
+    "phonics_consonant_blend_bl_001"
+ ,
+  
+    "phonics_consonant_blend_cl_001"
+ ,
+  
+    "phonics_consonant_blend_fl_001"
+ ,
+  
+    "phonics_consonant_blend_gl_001"
+ ,
+  
+    "phonics_consonant_blend_pl_001"
+ ,
+  
+    "phonics_consonant_blend_sl_001"
+ ,
+  
+    "phonics_consonant_blend_br_001"
+ ,
+  
+    "phonics_consonant_blend_cr_001"
+ ,
+  
+    "phonics_consonant_blend_fr_001"
+ ,
+  
+    "phonics_consonant_blend_gr_001"
+ ,
+  
+    "phonics_consonant_blend_pr_001"
+ ,
+  
+    "phonics_consonant_blend_sc_001"
+ ,
+  
+    "phonics_consonant_blend_sk_001"
+ ,
+  
+    "phonics_consonant_blend_sm_001"
+ ,
+  
+    "phonics_consonant_blend_sn_001"
+ ,
+  
+    "phonics_consonant_blend_sp_001"
+ ,
+  
+    "phonics_consonant_blend_st_001"
+ ,
+  
+    "phonics_consonant_blend_sw_001"
+ ,
+  
+    "phonics_vowel_schwa_001"
+ 
+],
+
+
+"duration":20.0,"points":10.0,"sub_title":"a-/æ/ 和 b-/b/的发音规则"},{"content_ids":["word_cat_001","word_blue_001"],"duration":30.0,"points":20.0,"sub_title":"apple, bat 等 6个单词","title":"a-/æ/ 和 b-/b/ 拼读单词","type":"words"},{"points":15.0,"sub_title":"一个苹果的故事","title":"An Apple and a Bat","type":"story","content_ids":["story_cat_dog_001"],"duration":20.0},{"content_ids":["dialogue_001"],"duration":10.0,"points":10.0,"sub_title":"使用学过的单词进行简单对话","title":"简单对话练习","type":"dialogue"}],"title":"短元音a 和 基础辅音b"}

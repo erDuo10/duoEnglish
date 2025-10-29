@@ -1,0 +1,7 @@
+{
+  "usingComponents": {
+    "duo-learning-progress-day": "/components/duo-learning-progress-day/index"
+  },
+  "navigationBarTitleText": "我的28天学习进度",
+  "enablePullDownRefresh": true
+}

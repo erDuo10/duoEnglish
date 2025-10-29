@@ -1,0 +1,261 @@
+/* components/pronunciation-story-practice/index.wxss */
+
+/* 基础容器 */
+.pronunciation-story-practice {
+  padding: 20rpx 0;
+  width: 100%;
+}
+
+/* 卡片样式 (复用) */
+.practice-card {
+  background-color: #fff;
+  border-radius: 16rpx;
+  padding: 30rpx;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.08);
+  width: calc(100% - 40rpx);
+  box-sizing: border-box;
+  margin: 0 auto 30rpx auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* 段落显示区域 */
+.segment-display {
+  width: 100%;
+  padding: 20rpx;
+  background-color: #f9f9f9; /* 给个浅背景色区分 */
+  border-radius: 8rpx;
+  margin-bottom: 30rpx;
+  min-height: 150rpx; /* 保证一定高度 */
+  display: flex;
+  align-items: center; /* 垂直居中（如果内容较少）*/
+  justify-content: center; /* 水平居中 */
+}
+
+.segment-text {
+  font-size: 32rpx; /* 合适的段落字号 */
+  color: #333;
+  line-height: 1.8; /* 增加行高以便阅读 */
+  text-align: left; /* 文本左对齐 */
+  width: 100%; /* 文本占满容器 */
+}
+
+/* 音频按钮 (可选，复用样式) */
+.audio-play-button {
+  display: inline-block;
+  padding: 10rpx 20rpx;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 40rpx;
+  margin-left: 20rpx; /* 如果放在文本旁边 */
+}
+.audio-play-button .icon { color: #4080ff; }
+
+
+/* --- 复用 pronunciation-practice 的样式 --- */
+
+/* SOE Feedback Area */
+.soe-feedback {
+  width: 100%;
+  padding: 20rpx;
+  border-radius: 8rpx;
+  margin-bottom: 30rpx;
+  text-align: center;
+  border: 1px solid transparent;
+  background-color: #f9f9f9;
+  min-height: 140rpx;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-sizing: border-box;
+  overflow: hidden;
+  transition: background-color 0.3s, border-color 0.3s;
+}
+.feedback-placeholder { color: #ccc; font-size: 28rpx; }
+.feedback-score { font-size: 36rpx; font-weight: bold; margin-bottom: 10rpx; }
+.feedback-text { font-size: 28rpx; margin-bottom: 10rpx; }
+.feedback-details { font-size: 24rpx; color: #666; }
+/* Feedback Colors */
+.feedback-great { background-color: #e9f7ef; border-color: #4CAF50; color: #1e4620; }
+.feedback-great .feedback-score { color: #4CAF50; }
+.feedback-great .feedback-details { color: #2e6b31; }
+.feedback-good { background-color: #e6f0ff; border-color: #4080ff; color: #003c99; }
+.feedback-good .feedback-score { color: #4080ff; }
+.feedback-good .feedback-details { color: #0052cc; }
+.feedback-fair { background-color: #fff8e1; border-color: #FF9800; color: #663d00; }
+.feedback-fair .feedback-score { color: #FF9800; }
+.feedback-fair .feedback-details { color: #b36d00; }
+.feedback-poor { background-color: #fdecea; border-color: #F44336; color: #5a1611; }
+.feedback-poor .feedback-score { color: #F44336; }
+.feedback-poor .feedback-details { color: #8c231c; }
+.feedback-error { background-color: #fdecea; border-color: #F44336; color: #5a1611; font-weight: bold; }
+
+/* Record Button Section */
+.record-section {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30rpx;
+  min-height: 90rpx;
+}
+.btn-record {
+  width: 80%;
+  max-width: 400rpx;
+  background-color: #4080ff;
+  color: #fff;
+  border-radius: 40rpx;
+  padding: 20rpx 0;
+  font-size: 30rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4rpx 8rpx rgba(64, 128, 255, 0.3);
+  transition: background-color 0.2s ease;
+}
+.btn-record:active { background-color: #3366cc; }
+.btn-record.recording { background-color: #ff4040; box-shadow: 0 4rpx 8rpx rgba(255, 64, 64, 0.3); animation: pulse 1.5s infinite; }
+.btn-record .icon { font-size: 36rpx; margin-right: 10rpx; }
+.btn-record[disabled] { background-color: #c0c0c0; box-shadow: none; color: #f0f0f0; }
+@keyframes pulse { 0% { opacity: 1; transform: scale(1); } 50% { opacity: 0.8; transform: scale(1.02);} 100% { opacity: 1; transform: scale(1); } }
+
+/* Action Buttons Area */
+.action-buttons {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 30rpx;
+    min-height: 90rpx;
+}
+/* Next Button */
+.btn-next {
+  width: 60%;
+  max-width: 300rpx;
+  background-color: #4CAF50;
+  color: #fff;
+  border-radius: 40rpx;
+  padding: 16rpx 0;
+  font-size: 28rpx;
+  border: none;
+}
+.btn-next .icon { margin-left: 10rpx; }
+
+/* Finish Buttons Container */
+.finish-buttons {
+    display: flex;
+    justify-content: space-around;
+    width: 90%;
+    max-width: 600rpx;
+}
+.btn-retry-practice, .btn-complete-practice {
+    width: 45%;
+    border-radius: 40rpx;
+    padding: 16rpx 0;
+    font-size: 28rpx;
+    border: none;
+}
+.btn-retry-practice {
+    background-color: #fff;
+    color: #ff9800;
+    border: 1rpx solid #ff9800;
+}
+.btn-complete-practice {
+    background-color: #4caf50;
+    color: #fff;
+}
+
+/* Progress Bar */
+.progress-container {
+    width: 100%;
+    padding: 0 20rpx;
+    box-sizing: border-box;
+    margin-top: 20rpx;
+}
+.progress-text {
+    font-size: 24rpx;
+    color: #666;
+    text-align: right;
+    margin-bottom: 8rpx;
+    display: block;
+}
+
+/* --- 新增：全文预览样式 --- */
+.story-preview-card {
+  background-color: #fff;
+  border-radius: 16rpx;
+  padding: 30rpx;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.08);
+  width: calc(100% - 40rpx);
+  box-sizing: border-box;
+  margin: 0 auto 30rpx auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* 可以设置一个最大高度 */
+  max-height: 80vh;
+}
+
+.preview-title {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20rpx;
+}
+
+.preview-content-scroll {
+  width: 100%;
+  max-height: 50vh; /* 限制预览内容的最大高度 */
+  background-color: #f9f9f9;
+  padding: 20rpx;
+  box-sizing: border-box;
+  border-radius: 8rpx;
+  margin-bottom: 30rpx;
+}
+
+.preview-content {
+  font-size: 30rpx;
+  color: #333;
+  line-height: 1.7;
+  display: block; /* 确保 text 换行 */
+  white-space: pre-wrap; /* 保留换行符 */
+}
+
+.preview-actions {
+  display: flex;
+  justify-content: space-around; /* 或 space-between */
+  width: 100%;
+  margin-top: 10rpx;
+}
+
+.btn-play-full, .btn-start-practice {
+  width: 45%; /* 各占一半左右 */
+  border-radius: 40rpx;
+  padding: 16rpx 0;
+  font-size: 28rpx;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-play-full {
+  background-color: #e6f0ff;
+  color: #4080ff;
+}
+.btn-play-full .icon {
+   margin-right: 8rpx;
+}
+.btn-play-full[disabled] {
+   background-color: #f0f0f0;
+   color: #ccc;
+}
+
+
+.btn-start-practice {
+  background-color: #4CAF50;
+  color: #fff;
+}
+.btn-start-practice[disabled] {
+    background-color: #a5d6a7; /* 浅绿色 */
+}

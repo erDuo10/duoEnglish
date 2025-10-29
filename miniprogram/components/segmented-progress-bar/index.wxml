@@ -1,0 +1,25 @@
+<view class="segmented-progress-container">
+  <view class="segmented-progress-bar">
+    <!-- 拼读规则段 -->
+    <view class="segment phonics-segment" style="width: {{phonicsWidth}}%;">
+      <view class="segment-fill" style="width: {{phonicsFill}}%;"></view>
+    </view>
+    
+    <!-- 单词学习段 -->
+    <view class="segment vocabulary-segment" style="width: {{vocabularyWidth}}%;">
+      <view class="segment-fill" style="width: {{vocabularyFill}}%;"></view>
+    </view>
+    
+    <!-- 故事阅读段 -->
+    <view class="segment story-segment" style="width: {{storyWidth}}%;">
+      <view class="segment-fill" style="width: {{storyFill}}%;"></view>
+    </view>
+  </view>
+  
+  <!-- 可选：添加段落标记 -->
+  <view class="segment-labels">
+    <view class="segment-label">拼读</view>
+    <view class="segment-label">单词</view>
+    <view class="segment-label">故事</view>
+  </view>
+</view>

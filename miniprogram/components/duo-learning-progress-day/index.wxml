@@ -1,0 +1,39 @@
+<view class="progress-card  {{size}}">
+  <view class="day-number">{{progressData.day}}</view>
+
+  <!-- Top Border: Learn -->
+  <view 
+    class="border top-border" 
+    style="background-color: {{progressData.learnCompleted ? colors.learn : colors.incomplete}};">
+  </view>
+
+  <!-- Right Border: Practice -->
+  <view class="border right-border">
+    <view 
+      class="half-border top-half" 
+      style="background-color: {{progressData.practiceWordCompleted ? colors.practice : colors.incomplete}};">
+    </view>
+    <view 
+      class="half-border bottom-half" 
+      style="background-color: {{progressData.practiceStoryCompleted ? colors.practice : colors.incomplete}};">
+    </view>
+  </view>
+
+  <!-- Bottom Border: Review -->
+  <view class="border bottom-border">
+     <view 
+      class="half-border left-half" 
+      style="background-color: {{progressData.reviewKnownWordCompleted ? colors.review : colors.incomplete}};">
+    </view>
+    <view 
+      class="half-border right-half" 
+      style="background-color: {{progressData.reviewPronunciationWordCompleted ? colors.review : colors.incomplete}};">
+    </view>
+  </view>
+
+  <!-- Left Border: Quiz -->
+  <view 
+    class="border left-border" 
+    style="background-color: {{progressData.quizCompleted ? colors.quiz : colors.incomplete}};">
+  </view>
+</view>

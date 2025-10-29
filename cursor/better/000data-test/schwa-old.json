@@ -1,0 +1,74 @@
+{
+    "_id": "phonics_vowel_schwa_001",
+    "letter": "a",
+    "phonetic": "/ə/",
+    "type": "vowels",
+    "subtype": "schwa",
+    "pronunciation_rule": "非重读元音字母 (a, e, i, o, u, ai 等) 可能发 Schwa 音 /ə/",
+
+    "examples_detailed": [
+        {
+            "word": "what",
+            "highlight_parts": [
+                {
+                    "grapheme": "a",
+                    "phonetic": "/ə/",
+                    "position": 2
+                }
+            ]
+        },
+        {
+            "word": "about",
+            "highlight_parts": [
+                {
+                    "grapheme": "a",
+                    "phonetic": "/ə/",
+                    "position": 0
+                }
+            ]
+        },
+        {
+            "word": "elephant",
+            "highlight_parts": [
+                {
+                    "grapheme": "e",
+                    "phonetic": "/ə/",
+                    "position": 2
+                },
+                {
+                    "grapheme": "a",
+                    "phonetic": "/ə/",
+                    "position": 5
+                }
+            ]
+        },
+        {
+            "word": "pencil",
+            "highlight_parts": [
+                {
+                    "grapheme": "i",
+                    "phonetic": "/ə/",
+                    "position": 4
+                }
+            ]
+        },
+        {
+            "word": "sofa",
+            "highlight_parts": [
+                {
+                    "grapheme": "a",
+                    "phonetic": "/ə/",
+                    "position": 3
+                }
+            ]
+        }
+    ],
+    "order": 49,
+    "created_at": {
+        "$date": "2025-05-01T00:00:00Z"
+    },
+    "updated_at": {
+        "$date": "2025-05-01T00:00:00Z"
+    },
+    "audio_url": "cloud://erduo-oneplustwo-3eve8.6572-erduo-oneplustwo-3eve8-1302319177/abc/phonics/Schwa-What.mp3"
+}

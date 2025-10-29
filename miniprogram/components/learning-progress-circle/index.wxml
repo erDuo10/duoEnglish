@@ -1,0 +1,45 @@
+<!--components/learning-progress-circle/index.wxml-->
+<view class="progress-circle-container" style="{{containerStyle}}">
+  <!-- SVG圆形进度 -->
+  <svg class="progress-svg" width="{{size}}" height="{{size}}" viewBox="0 0 {{size}} {{size}}">
+    <!-- 背景圆环 -->
+    <circle 
+      cx="{{size/2}}" 
+      cy="{{size/2}}" 
+      r="{{size/2-4}}" 
+      fill="none" 
+      stroke="#f0f0f0" 
+      stroke-width="2"
+    />
+    
+    <!-- 进度扇形 -->
+    <path 
+      wx:for="{{svgPaths}}" 
+      wx:key="type"
+      d="{{item.path}}" 
+      fill="{{item.color}}"
+      stroke="white"
+      stroke-width="1"
+      data-type="{{item.type}}"
+      bindtap="onProgressTap"
+    />
+  </svg>
+  
+  <!-- 中心显示区域 -->
+  <view wx:if="{{showCenter}}" class="progress-center" style="{{centerStyle}}">
+    <text class="day-number">{{dayNumber}}</text>
+  </view>
+  
+  <!-- 标签显示（可选） -->
+  <view wx:if="{{showLabels}}" class="progress-labels">
+    <view 
+      wx:for="{{svgPaths}}" 
+      wx:key="type"
+      class="label-item"
+      style="color: {{item.color}}"
+    >
+      <view class="label-dot" style="background-color: {{item.color}}"></view>
+      <text class="label-text">{{item.label}}</text>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,518 @@
+/* components/quiz-review/index.wxss */
+.quiz-review {
+  padding: 20rpx 0;
+  width: 100%;
+}
+
+.section-title {
+  font-size: 36rpx;
+  font-weight: bold;
+  margin-bottom: 20rpx;
+  color: #333;
+}
+
+/* 测验卡片样式 */
+.quiz-card, .quiz-result-card, .quiz-list-card, .history-quiz-card {
+  background-color: #fff;
+  border-radius: 16rpx;
+  padding: 30rpx;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.08);
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 30rpx;
+}
+
+.quiz-description {
+  font-size: 28rpx;
+  color: #666;
+  margin-bottom: 30rpx;
+}
+
+/* 测验模式标题和进度 */
+.quiz-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20rpx;
+  padding: 0 10rpx; /* 左右留一点边距 */
+}
+
+.quiz-title {
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #333;
+}
+
+.quiz-progress {
+  font-size: 28rpx;
+  color: #666;
+  background-color: #f5f7fa;
+  padding: 8rpx 16rpx;
+  border-radius: 20rpx;
+  font-weight: 500;
+}
+
+/* 问题卡片样式 */
+.quiz-question-card {
+  padding: 20rpx 0; /* 卡片内部的上下边距 */
+}
+
+.question-text {
+  font-size: 32rpx; /* 题目文字稍大 */
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 40rpx; /* 题目和选项间距 */
+  line-height: 1.6;
+}
+
+/* ++ 填空题相关样式 ++ */
+.question-text-fill-blank {
+  font-size: 32rpx;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 15rpx; /* 词组和提示间距 */
+  line-height: 1.6;
+  /* 可以考虑添加下划线样式来表示填空处 */
+}
+
+.question-hint-fill-blank {
+  font-size: 28rpx;
+  color: #777;
+  margin-bottom: 40rpx; /* 提示和选项间距 */
+  line-height: 1.5;
+}
+/* -- 填空题相关样式结束 -- */
+
+.question-options {
+  margin-bottom: 40rpx; /* 选项和导航按钮间距 */
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  padding: 24rpx 20rpx; /* 增加选项内边距 */
+  border: 2rpx solid #e0e0e0;
+  border-radius: 12rpx; /* 更圆润的边角 */
+  margin-bottom: 24rpx; /* 选项间距 */
+  transition: all 0.2s ease-in-out;
+  cursor: pointer; /* 提示可点击 */
+}
+
+.option.selected {
+  border-color: #4080ff;
+  background-color: #ecf2ff; /* 选中背景色 */
+}
+
+.option-radio {
+  width: 36rpx; /* 稍微增大 */
+  height: 36rpx;
+  border-radius: 50%;
+  border: 2rpx solid #d9d9d9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 20rpx;
+  flex-shrink: 0; /* 防止被压缩 */
+  transition: border-color 0.2s ease-in-out;
+}
+
+.option.selected .option-radio {
+  border-color: #4080ff;
+}
+
+.option-radio-inner {
+  width: 20rpx; /* 内部圆点 */
+  height: 20rpx;
+  border-radius: 50%;
+  background-color: #4080ff;
+  opacity: 0; /* 默认不显示 */
+  transform: scale(0.5); /* 默认缩小 */
+  transition: all 0.2s ease-in-out;
+}
+
+.option.selected .option-radio-inner {
+  opacity: 1; /* 选中时显示 */
+  transform: scale(1); /* 恢复大小 */
+}
+
+.option-text {
+  flex: 1;
+  font-size: 28rpx;
+  color: #333;
+  line-height: 1.5;
+}
+
+/* 导航按钮 */
+.question-navigation {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30rpx; /* 增加与选项的间距 */
+}
+
+.btn-prev, .btn-next {
+  width: 48%; /* 稍微调整宽度 */
+  padding: 24rpx 0; /* 增加按钮高度 */
+  font-size: 30rpx; /* 按钮文字稍大 */
+  border-radius: 8rpx;
+  text-align: center; /* 确保文字居中 */
+}
+
+.btn-prev {
+  background-color: #f0f0f0;
+  color: #666;
+  border: none; /* 移除边框 */
+}
+
+.btn-prev[disabled] {
+  background-color: #f8f8f8;
+  color: #ccc;
+  cursor: not-allowed;
+}
+
+.btn-next {
+  background-color: #4080ff;
+  color: #fff;
+  border: none; /* 移除边框 */
+}
+.btn-next:active {
+  background-color: #3366cc; /* 点击效果 */
+}
+
+/* 进度条容器 */
+.progress-bar-container {
+  margin: 40rpx 10rpx 20rpx; /* 调整外边距 */
+}
+
+/* 测验结果样式 */
+.result-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20rpx;
+}
+
+.result-title {
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #333;
+}
+
+.result-score {
+  font-size: 48rpx;
+  font-weight: bold;
+  color: #4080ff;
+}
+
+.result-summary {
+  background-color: #f5f7fa;
+  padding: 20rpx;
+  border-radius: 8rpx;
+  margin-bottom: 30rpx;
+}
+
+.result-quiz-title {
+  font-size: 30rpx;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 10rpx;
+}
+
+.result-stat {
+  font-size: 28rpx;
+  color: #666;
+  margin-bottom: 10rpx;
+}
+
+.result-date {
+  font-size: 24rpx;
+  color: #999;
+}
+
+.result-details {
+  margin-bottom: 30rpx;
+}
+
+.result-detail-item {
+  margin-bottom: 20rpx;
+  padding-bottom: 20rpx;
+  border-bottom: 2rpx solid #f0f0f0;
+}
+
+.result-question {
+  font-size: 28rpx;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 10rpx;
+}
+
+.result-answer {
+  font-size: 26rpx;
+  padding: 10rpx;
+  border-radius: 4rpx;
+}
+
+.result-answer.correct {
+  color: #4CAF50;
+  background-color: rgba(76, 175, 80, 0.1);
+}
+
+.result-answer.incorrect {
+  color: #F44336;
+  background-color: rgba(244, 67, 54, 0.1);
+}
+
+.result-correct-answer {
+  display: block;
+  margin-top: 10rpx;
+  color: #4080ff;
+}
+
+.result-explanation {
+  font-size: 24rpx;
+  color: #555;
+  margin-top: 10rpx;
+  padding: 10rpx;
+  background-color: #f9f9f9;
+  border-left: 3rpx solid #4080ff;
+}
+
+.result-actions {
+  display: flex;
+  /* justify-content: space-between; */ /* 改为居中单个按钮或根据实际情况调整 */
+  justify-content: center; /* 让内部按钮居中 */
+  margin-top: 20rpx;
+}
+
+.btn-retake, .btn-back, .btn-change-task.general-button {
+  /* width: 45%; */ /* 调整为更灵活或固定宽度 */
+  min-width: 200rpx; 
+  padding: 20rpx 0;
+  font-size: 28rpx;
+  border-radius: 8rpx;
+  text-align: center;
+  margin: 0 10rpx; /* 按钮间距 */
+}
+
+.btn-retake {
+  background-color: #4080ff;
+  color: #fff;
+}
+
+.btn-back {
+  background-color: #fff;
+  color: #666;
+  border: 2rpx solid #ddd;
+}
+
+/* 测验列表样式 */
+.empty-list, .empty-history, .empty-list-placeholder {
+  text-align: center;
+  padding: 60rpx 20rpx; /* 增加上下padding */
+  color: #999;
+  font-size: 28rpx;
+}
+
+.empty-list-placeholder .empty-icon {
+  width: 120rpx;
+  height: 120rpx;
+  margin-bottom: 20rpx;
+  opacity: 0.7;
+}
+
+.empty-list-placeholder .empty-text {
+  font-size: 28rpx;
+  color: #aaa;
+  line-height: 1.6;
+  margin-bottom: 10rpx;
+}
+
+.quiz-item, .history-quiz-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20rpx 0;
+  border-bottom: 2rpx solid #f0f0f0;
+}
+
+.quiz-item:last-child, .history-quiz-item:last-child {
+  border-bottom: none;
+}
+
+.quiz-item-info, .history-quiz-info {
+  flex: 1;
+}
+
+.quiz-item-title, .history-quiz-title {
+  font-size: 28rpx;
+  color: #333;
+  margin-bottom: 8rpx;
+}
+
+.quiz-item-desc {
+  font-size: 24rpx;
+  color: #999;
+}
+
+.history-quiz-score {
+  font-size: 26rpx;
+  color: #4080ff;
+  margin-bottom: 6rpx;
+}
+
+.history-quiz-date {
+  font-size: 24rpx;
+  color: #999;
+}
+
+.btn-start-quiz, .btn-view {
+  min-width: 160rpx;
+  background-color: #fff;
+  color: #4080ff;
+  border: 2rpx solid #4080ff;
+  border-radius: 8rpx;
+  padding: 10rpx 0;
+  font-size: 26rpx;
+}
+
+/* 状态和操作样式 */
+.quiz-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.quiz-status {
+  font-size: 26rpx;
+  text-align: right;
+  margin-bottom: 8rpx;
+}
+
+.quiz-status.completed {
+  color: #4CAF50;
+}
+
+.quiz-action-group {
+  display: flex;
+}
+
+.quiz-action {
+  font-size: 24rpx;
+  color: #4080ff;
+  text-decoration: underline;
+  margin-left: 20rpx;
+  cursor: pointer;
+}
+
+/* 历史详情返回按钮 */
+.back-button {
+  font-size: 28rpx;
+  color: #4080ff;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.icon {
+  margin-right: 8rpx;
+}
+
+/* ++ 加载中占位符样式 ++ */
+.loading-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 80rpx 20rpx;
+  color: #888;
+}
+
+.loading-spinner {
+  width: 50rpx;
+  height: 50rpx;
+  border: 4rpx solid #e0e0e0;
+  border-top-color: #4080ff;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 20rpx;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.loading-text {
+  font-size: 28rpx;
+}
+
+/* ++ 主要操作按钮 ("选择回顾内容") 样式 ++ */
+.actions-container {
+  margin-top: 40rpx; /* 与上方内容间距 */
+  margin-bottom: 30rpx; /* 与下方历史记录间距 */
+  padding: 0 20rpx; /* 容器左右内边距 */
+  box-sizing: border-box;
+}
+
+.btn-change-task.main-action-button {
+  width: 100%;
+  padding: 24rpx 0;
+  font-size: 30rpx;
+  font-weight: 500;
+  color: #fff;
+  background-color: #FF9800; /* 橙色背景 */
+  border: none;
+  border-radius: 12rpx;
+  text-align: center;
+  display: flex; /* 用于图标和文字对齐 */
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4rpx 12rpx rgba(255, 152, 0, 0.3);
+}
+
+.btn-change-task.main-action-button:active {
+  background-color: #e68a00; /* 点击效果 */
+}
+
+.btn-change-task.main-action-button .btn-icon {
+  width: 36rpx;
+  height: 36rpx;
+  margin-right: 12rpx;
+}
+
+/* 通用更换任务按钮样式 (例如在结果页) */
+.btn-change-task.general-button {
+  background-color: #f5f5f5; /* 浅灰色背景 */
+  color: #555; /* 深灰色文字 */
+  border: 1rpx solid #ddd;
+}
+.btn-change-task.general-button:active {
+  background-color: #e0e0e0;
+}
+
+/* 新增：活动中测验的操作按钮容器样式 */
+.active-quiz-actions {
+  display: flex;
+  justify-content: center; /* 水平居中按钮 */
+  margin-top: 40rpx; /* 与上方进度条的间距 */
+  margin-bottom: 20rpx; /* 底部间距 */
+}
+
+/* ++ 新增/修改 "更换任务" 按钮样式 ++ */
+.btn-change-task-footer {
+  width: calc(100% - 80rpx); /* 左右各留40rpx边距 */
+  max-width: 600rpx; /* 最大宽度，防止在大屏幕上过宽 */
+  margin: 40rpx auto 20rpx auto; /* 上下边距，左右自动居中 */
+  padding: 24rpx 0; /* 增加按钮高度 */
+  font-size: 30rpx;
+  font-weight: 500;
+  color: #fff;
+  background-color: #FF9800; /* 橙色背景 */
+  border: none;
+  border-radius: 12rpx; /* 圆角 */
+  text-align: center;
+  display: block; /* 确保按钮独占一行并居中 */
+  box-shadow: 0 4rpx 12rpx rgba(255, 152, 0, 0.3);
+}
+
+.btn-change-task-footer:active {
+  background-color: #e68a00; /* 点击效果 */
+}

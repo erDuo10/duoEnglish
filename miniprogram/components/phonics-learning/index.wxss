@@ -1,0 +1,230 @@
+/* components/phonics-learning/index.wxss */
+
+.phonics-learning {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin: 0 auto;
+  position: relative;
+  box-sizing: border-box;
+}
+
+/* 拼读规则卡片 */
+.phonics-rule {
+  background-color: #fff;
+  border-radius: 20rpx;
+  padding: 40rpx;
+  box-shadow: 0 4rpx 20rpx rgba(0, 0, 0, 0.05);
+  margin-bottom: 30rpx;
+  width: 100%;
+  box-sizing: border-box; /* 确保padding不会影响总宽度 */
+}
+
+/* 标题部分 */
+.rule-header {
+  margin-bottom: 20rpx;
+}
+
+/* 类型标签 */
+.type-tags {
+  display: flex;
+  gap: 12rpx;
+  margin-bottom: 30rpx;
+}
+
+.type-tag {
+  background-color: var(--type-color, #3a86ff);
+  color: white;
+  font-size: 24rpx;
+  padding: 8rpx 16rpx;
+  border-radius: 8rpx;
+}
+
+.subtype-tag {
+  background-color: white;
+  color: var(--type-color, #3a86ff);
+  border: 1px solid currentColor;
+  font-size: 24rpx;
+  padding: 8rpx 16rpx;
+  border-radius: 8rpx;
+}
+
+/* 字母发音展示区域 - 优化布局 */
+.pronunciation-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #f8f9fa;
+  padding: 40rpx;
+  border-radius: 16rpx;
+  margin: 30rpx 0;
+  position: relative;
+  min-height: 200rpx;
+}
+
+/* 字母发音内容区域 */
+.pronunciation-content {
+  display: flex;
+  align-items: flex-end;
+  gap: 20rpx;
+  margin-bottom: 30rpx;
+}
+
+.phonics-letter {
+  font-size: 120rpx;
+  font-weight: bold;
+  color: var(--type-color, #3a86ff);
+  line-height: 1;
+}
+
+.phonics-phonetic {
+  font-size: 96rpx;
+  color: #666;
+  line-height: 1;
+  margin-bottom: 4rpx;
+}
+
+/* 音频播放器容器 */
+.audio-player-container {
+  margin-left: 20rpx;
+  min-width: 120rpx; /* 确保有足够空间 */
+  display: flex;
+  justify-content: center;
+}
+
+/* 区域标题 */
+.section-title {
+  font-size: 28rpx;
+  font-weight: bold;
+  color: #333;
+  margin: 30rpx 0 16rpx;
+}
+
+/* 规则描述 */
+.rule-description {
+  font-size: 28rpx;
+  color: #666;
+  line-height: 1.6;
+  background-color: #f8f9fa;
+  padding: 20rpx;
+  border-radius: 12rpx;
+}
+
+/* 示例单词区域 */
+.examples-container {
+  margin-top: 16rpx;
+}
+
+.examples-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16rpx;
+}
+
+.example-item {
+  background-color: #f8f9fa;
+  color: #333;
+  font-size: 32rpx;
+  padding: 12rpx 24rpx;
+  border-radius: 8rpx;
+  display: inline-flex;
+  align-items: baseline;
+  white-space: nowrap;
+  letter-spacing: 0;
+}
+
+.example-item .word-text {
+  display: inline-block;
+  line-height: 1;
+  vertical-align: baseline;
+  font-size: inherit;
+}
+
+.example-item .highlight-letter {
+  font-weight: bold;
+  display: inline-block;
+  vertical-align: baseline;
+}
+
+/* 进度条容器 */
+.progress-container {
+  width: 100%;
+  margin: 20rpx 0 30rpx;
+}
+
+.main-example {
+  font-size: 40rpx;
+  color: #333;
+  text-align: center;
+  margin: 30rpx 0;
+  display: inline-flex;
+  justify-content: center;
+  align-items: baseline;
+  white-space: nowrap;
+  width: 100%;
+}
+
+.main-example text {
+  display: inline-block;
+  line-height: 1;
+  vertical-align: baseline;
+}
+
+
+.highlight-letter {
+  font-weight: bold;
+  display: inline-block;
+  line-height: 1;
+  vertical-align: baseline;
+  /* 颜色通过行内样式设置，与type关联 */
+}
+
+/* 主要示例单词容器 */
+.main-word-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin: 30rpx 0;
+}
+
+.main-word {
+  font-size: 40rpx;
+  line-height: 1;
+  letter-spacing: 0;
+  margin: 20rpx 0;
+}
+
+.word-text {
+  display: inline-block;
+  vertical-align: baseline;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+.highlight-letter {
+  font-weight: bold;
+  display: inline-block;
+  vertical-align: baseline;
+}
+
+.play-button {
+  position: absolute;
+  right: 40rpx;
+  bottom: 40rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80rpx;
+  height: 80rpx;
+  border-radius: 50%;
+}
+
+.audio-icon {
+  width: 80rpx;
+  height: 80rpx;
+}
+
+/* 点击反馈效果 */
+.play-button-hover {
+  opacity: 0.7;
+}

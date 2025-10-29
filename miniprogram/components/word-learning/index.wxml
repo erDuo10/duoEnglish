@@ -1,0 +1,28 @@
+<!--components/word-learning/index.wxml-->
+<view class="word-learning">
+  <!-- 单词卡片 -->
+  <view class="word-card-container">
+    <word-card
+            word="{{currentWord.word}}"
+            meaning="{{currentWord.meaning}}"
+            phonetic="{{currentWord.phonetic}}"
+            imageUrl="{{currentWord.imageUrl}}"
+            exampleSentence="{{currentWord.exampleSentence}}"
+            audioUrl="{{currentWord.audioUrl}}"
+            exampleAudioUrl="{{currentWord.exampleAudioUrl}}"
+            tags="{{currentWord.tags}}"
+            difficulty="{{currentWord.difficulty}}"
+            phonics-highlight-parts="{{currentWord.phonics_highlight_parts}}"
+            phonics-rule-type="{{currentWord.phonicsRuleType}}"
+            bind:audioplay="handleAudioPlay"
+            class="vocabulary-word-card"
+    />
+  </view>
+
+  <!-- 单词操作按钮 
+  <view class="word-actions">
+    <button class="unknown-btn" bindtap="onWordMark" data-known="{{false}}">不认识</button>
+    <button class="known-btn" bindtap="onWordMark" data-known="{{true}}">认识</button>
+  </view>
+  -->
+</view>

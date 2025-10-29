@@ -1,0 +1,62 @@
+<view class="pronunciation-practice">
+  <!-- 单词练习卡片 -->
+  <view class="practice-card">
+    <!-- 单词显示区域 -->
+    <view class="word-display">
+      <image class="word-image" wx:if="{{currentWord.imageUrl}}" src="{{currentWord.imageUrl}}" mode="aspectFit"/>
+      <view class="word-english">{{currentWord.word || '加载中...'}}</view>
+      <view class="word-phonetic">{{currentWord.phonetic}}</view>
+      <view class="word-meaning">{{currentWord.meaning}}</view>
+      <!-- 标准发音播放按钮 -->
+      <view class="audio-play-button" bindtap="onAudioPlay">
+        <text class="icon">🔊</text>
+      </view>
+    </view>
+
+    <!-- SOE 评测反馈区域 -->
+    <view class="soe-feedback {{feedbackColorClass}}">
+      <block wx:if="{{feedbackText}}">
+          <view class="feedback-score" wx:if="{{suggestedScore !== null}}">得分: {{suggestedScore}}</view>
+          <view class="feedback-text">{{feedbackText}}</view>
+          <view class="feedback-details" wx:if="{{pronAccuracy !== null}}">
+              准确度: {{pronAccuracy}} | 流利度: {{pronFluency}} | 完整度: {{pronCompletion}}
+          </view>
+      </block>
+      <view class="feedback-placeholder" wx:else>请按住按钮录音</view>
+    </view>
+
+    <!-- 录音按钮 - 修改 disabled 条件 -->
+    <view class="record-section">
+      <button
+        class="btn-record {{isRecording ? 'recording' : ''}}"
+        bindlongpress="startRecording"
+        bindtouchend="stopRecording"
+        disabled="{{!currentWord.word}}"
+      >
+        <text class="icon">🎤</text> {{recordBtnText}}
+      </button>
+    </view>
+
+     <!-- 操作按钮区域 - 评测后显示 -->
+     <view class="action-buttons" wx:if="{{showNextButton || showFinishButtons}}">
+       <!-- 下一个按钮 -->
+       <button wx:if="{{showNextButton}}" class="btn-next" bindtap="nextWord">下一个 <text class="icon">›</text></button>
+       <!-- 完成/重试按钮 -->
+       <view wx:if="{{showFinishButtons}}" class="finish-buttons">
+          <button class="btn-retry-practice" bindtap="retryPractice">重头开始</button>
+          <button class="btn-complete-practice" bindtap="completePractice">完成练习</button>
+       </view>
+     </view>
+
+      <!-- 进度条 -->
+     <view class="progress-container" wx:if="{{totalWords > 0}}">
+       <text class="progress-text">{{currentIndex + 1}} / {{totalWords}}</text>
+       <progress-bar
+         value="{{currentIndex + 1}}"
+         max="{{totalWords || 1}}"
+         color="#4080ff"
+         showInfo="{{false}}"
+       />
+     </view>
+  </view>
+</view>

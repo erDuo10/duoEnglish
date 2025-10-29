@@ -1,0 +1,7 @@
+{
+  "component": true,
+  "usingComponents": {
+    "word-card": "/components/word-card/index",
+    "progress-bar": "/components/progress-bar/index"
+  }
+}

@@ -1,0 +1,120 @@
+/* components/learning-progress-circle/index.wxss */
+
+/* 主容器 */
+.progress-circle-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* SVG样式 */
+.progress-svg {
+  position: relative;
+  z-index: 1;
+}
+
+/* SVG路径悬停效果 */
+.progress-svg path {
+  transition: opacity 0.3s ease;
+  cursor: pointer;
+}
+
+.progress-svg path:hover {
+  opacity: 0.8;
+}
+
+/* 中心显示区域 */
+.progress-center {
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+
+.day-number {
+  font-weight: bold;
+  color: #333;
+  text-align: center;
+}
+
+/* 标签区域 */
+.progress-labels {
+  margin-top: 16rpx;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12rpx;
+}
+
+.label-item {
+  display: flex;
+  align-items: center;
+  gap: 6rpx;
+  font-size: 24rpx;
+  padding: 4rpx 8rpx;
+  border-radius: 12rpx;
+  background: rgba(0, 0, 0, 0.02);
+}
+
+.label-dot {
+  width: 12rpx;
+  height: 12rpx;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.label-text {
+  font-size: 22rpx;
+  line-height: 1;
+}
+
+/* 响应式设计 */
+@media (max-width: 750rpx) {
+  .label-item {
+    font-size: 22rpx;
+  }
+  
+  .label-dot {
+    width: 10rpx;
+    height: 10rpx;
+  }
+}
+
+/* 动画效果 */
+.progress-circle-container {
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* 加载状态 */
+.progress-circle-container.loading {
+  opacity: 0.6;
+}
+
+.progress-circle-container.loading .progress-svg {
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}

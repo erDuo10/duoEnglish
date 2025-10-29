@@ -1,0 +1,411 @@
+/* components/pronunciation-review/index.wxss */
+.pronunciation-review {
+  padding: 20rpx 0;
+  width: 100%;
+}
+
+.section-title {
+  font-size: 36rpx;
+  font-weight: bold;
+  margin-bottom: 20rpx;
+  color: #333;
+  padding: 0 20rpx; /* Add padding for titles */
+}
+
+.pronunciation-card {
+  background-color: #fff;
+  border-radius: 16rpx;
+  padding: 30rpx;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.08);
+  width: calc(100% - 40rpx); /* Adjust width considering padding */
+  box-sizing: border-box;
+  margin: 0 auto 30rpx auto; /* Center card and add bottom margin */
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Center content horizontally */
+}
+
+.word-display {
+  text-align: center;
+  margin-bottom: 30rpx;
+  width: 100%;
+}
+
+/* *** 问题1 & 3 新增：图片样式 *** */
+.word-image {
+  width: 200rpx; /* 根据需要调整大小 */
+  height: 150rpx; /* 根据需要调整大小 */
+  margin-bottom: 20rpx;
+  display: block; /* 让图片独占一行并居中 */
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.word-english {
+  font-size: 60rpx; /* Larger font for the word */
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10rpx;
+}
+
+.word-phonetic {
+    font-size: 32rpx;
+    color: #666;
+    margin-bottom: 15rpx;
+}
+
+.word-meaning {
+  font-size: 30rpx;
+  color: #888;
+  margin-bottom: 20rpx;
+}
+
+.audio-play-button {
+  display: inline-block; /* Make it inline-block to appear next to text if needed, or center it */
+  padding: 10rpx 20rpx;
+  /* background-color: #f0f0f0; */
+  border-radius: 50%; /* Make it circular */
+  cursor: pointer;
+  font-size: 40rpx; /* Adjust icon size */
+}
+
+.audio-play-button .icon {
+  color: #4080ff;
+}
+
+
+/* SOE Feedback Area */
+.soe-feedback {
+  width: 100%;
+  padding: 20rpx;
+  border-radius: 8rpx;
+  margin-bottom: 30rpx;
+  text-align: center;
+  border: 1px solid transparent;
+  background-color: #fff;
+  /* *** 问题1 修改：使用固定 height 替代 min-height *** */
+  height: 140rpx; /* 调整为你期望的固定高度，确保能容纳所有反馈信息 */
+  /* min-height: 100rpx; */ /* 移除 min-height */
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* 垂直居中反馈内容 */
+  box-sizing: border-box;
+  overflow: hidden; /* 防止内容溢出 */
+}
+/* 移除 placeholder 样式 */
+/* .feedback-placeholder { ... } */
+
+.feedback-score {
+  font-size: 36rpx;
+  font-weight: bold;
+  margin-bottom: 10rpx;
+}
+
+.feedback-text {
+  font-size: 28rpx;
+  margin-bottom: 10rpx;
+}
+
+.feedback-details {
+  font-size: 24rpx;
+  color: #666;
+}
+
+/* Feedback Colors */
+.feedback-great {
+  background-color: #e9f7ef;
+  border-color: #4CAF50;
+  color: #1e4620;
+}
+.feedback-great .feedback-score { color: #4CAF50; }
+.feedback-great .feedback-details { color: #2e6b31; }
+
+
+.feedback-good {
+  background-color: #e6f0ff;
+  border-color: #4080ff;
+  color: #003c99;
+}
+.feedback-good .feedback-score { color: #4080ff; }
+.feedback-good .feedback-details { color: #0052cc; }
+
+
+.feedback-fair {
+  background-color: #fff8e1;
+  border-color: #FF9800;
+  color: #663d00;
+}
+.feedback-fair .feedback-score { color: #FF9800; }
+.feedback-fair .feedback-details { color: #b36d00; }
+
+
+.feedback-poor {
+  background-color: #fdecea;
+  border-color: #F44336;
+  color: #5a1611;
+}
+.feedback-poor .feedback-score { color: #F44336; }
+.feedback-poor .feedback-details { color: #8c231c; }
+
+.feedback-error {
+   background-color: #fdecea;
+   border-color: #F44336;
+   color: #5a1611;
+   font-weight: bold;
+}
+
+
+/* Record Button */
+.record-section {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30rpx;
+}
+
+.btn-record {
+  width: 80%; /* Adjust width */
+  max-width: 400rpx;
+  background-color: #4080ff;
+  color: #fff;
+  border-radius: 40rpx; /* More rounded */
+  padding: 20rpx 0; /* Adjust padding */
+  font-size: 30rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4rpx 8rpx rgba(64, 128, 255, 0.3);
+  transition: background-color 0.2s ease;
+}
+
+.btn-record:active {
+    background-color: #3366cc;
+}
+
+.btn-record.recording {
+  background-color: #ff4040;
+  box-shadow: 0 4rpx 8rpx rgba(255, 64, 64, 0.3);
+  animation: pulse 1.5s infinite;
+}
+
+.btn-record .icon {
+    font-size: 36rpx;
+    margin-right: 10rpx;
+}
+
+@keyframes pulse {
+  0% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.8; transform: scale(1.02);}
+  100% { opacity: 1; transform: scale(1); }
+}
+
+/* *** 问题1 新增：完成按钮样式 *** */
+.btn-complete {
+  width: 80%;
+  max-width: 400rpx;
+  background-color: #4CAF50; /* 完成按钮用绿色 */
+  color: #fff;
+  border-radius: 40rpx;
+  padding: 20rpx 0;
+  font-size: 30rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4rpx 8rpx rgba(76, 175, 80, 0.3);
+}
+.btn-complete:active {
+    background-color: #388E3C;
+}
+
+/* Action Buttons (Next) */
+.action-buttons {
+  width: 100%;
+  display: flex;
+  justify-content: center; /* Center the single button */
+  margin-top: 10rpx; /* Add some space above */
+  margin-bottom: 20rpx;
+}
+
+.btn-next {
+  width: 60%;
+  max-width: 300rpx;
+  background-color: #4CAF50;
+  color: #fff;
+  border-radius: 40rpx;
+  padding: 16rpx 0;
+  font-size: 28rpx;
+  opacity: 1;
+  transition: opacity 0.3s ease;
+}
+
+.btn-next[disabled] {
+  background-color: #c8e6c9; /* Lighter green when disabled */
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Progress Bar */
+.progress-container {
+    width: 100%;
+    padding: 0 20rpx; /* Add padding */
+    box-sizing: border-box;
+    margin-top: 20rpx;
+}
+.progress-text {
+    font-size: 24rpx;
+    color: #666;
+    text-align: right;
+    margin-bottom: 8rpx;
+    display: block;
+}
+
+/* Review Content List Styles (copied from word-review, verify consistency) */
+.review-content {
+  margin-top: 40rpx;
+  width: 100%;
+  padding: 0 20rpx; /* Add padding */
+  box-sizing: border-box;
+}
+
+.review-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fff;
+  padding: 30rpx;
+  border-radius: 8rpx;
+  margin-bottom: 20rpx;
+  box-shadow: 0 2rpx 8rpx rgba(0, 0, 0, 0.05);
+}
+
+.review-item-info {
+  flex: 1;
+  margin-right: 20rpx; /* Add space between info and action */
+}
+
+.review-item-title {
+  font-size: 30rpx;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 8rpx;
+}
+
+.review-item-date {
+  font-size: 24rpx;
+  color: #999;
+}
+
+.review-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  flex-shrink: 0; /* Prevent actions from shrinking */
+}
+
+.btn-review {
+  width: 140rpx; /* Adjust width if needed */
+  background-color: #fff;
+  color: #4080ff;
+  border: 2rpx solid #4080ff;
+  border-radius: 30rpx; /* Make button rounded */
+  padding: 10rpx 0;
+  font-size: 26rpx;
+  text-align: center;
+  line-height: normal; /* Reset line height */
+}
+.btn-review[disabled] {
+    background-color: #f0f0f0;
+    color: #ccc;
+    border-color: #eee;
+}
+
+.review-status {
+  font-size: 26rpx;
+  text-align: right;
+  margin-bottom: 8rpx;
+}
+.review-status.completed { color: #4CAF50; }
+.review-status.partial { color: #FF9800; }
+
+.review-action-group { display: flex; }
+.review-action {
+  font-size: 24rpx;
+  color: #4080ff;
+  margin-left: 20rpx;
+  cursor: pointer;
+}
+
+/* Detail View Styles (Simplified from word-review) */
+.detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20rpx 30rpx 20rpx;
+}
+.back-button { font-size: 28rpx; color: #4080ff; display: flex; align-items: center; }
+.back-button .icon { margin-right: 5rpx;}
+.detail-title { font-size: 32rpx; font-weight: bold; flex: 1; text-align: center; }
+.detail-navigation {
+  /* *** 问题3 修改：改为 flex column 布局 *** */
+  display: flex;
+  flex-direction: column; /* 垂直排列 */
+  align-items: center; /* 水平居中 */
+  margin-top: 30rpx;
+  padding: 0 40rpx;
+  box-sizing: border-box;
+  width: 100%;
+}
+.detail-nav-buttons {
+    display: flex;
+    justify-content: space-between; /* 按钮左右分布 */
+    width: 100%; /* 占满容器宽度 */
+    margin-bottom: 15rpx; /* 按钮和进度条之间的间距 */
+}
+.btn-nav {
+  width: 45%; /* 让两个按钮各占近一半宽度 */
+  /* 移除 flex-shrink: 0; 因为父级不是 row 了 */
+  background-color: #fff;
+  color: #4080ff;
+  border: 1px solid #4080ff;
+  border-radius: 30rpx;
+  padding: 10rpx 0;
+  font-size: 26rpx;
+}
+.btn-nav[disabled] { color: #ccc; border-color: #eee;}
+.detail-nav-progress {
+    width: 100%; /* 进度条占满宽度 */
+    text-align: center; /* 文本居中 */
+}
+.nav-progress {
+  font-size: 28rpx;
+  color: #666;
+  /* 移除 flex-grow, margin */
+  white-space: nowrap;
+}
+.empty-list {
+    text-align: center;
+    color: #999;
+    font-size: 28rpx;
+    padding: 40rpx 0;
+}
+
+/* ++ 新增/修改 "更换任务" 按钮样式 ++ */
+.btn-change-task-footer {
+  width: calc(100% - 80rpx); /* 左右各留40rpx边距 */
+  max-width: 600rpx; /* 最大宽度 */
+  margin: 40rpx auto 20rpx auto; /* 上下边距，左右居中 */
+  padding: 24rpx 0; /* 增加按钮高度 */
+  font-size: 30rpx;
+  font-weight: 500;
+  color: #fff;
+  background-color: #FF9800; /* 橙色背景 */
+  border: none;
+  border-radius: 12rpx; /* 圆角 */
+  text-align: center;
+  display: block; /* 确保按钮独占一行并居中 */
+  box-shadow: 0 4rpx 12rpx rgba(255, 152, 0, 0.3);
+}
+
+.btn-change-task-footer:active {
+  background-color: #e68a00; /* 点击效果 */
+}

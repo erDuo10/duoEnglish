@@ -1,0 +1,45 @@
+<view class="container">
+  <view class="section">
+    <text class="title">从云函数获取 Plan Day 2 (plan_day_002):</text>
+    <button bindtap="getPlanDay002Data" size="mini" style="margin-bottom: 10px;">刷新 Day 2 数据</button>
+    <block wx:if="{{isLoadingDay2}}">
+      <text>加载中...</text>
+    </block>
+    <block wx:else>
+      <duo-learning-progress-day wx:if="{{progressDay2}}" progressData="{{progressDay2}}"></duo-learning-progress-day>
+      <text wx:else>未能加载 Plan Day 2 数据</text>
+    </block>
+  </view>
+
+  <view class="section">
+    <text class="title">从云函数获取 Plan Day 3 (plan_day_003 - 假设数据不存在或不完整):</text>
+     <button bindtap="getPlanDay003Data" size="mini" style="margin-bottom: 10px;">刷新 Day 3 数据</button>
+    <block wx:if="{{isLoadingDayX}}">
+      <text>加载中...</text>
+    </block>
+    <block wx:else>
+      <duo-learning-progress-day wx:if="{{progressDayX}}" progressData="{{progressDayX}}"></duo-learning-progress-day>
+      <text wx:else>未能加载 Plan Day 3 数据</text>
+    </block>
+  </view>
+
+
+  <view class="section">
+    <text class="title">Mock 数据 - 全部完成 (Day 2):</text>
+    <duo-learning-progress-day progressData="{{mockProgressDataDay2}}"></duo-learning-progress-day>
+  </view>
+
+  <view class="section">
+    <text class="title">Mock 数据 - 部分完成 (Day 3):</text>
+    <duo-learning-progress-day progressData="{{mockProgressDataIncomplete}}"></duo-learning-progress-day>
+  </view>
+
+   <view class="section">
+    <text class="title">Mock 数据 - 自定义颜色:</text>
+    <duo-learning-progress-day 
+      progressData="{{mockProgressDataIncomplete}}"
+      colors="{{ {incomplete: '#DDD', learn: 'red', practice: 'green', review: 'blue', quiz: 'purple'} }}">
+    </duo-learning-progress-day>
+  </view>
+
+</view>
